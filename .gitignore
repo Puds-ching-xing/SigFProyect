@@ -12,7 +12,8 @@ playwright-report/
 .agents/
 docs/fotos-originales/
 investigacion_uagrm/
-gis/
+gis/*
+!gis/shapefiles/
 web/package-lock.json
 backend/package-lock.json
 scripts/

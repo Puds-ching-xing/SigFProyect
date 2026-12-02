@@ -41,10 +41,15 @@ El proyecto funciona sin crear archivos `.env`. En ese caso muestra mapas de cal
 | `backend/` | API Express, datos de oficinas y capas cartográficas. |
 | `backend/data/oficinas.geojson` | Inventario inicial de 36 oficinas. |
 | `backend/data/layers/` | Capas de sedes, módulos, edificios, entradas y senderos. |
+| `gis/shapefiles/` | Exportación Shapefile de las siete capas para QGIS o ArcMap. |
 | `docs/` | Fuentes, límites de precisión e instrucciones técnicas. |
 | `AGENTS.md` | Guía de arranque para asistentes de IA. |
 
 El horario **08:00–16:00** es una referencia del proyecto **por confirmar**, no un horario oficial verificado. Las fachadas y alturas del 3D son ilustrativas. Algunas fotos son referencias aportadas y dos fueron editadas con IA; ver `docs/medios-facultades.md`.
+
+## Capas para QGIS o ArcMap
+
+Abrir los archivos `.shp` de `gis/shapefiles/`; los `.shx`, `.dbf`, `.prj` y `.cpg` deben permanecer junto a cada `.shp`. Las capas están en WGS84 (EPSG:4326). Son exportaciones de los GeoJSON que usa la aplicación. Shapefile limita los nombres de campos a 10 caracteres y los textos a 254 caracteres; para atributos íntegros usar los GeoJSON originales.
 
 ## Si algo no abre
 
