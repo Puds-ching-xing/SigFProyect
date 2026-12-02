@@ -25,12 +25,14 @@ npm run build
 
 El proyecto funciona sin crear archivos `.env`. En ese caso muestra mapas de calles y guarda las ediciones locales en `backend/storage/`, carpeta ignorada por Git.
 
-- Para imagen satelital, copiar `web/.env.example` a `web/.env.local` y completar `VITE_MAPTILER_KEY` con una clave propia de MapTiler. Reiniciar `npm run dev`.
+- Para imagen satelital y rutas a pie, copiar `web/.env.example` a `web/.env.local` y completar `VITE_MAPTILER_KEY` con una clave propia de MapTiler. Reiniciar `npm run dev`.
 - Para Street View integrado, completar `VITE_GOOGLE_MAPS_EMBED_KEY` en el mismo archivo. Es opcional y puede requerir facturación en Google Maps Platform.
 - Si se cambia el puerto de la API, configurar `VITE_API_URL` en `web/.env.local`.
 - `backend/.env.example` documenta configuración avanzada de API y despliegue. No es necesaria para el desarrollo local.
 
 **Nunca subir** `.env`, `.env.local`, tokens ni claves privadas. Las variables `VITE_*` se incorporan al navegador y no son secretas; restringir las claves en el proveedor.
+
+Si el equipo necesita crear o configurar estas dos claves, seguir [la guía de MapTiler y Google Maps Embed](docs/claves-mapas.md). Si ya tienen claves, pueden reutilizarlas sin crear proyectos nuevos.
 
 ## Dónde está cada cosa
 
