@@ -1,0 +1,1379 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.5278959,
+          -20.0333623
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F01-DECANATURA",
+        "facultad": "Facultad Integral del Chaco",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Froilan Freddy Blacutt Ramos",
+        "direccion_referencia": "Av. Humberto Suárez Roca",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -20.0333623,
+        "longitud": -63.5278959,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fich",
+        "fuente_coordenada": "https://www.google.com/maps?cid=2791342976703077679",
+        "maps": "https://www.google.com/maps?cid=2791342976703077679",
+        "localidad": "Camiri",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "XF8C+MR5 Facultad Integral del Chaco UAGRM, Av. Humberto Suárez Roca, Camiri",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.5278959,
+          -20.0333623
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F01-VICEDECANATURA",
+        "facultad": "Facultad Integral del Chaco",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Iveth Bescie Robles Catari",
+        "direccion_referencia": "Av. Humberto Suárez Roca",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -20.0333623,
+        "longitud": -63.5278959,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fich",
+        "fuente_coordenada": "https://www.google.com/maps?cid=2791342976703077679",
+        "maps": "https://www.google.com/maps?cid=2791342976703077679",
+        "localidad": "Camiri",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "XF8C+MR5 Facultad Integral del Chaco UAGRM, Av. Humberto Suárez Roca, Camiri",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.26842869999999,
+          -17.3385489
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F02-DECANATURA",
+        "facultad": "Facultad Integral del Norte",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Jorge Cuellar Antoni",
+        "direccion_referencia": "Av. Circunvalación Noroeste; barrio Urkupiña",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 9227259",
+        "correo_referencia": "",
+        "latitud": -17.3385489,
+        "longitud": -63.26842869999999,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/finor",
+        "fuente_coordenada": "https://www.google.com/maps?cid=711788705902714835",
+        "maps": "https://www.google.com/maps?cid=711788705902714835",
+        "localidad": "Montero",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Autoridades en conflicto entre PEI y web facultativa: verificar gestión vigente. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "MP6J+HJP Facultad Integral del Norte FINOR UAGRM, Urkupiña, Av. Circunvalacion Noroeste, Montero",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.26842869999999,
+          -17.3385489
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F02-VICEDECANATURA",
+        "facultad": "Facultad Integral del Norte",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "María Rojas Morón Vda. De Vaca",
+        "direccion_referencia": "Av. Circunvalación Noroeste; barrio Urkupiña",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 9227259",
+        "correo_referencia": "",
+        "latitud": -17.3385489,
+        "longitud": -63.26842869999999,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/finor",
+        "fuente_coordenada": "https://www.google.com/maps?cid=711788705902714835",
+        "maps": "https://www.google.com/maps?cid=711788705902714835",
+        "localidad": "Montero",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Autoridades en conflicto entre PEI y web facultativa: verificar gestión vigente. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "MP6J+HJP Facultad Integral del Norte FINOR UAGRM, Urkupiña, Av. Circunvalacion Noroeste, Montero",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194065526232066,
+          -17.77660322668936
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F03-DECANATURA",
+        "facultad": "Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Luis Alberto Mendez Paz",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "214",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.77660322668936,
+        "longitud": -63.194065526232066,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fccascgf",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.77660322668936,-63.194065526232066",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "U-Digital identifica 214 como Facultad de Contaduría Pública; Google marca el sector 213. Se prioriza el polígono 214, sin confirmar oficina interior.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 214 - Facultad Contaduria Pública",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "U-Digital identifica 214 como Facultad de Contaduría Pública; Google marca el sector 213. Se prioriza el polígono 214, sin confirmar oficina interior.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194065526232066,
+          -17.77660322668936
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F03-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Miguel Antonio Sorich Rojas",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "214",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.77660322668936,
+        "longitud": -63.194065526232066,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fccascgf",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.77660322668936,-63.194065526232066",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "U-Digital identifica 214 como Facultad de Contaduría Pública; Google marca el sector 213. Se prioriza el polígono 214, sin confirmar oficina interior.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 214 - Facultad Contaduria Pública",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "U-Digital identifica 214 como Facultad de Contaduría Pública; Google marca el sector 213. Se prioriza el polígono 214, sin confirmar oficina interior.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19204139999999,
+          -17.770087
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F04-DECANATURA",
+        "facultad": "Facultad de Ciencias del Hábitat, Diseño y Arte",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Fernando Blanco Ruiz",
+        "direccion_referencia": "Av. San Martín 146",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3364664",
+        "correo_referencia": "f_habitat@uagrm.edu.bo",
+        "latitud": -17.770087,
+        "longitud": -63.19204139999999,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fchda",
+        "fuente_coordenada": "https://www.google.com/maps?cid=5485185573927939826",
+        "maps": "https://www.google.com/maps?cid=5485185573927939826",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "6RH5+X58 UAGRM Facultad de Ciencias del Hábitat, Diseño y Arte, Santa Cruz de la Sierra",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19204139999999,
+          -17.770087
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F04-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias del Hábitat, Diseño y Arte",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Eduardo Gutiérrez Daza",
+        "direccion_referencia": "Av. San Martín 146",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3364664",
+        "correo_referencia": "f_habitat@uagrm.edu.bo",
+        "latitud": -17.770087,
+        "longitud": -63.19204139999999,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fchda",
+        "fuente_coordenada": "https://www.google.com/maps?cid=5485185573927939826",
+        "maps": "https://www.google.com/maps?cid=5485185573927939826",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "6RH5+X58 UAGRM Facultad de Ciencias del Hábitat, Diseño y Arte, Santa Cruz de la Sierra",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.196821,
+          -17.774433
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F05-DECANATURA",
+        "facultad": "Facultad de Humanidades",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Mariela Castro Suárez",
+        "direccion_referencia": "Av. Busch; Ciudad Universitaria",
+        "modulo_referencia": "262",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "f_humanidades@uagrm.edu.bo",
+        "latitud": -17.774433,
+        "longitud": -63.196821,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fh",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774433,-63.196821",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "El membrete del Decanato en un convenio de 2015 indica módulo 254, planta baja. El marcador corresponde a una referencia facultativa; falta confirmar la sede actual del Decanato.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 262 - Fac. Humanidades",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "El membrete del Decanato en un convenio de 2015 indica módulo 254, planta baja. El marcador corresponde a una referencia facultativa; falta confirmar la sede actual del Decanato.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina",
+        "fuente_oficina": "https://files.uagrm.edu.bo/entidad/122/file/16_-BRASIL_26-10-15_BRASIL_Conv__M__Coop__Fort__A__Nac__Int__U_F_M_G_-_U_A_G_R_M_compressed_compressed_compressed.pdf#page=2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.196821,
+          -17.774433
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F05-VICEDECANATURA",
+        "facultad": "Facultad de Humanidades",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Roger Quiróz Rojas",
+        "direccion_referencia": "Av. Busch; Ciudad Universitaria",
+        "modulo_referencia": "262",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "f_humanidades@uagrm.edu.bo",
+        "latitud": -17.774433,
+        "longitud": -63.196821,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fh",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774433,-63.196821",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Bienestar Social menciona el Vicedecanato frente a su oficina del módulo 253, planta baja. Referencia indirecta pendiente de corroboración; el marcador corresponde a la facultad.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 262 - Fac. Humanidades",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Bienestar Social menciona el Vicedecanato frente a su oficina del módulo 253, planta baja. Referencia indirecta pendiente de corroboración; el marcador corresponde a la facultad.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina",
+        "fuente_oficina": "https://www.govserv.org/XX/Unknown/103324332215866/Bienestar-Social-Estudiantil-Humanidades-UAGRM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19766376865593,
+          -17.774959919564978
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F06-DECANATURA",
+        "facultad": "Facultad de Ciencias de la Salud Humana",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Raúl Pedraza Leaños",
+        "direccion_referencia": "Av. Germán Busch entre segundo y tercer anillo; Ciudad Universitaria",
+        "modulo_referencia": "272",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3556204",
+        "correo_referencia": "f_salud@uagrm.edu.bo",
+        "latitud": -17.774959919564978,
+        "longitud": -63.19766376865593,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcsh",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774959919564978,-63.19766376865593",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 272 - Fac. Cs. de la Salud Humana",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19766376865593,
+          -17.774959919564978
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F06-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias de la Salud Humana",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Karina Ajuacho Quispe",
+        "direccion_referencia": "Av. Germán Busch entre segundo y tercer anillo; Ciudad Universitaria",
+        "modulo_referencia": "272",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3556204",
+        "correo_referencia": "f_salud@uagrm.edu.bo",
+        "latitud": -17.774959919564978,
+        "longitud": -63.19766376865593,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcsh",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774959919564978,-63.19766376865593",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 272 - Fac. Cs. de la Salud Humana",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1929688,
+          -17.7792048
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F07-DECANATURA",
+        "facultad": "Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Juan Marcos Sánchez Kordes",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "185",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.7792048,
+        "longitud": -63.1929688,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcjpsrrii",
+        "fuente_coordenada": "https://www.google.com/maps?cid=12746404360497353496",
+        "maps": "https://www.google.com/maps?cid=12746404360497353496",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Contacto oficial: módulo 185. Marcador coincide con ese sector; puerta de oficina pendiente.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "6RC4+8R6 Facultad Ciencias Juridicas Carrera de Derecho Modulo, Campus Universitario UAGRM, Santa Cruz de la Sierra",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Contacto oficial: módulo 185. Marcador coincide con ese sector; puerta de oficina pendiente.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1929688,
+          -17.7792048
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F07-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Adolfo Guerrero Encina",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "185",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.7792048,
+        "longitud": -63.1929688,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcjpsrrii",
+        "fuente_coordenada": "https://www.google.com/maps?cid=12746404360497353496",
+        "maps": "https://www.google.com/maps?cid=12746404360497353496",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Contacto oficial: módulo 185. Marcador coincide con ese sector; puerta de oficina pendiente.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "6RC4+8R6 Facultad Ciencias Juridicas Carrera de Derecho Modulo, Campus Universitario UAGRM, Santa Cruz de la Sierra",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Contacto oficial: módulo 185. Marcador coincide con ese sector; puerta de oficina pendiente.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19542123512494,
+          -17.775537147705165
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F08-DECANATURA",
+        "facultad": "Facultad de Ciencias Económicas y Empresariales",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Ricardo Terrazas Soto",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "244",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.775537147705165,
+        "longitud": -63.19542123512494,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcee",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775537147705165,-63.19542123512494",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "U-Digital identifica oficinas Tecnología–Económicas en 244 y un convenio institucional de 2022 menciona decanato en 244. El marcador general Google apunta al 255. Confirmar oficina actual.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 244 - Oficinas Tecnología-Económicas",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "U-Digital identifica oficinas Tecnología–Económicas en 244 y un convenio institucional de 2022 menciona decanato en 244. El marcador general Google apunta al 255. Confirmar oficina actual.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19659799155795,
+          -17.776162037955586
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F08-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias Económicas y Empresariales",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Carlos Martínez Bonilla",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "255",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.776162037955586,
+        "longitud": -63.19659799155795,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcee",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776162037955586,-63.19659799155795",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "El programa de la Semana Facultativa sitúa el Vicedecanato en el módulo 255. El punto representa el módulo; falta confirmar vigencia y puerta.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 255 - Fac. Cs. Económicas",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "El programa de la Semana Facultativa sitúa el Vicedecanato en el módulo 255. El punto representa el módulo; falta confirmar vigencia y puerta.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina",
+        "fuente_oficina": "https://es.scribd.com/document/581152916/PDF-Actividades-de-La-Semana-Facultativa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19486320068769,
+          -17.776809676895937
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F09-DECANATURA",
+        "facultad": "Facultad de Ciencias Veterinarias",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "José Luis Vaca Roque",
+        "direccion_referencia": "Av. Busch; Ciudad Universitaria",
+        "modulo_referencia": "228",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3537676; +591 3 3542014",
+        "correo_referencia": "f_veterizoo@uagrm.edu.bo",
+        "latitud": -17.776809676895937,
+        "longitud": -63.19486320068769,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcv",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776809676895937,-63.19486320068769",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 228 - Edif. Central Facultad de Veterinaria",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19486320068769,
+          -17.776809676895937
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F09-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias Veterinarias",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Ana María Cuellar Guzmán",
+        "direccion_referencia": "Av. Busch; Ciudad Universitaria",
+        "modulo_referencia": "228",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3537676; +591 3 3542014",
+        "correo_referencia": "f_veterizoo@uagrm.edu.bo",
+        "latitud": -17.776809676895937,
+        "longitud": -63.19486320068769,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcv",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776809676895937,-63.19486320068769",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 228 - Edif. Central Facultad de Veterinaria",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1480451,
+          -17.698852
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F10-DECANATURA",
+        "facultad": "Facultad de Ciencias Agrícolas",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Juan Carlos Alvarez Aguilera",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "609",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.698852,
+        "longitud": -63.1480451,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fca",
+        "fuente_coordenada": "https://www.google.com/maps?cid=17205953870453188745",
+        "maps": "https://www.google.com/maps?cid=17205953870453188745",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "El informe de acreditación de Biología de diciembre de 2024 sitúa Decanato y Vicedecanato en el módulo 609. El punto disponible corresponde a El Vallecito; faltan coordenadas del módulo y puertas.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "8V22+FQ4 Facultad de Ciencias Agrícolas - UAGRM, Unnamed Road, Santa Cruz de la Sierra",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "El informe de acreditación de Biología de diciembre de 2024 sitúa Decanato y Vicedecanato en el módulo 609. El punto disponible corresponde a El Vallecito; faltan coordenadas del módulo y puertas.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina",
+        "fuente_oficina": "https://es.scribd.com/document/820158893/Resumen-ejecutivo-Acreditacion-Biologia-dic-9-2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1480451,
+          -17.698852
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F10-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias Agrícolas",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Sandra Patricia Herrera de Pinto",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "609",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.698852,
+        "longitud": -63.1480451,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fca",
+        "fuente_coordenada": "https://www.google.com/maps?cid=17205953870453188745",
+        "maps": "https://www.google.com/maps?cid=17205953870453188745",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "El informe de acreditación de Biología de diciembre de 2024 sitúa Decanato y Vicedecanato en el módulo 609. El punto disponible corresponde a El Vallecito; faltan coordenadas del módulo y puertas.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "8V22+FQ4 Facultad de Ciencias Agrícolas - UAGRM, Unnamed Road, Santa Cruz de la Sierra",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "El informe de acreditación de Biología de diciembre de 2024 sitúa Decanato y Vicedecanato en el módulo 609. El punto disponible corresponde a El Vallecito; faltan coordenadas del módulo y puertas.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina",
+        "fuente_oficina": "https://es.scribd.com/document/820158893/Resumen-ejecutivo-Acreditacion-Biologia-dic-9-2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19542123512494,
+          -17.775537147705165
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F11-DECANATURA",
+        "facultad": "Facultad de Ciencias Exactas y Tecnología",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Napoleón Aguilera Sánchez",
+        "direccion_referencia": "Av. Busch entre segundo y tercer anillo; Ciudad Universitaria",
+        "modulo_referencia": "244",
+        "piso": "1 (referencia de contacto FCET; verificar oficina)",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3550498; +591 3 3515958; +591 3 3555668",
+        "correo_referencia": "",
+        "latitud": -17.775537147705165,
+        "longitud": -63.19542123512494,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcet",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775537147705165,-63.19542123512494",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "U-Digital identifica 244 como oficinas de Tecnología–Económicas; la página FCET indica 244 primer piso. El 225 identifica otro edificio de Tecnología.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 244 - Oficinas Tecnología-Económicas",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "U-Digital identifica 244 como oficinas de Tecnología–Económicas; la página FCET indica 244 primer piso. El 225 identifica otro edificio de Tecnología.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19542123512494,
+          -17.775537147705165
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F11-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias Exactas y Tecnología",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "José Ernesto Paniagua Saucedo",
+        "direccion_referencia": "Av. Busch entre segundo y tercer anillo; Ciudad Universitaria",
+        "modulo_referencia": "244",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3550498; +591 3 3515958; +591 3 3555668",
+        "correo_referencia": "",
+        "latitud": -17.775537147705165,
+        "longitud": -63.19542123512494,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcet",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775537147705165,-63.19542123512494",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "U-Digital identifica 244 como oficinas de Tecnología–Económicas; la página FCET indica 244 primer piso. El 225 identifica otro edificio de Tecnología.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 244 - Oficinas Tecnología-Económicas",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "U-Digital identifica 244 como oficinas de Tecnología–Económicas; la página FCET indica 244 primer piso. El 225 identifica otro edificio de Tecnología.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19418281316758,
+          -17.775457061319557
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F12-DECANATURA",
+        "facultad": "Facultad Politécnica",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Hitler Justiniano Yañez",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "212",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.775457061319557,
+        "longitud": -63.19418281316758,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fp",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775457061319557,-63.19418281316758",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Un informe de visita de 2015 ubica la Decanatura en planta baja del módulo 212. Falta confirmar el piso actual.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 212",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Un informe de visita de 2015 ubica la Decanatura en planta baja del módulo 212. Falta confirmar el piso actual.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina",
+        "fuente_oficina": "https://fpuagrm.wordpress.com/wp-content/uploads/2016/08/2015informevisitabolivia_oea_uaem.pdf#page=10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19418281316758,
+          -17.775457061319557
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F12-VICEDECANATURA",
+        "facultad": "Facultad Politécnica",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Tomás Alberto Salazar Pérez",
+        "direccion_referencia": "Pendiente de confirmar",
+        "modulo_referencia": "212",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "",
+        "latitud": -17.775457061319557,
+        "longitud": -63.19418281316758,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fp",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775457061319557,-63.19418281316758",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "U-Digital identifica 202 y 212 Politécnica; documentación del decanato menciona 212.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 212",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "U-Digital identifica 202 y 212 Politécnica; documentación del decanato menciona 212.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.8786521,
+          -17.3966701
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F13-DECANATURA",
+        "facultad": "Facultad Integral de Ichilo",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Luis Fernando Villarroel Santa Cruz",
+        "direccion_referencia": "Barrio 12 de Octubre; Av. Santa Cruz",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 69010491",
+        "correo_referencia": "",
+        "latitud": -17.3966701,
+        "longitud": -63.8786521,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fini",
+        "fuente_coordenada": "https://www.google.com/maps?cid=3672416441696334888",
+        "maps": "https://www.google.com/maps?cid=3672416441696334888",
+        "localidad": "Yapacaní",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Facultad Integral de Ichilo FINI UAGRM, Barrio 12 de Octubre, Tercera Seccion Municipal, Villa Yapacaní",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.8786521,
+          -17.3966701
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F13-VICEDECANATURA",
+        "facultad": "Facultad Integral de Ichilo",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Felix Vallejos Vallejos",
+        "direccion_referencia": "Barrio 12 de Octubre; Av. Santa Cruz",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 69010491",
+        "correo_referencia": "",
+        "latitud": -17.3966701,
+        "longitud": -63.8786521,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fini",
+        "fuente_coordenada": "https://www.google.com/maps?cid=3672416441696334888",
+        "maps": "https://www.google.com/maps?cid=3672416441696334888",
+        "localidad": "Yapacaní",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Facultad Integral de Ichilo FINI UAGRM, Barrio 12 de Octubre, Tercera Seccion Municipal, Villa Yapacaní",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.967485,
+          -16.3844909
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F14-DECANATURA",
+        "facultad": "Facultad Integral Chiquitana",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Alex Wills Moreno",
+        "direccion_referencia": "Calle Junín final y Viador Moreno s/n",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "f_integralchiquitana@uagrm.edu.bo",
+        "latitud": -16.3844909,
+        "longitud": -60.967485,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/faichi",
+        "fuente_coordenada": "https://www.google.com/maps?cid=6322927892808519920",
+        "maps": "https://www.google.com/maps?cid=6322927892808519920",
+        "localidad": "San Ignacio de Velasco",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "J28M+622 Facultad Integral Chiquitana FAICHI, San Ignacio",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.967485,
+          -16.3844909
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F14-VICEDECANATURA",
+        "facultad": "Facultad Integral Chiquitana",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Arturo Salazar Orías",
+        "direccion_referencia": "Calle Junín final y Viador Moreno s/n",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "f_integralchiquitana@uagrm.edu.bo",
+        "latitud": -16.3844909,
+        "longitud": -60.967485,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/faichi",
+        "fuente_coordenada": "https://www.google.com/maps?cid=6322927892808519920",
+        "maps": "https://www.google.com/maps?cid=6322927892808519920",
+        "localidad": "San Ignacio de Velasco",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "J28M+622 Facultad Integral Chiquitana FAICHI, San Ignacio",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19859076912414,
+          -17.774943862959162
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F15-DECANATURA",
+        "facultad": "Facultad de Ciencias Farmacéuticas y Bioquímicas",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Guadalupe Gallardo Eguez",
+        "direccion_referencia": "Calle Raúl Bascopé y Av. Busch",
+        "modulo_referencia": "291",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3363127",
+        "correo_referencia": "f_farmabio@uagrm.edu.bo",
+        "latitud": -17.774943862959162,
+        "longitud": -63.19859076912414,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcfb",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774943862959162,-63.19859076912414",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Corregido: U-Digital identifica 291 Bioquímica y Farmacia en Ciudad Universitaria; el mapa incrustado de la facultad apuntaba a Posgrado en Campus.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 291 - Fac. Bioquimica y Farmacia",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Corregido: U-Digital identifica 291 Bioquímica y Farmacia en Ciudad Universitaria; el mapa incrustado de la facultad apuntaba a Posgrado en Campus.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19859076912414,
+          -17.774943862959162
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F15-VICEDECANATURA",
+        "facultad": "Facultad de Ciencias Farmacéuticas y Bioquímicas",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Helbert Alex Molleda Salazar",
+        "direccion_referencia": "Calle Raúl Bascopé y Av. Busch",
+        "modulo_referencia": "291",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3363127",
+        "correo_referencia": "f_farmabio@uagrm.edu.bo",
+        "latitud": -17.774943862959162,
+        "longitud": -63.19859076912414,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fcfb",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774943862959162,-63.19859076912414",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Corregido: U-Digital identifica 291 Bioquímica y Farmacia en Ciudad Universitaria; el mapa incrustado de la facultad apuntaba a Posgrado en Campus.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 291 - Fac. Bioquimica y Farmacia",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Corregido: U-Digital identifica 291 Bioquímica y Farmacia en Ciudad Universitaria; el mapa incrustado de la facultad apuntaba a Posgrado en Campus.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19505989551545,
+          -17.776340160314223
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F16-DECANATURA",
+        "facultad": "Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Miguel Jesús Peinado Pereira",
+        "direccion_referencia": "Av. Busch; Ciudad Universitaria",
+        "modulo_referencia": "236",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3553636",
+        "correo_referencia": "f_icct@uagrm.edu.bo",
+        "latitud": -17.776340160314223,
+        "longitud": -63.19505989551545,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/ficct",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776340160314223,-63.19505989551545",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 236 - Fac. Informática",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19505989551545,
+          -17.776340160314223
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F16-VICEDECANATURA",
+        "facultad": "Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Mauricio Christian Caballero Rua",
+        "direccion_referencia": "Av. Busch; Ciudad Universitaria",
+        "modulo_referencia": "236",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 3553636",
+        "correo_referencia": "f_icct@uagrm.edu.bo",
+        "latitud": -17.776340160314223,
+        "longitud": -63.19505989551545,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/ficct",
+        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776340160314223,-63.19505989551545",
+        "localidad": "Santa Cruz de la Sierra",
+        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Módulo 236 - Fac. Informática",
+        "nivel_geografico": "modulo_institucional",
+        "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.10088329999999,
+          -18.4862556
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F17-DECANATURA",
+        "facultad": "Facultad Integral de los Valles Cruceños",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Limberg Osinaga Cortez",
+        "direccion_referencia": "Av. Ejército",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 9422317; +591 3 9422672; +591 3 9422671",
+        "correo_referencia": "",
+        "latitud": -18.4862556,
+        "longitud": -64.10088329999999,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fivc",
+        "fuente_coordenada": "https://www.google.com/maps?cid=2373283457678819285",
+        "maps": "https://www.google.com/maps?cid=2373283457678819285",
+        "localidad": "Vallegrande",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Autoridades en conflicto entre PEI y web facultativa: verificar gestión vigente. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "GV7X+FJX Facultad Integral de los Valles Cruceños UAGRM, Av. Tecnologico y Ejercito, Vallegrande",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.10088329999999,
+          -18.4862556
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F17-VICEDECANATURA",
+        "facultad": "Facultad Integral de los Valles Cruceños",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Jorge Bismar Villarroel Valverde",
+        "direccion_referencia": "Av. Ejército",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "+591 3 9422317; +591 3 9422672; +591 3 9422671",
+        "correo_referencia": "",
+        "latitud": -18.4862556,
+        "longitud": -64.10088329999999,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fivc",
+        "fuente_coordenada": "https://www.google.com/maps?cid=2373283457678819285",
+        "maps": "https://www.google.com/maps?cid=2373283457678819285",
+        "localidad": "Vallegrande",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Autoridades en conflicto entre PEI y web facultativa: verificar gestión vigente. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "GV7X+FJX Facultad Integral de los Valles Cruceños UAGRM, Av. Tecnologico y Ejercito, Vallegrande",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.6207514,
+          -16.9105397
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F18-DECANATURA",
+        "facultad": "Facultad Integral del Noreste",
+        "tipo": "DECANATURA",
+        "responsable_publicado": "Edwin Alarcón Vasquez",
+        "direccion_referencia": "Barrio 6 de Agosto; Av. Marcelo Quiroga",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "informacion.fine@uagrm.edu.bo",
+        "latitud": -16.9105397,
+        "longitud": -62.6207514,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fine",
+        "fuente_coordenada": "https://www.google.com/maps?cid=13899496403251905439",
+        "maps": "https://www.google.com/maps?cid=13899496403251905439",
+        "localidad": "San Julián",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Facultad Integral NorEste UAGRM - San Julian, Barrio 6 de Agosto lado oeste del municipio de, San Julian",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.6207514,
+          -16.9105397
+        ]
+      },
+      "properties": {
+        "codigo_provisional": "BORRADOR-F18-VICEDECANATURA",
+        "facultad": "Facultad Integral del Noreste",
+        "tipo": "VICEDECANATURA",
+        "responsable_publicado": "Juan José Lagrava Sanchez",
+        "direccion_referencia": "Barrio 6 de Agosto; Av. Marcelo Quiroga",
+        "modulo_referencia": "",
+        "piso": "",
+        "horario": "08:00–16:00 (horario de referencia; por confirmar)",
+        "telefono_referencia": "",
+        "correo_referencia": "informacion.fine@uagrm.edu.bo",
+        "latitud": -16.9105397,
+        "longitud": -62.6207514,
+        "estado_ubicacion": "estimado_edificio",
+        "precision": "Referencia publicada de facultad o edificio; no es la puerta ni el piso de esta oficina.",
+        "fuente": "https://www.uagrm.edu.bo/facultades/fine",
+        "fuente_coordenada": "https://www.google.com/maps?cid=13899496403251905439",
+        "maps": "https://www.google.com/maps?cid=13899496403251905439",
+        "localidad": "San Julián",
+        "nota_fuente": "Referencia general de facultad; oficinas y coordenadas pendientes. Enlace Maps es búsqueda, no marcador verificado. Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_consulta": "2026-12-02",
+        "etiqueta_mapa": "Facultad Integral NorEste UAGRM - San Julian, Barrio 6 de Agosto lado oeste del municipio de, San Julian",
+        "nivel_geografico": "referencia_facultad",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada.",
+        "fecha_georreferenciacion": "2026-12-02",
+        "categoria_ambiente": "Administrativo",
+        "tipo_ambiente": "Oficina"
+      }
+    }
+  ]
+}

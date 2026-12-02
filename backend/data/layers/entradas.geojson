@@ -1,0 +1,437 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1970759,
+          -17.7782365
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N997617363",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/997617363",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1983791,
+          -17.7729727
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2570825992",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2570825992",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1983055,
+          -17.772982
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2570825995",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2570825995",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1971829,
+          -17.7731158
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2570826058",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2570826058",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1971292,
+          -17.7731197
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2570826063",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2570826063",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.197033,
+          -17.7731269
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2570826067",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2570826067",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1958224,
+          -17.7732958
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2571129267",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2571129267",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1957851,
+          -17.7733002
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2571129269",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2571129269",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1951947,
+          -17.7733674
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2571129279",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2571129279",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1945008,
+          -17.7734466
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2571129285",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2571129285",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1926728,
+          -17.7736924
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2571129325",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2571129325",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1926332,
+          -17.7737055
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2571129329",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2571129329",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1925719,
+          -17.7737264
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2571129333",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2571129333",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1925585,
+          -17.7737451
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N2571129340",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/2571129340",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1914776,
+          -17.7796401
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N3155745910",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/3155745910",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1962107,
+          -17.7744588
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N3220197825",
+        "nombre": "Entrada cartografiada",
+        "tipo": "yes",
+        "fuente": "https://www.openstreetmap.org/node/3220197825",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1925265,
+          -17.7762342
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N4123941795",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/4123941795",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1927209,
+          -17.7768874
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N4138749231",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/4138749231",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1926044,
+          -17.776495
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N5526337162",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/5526337162",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1946884,
+          -17.7790337
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N5526337163",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/5526337163",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194937,
+          -17.7789897
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N5526337164",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/5526337164",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1970053,
+          -17.7731358
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N5526337165",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/5526337165",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1930738,
+          -17.7780971
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N5796668028",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/5796668028",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.196097,
+          -17.778867
+        ]
+      },
+      "properties": {
+        "codigo": "OSM-N11218462705",
+        "nombre": "Entrada cartografiada",
+        "tipo": "gate",
+        "fuente": "https://www.openstreetmap.org/node/11218462705",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL"
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19896,
+              -17.772864
+            ],
+            [
+              -63.198895,
+              -17.77646
+            ],
+            [
+              -63.197994,
+              -17.77738
+            ],
+            [
+              -63.198273,
+              -17.777587
+            ],
+            [
+              -63.19742,
+              -17.778696
+            ],
+            [
+              -63.19513,
+              -17.779084
+            ],
+            [
+              -63.194942,
+              -17.779022
+            ],
+            [
+              -63.194298,
+              -17.779109
+            ],
+            [
+              -63.194003,
+              -17.778113
+            ],
+            [
+              -63.193617,
+              -17.778215
+            ],
+            [
+              -63.192759,
+              -17.775233
+            ],
+            [
+              -63.192952,
+              -17.774895
+            ],
+            [
+              -63.193097,
+              -17.774823
+            ],
+            [
+              -63.192973,
+              -17.774563
+            ],
+            [
+              -63.192496,
+              -17.773761
+            ],
+            [
+              -63.19249,
+              -17.773669
+            ],
+            [
+              -63.19896,
+              -17.772864
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-1",
+        "nombre": "Ciudad Universitaria",
+        "modulo": "",
+        "descripcion_publicada": "Ciudad Universitaria  Universidad Autonoma Gabriel Rene Moreno  -17.775488, -63.19373",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775488,
+          -63.19373
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 358266.27,
+        "perimetro_m": 2459.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.192158,
+              -17.775002
+            ],
+            [
+              -63.193408,
+              -17.779176
+            ],
+            [
+              -63.193343,
+              -17.779293
+            ],
+            [
+              -63.191031,
+              -17.779748
+            ],
+            [
+              -63.190951,
+              -17.779344
+            ],
+            [
+              -63.190345,
+              -17.779201
+            ],
+            [
+              -63.19006,
+              -17.777628
+            ],
+            [
+              -63.190506,
+              -17.776698
+            ],
+            [
+              -63.190446,
+              -17.776514
+            ],
+            [
+              -63.190591,
+              -17.776346
+            ],
+            [
+              -63.190672,
+              -17.776039
+            ],
+            [
+              -63.190838,
+              -17.775774
+            ],
+            [
+              -63.191085,
+              -17.775574
+            ],
+            [
+              -63.191273,
+              -17.775304
+            ],
+            [
+              -63.191718,
+              -17.775207
+            ],
+            [
+              -63.192158,
+              -17.775002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-6",
+        "nombre": "Campus Universitario",
+        "modulo": "",
+        "descripcion_publicada": "Campus Universitario  Universidad Autonoma Gabriel Rene Moreno  -17.777645, -63.191535",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.777645,
+          -63.191535
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 120996.06,
+        "perimetro_m": 1432.42
+      }
+    }
+  ]
+}

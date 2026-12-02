@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vista 3D · Atlas de facultades</title>
+</head>
+<body>
+  <main id="view3d">
+    <div id="map3d" aria-label="Mapa tridimensional de Ciudad Universitaria"></div>
+    <header class="view3d-header">
+      <a href="/">Volver al atlas</a>
+      <div><strong>Campus en 3D</strong><small>Decanaturas y vicedecanaturas · FICCT / UAGRM</small></div>
+      <button id="reset3d">Restablecer vista</button>
+    </header>
+    <aside id="info3d" aria-live="polite">
+      <h1>Encontrá una oficina</h1>
+      <p>Seleccioná un módulo azul para ver la decanatura y vicedecanatura de su facultad.</p>
+      <p class="map-hint"><span class="desktop-hint">Arrastrá para mover el mapa. Mantené Ctrl y arrastrá para inclinarlo.</span><span class="mobile-hint">Mové el mapa con un dedo; usá dos para girarlo e inclinarlo.</span></p>
+    </aside>
+    <details id="layers3d" class="layers3d" open>
+      <summary>Capas del campus</summary>
+      <div id="layer-list3d" class="layer-list3d" aria-label="Capas del mapa 3D"><p>Cargando capas…</p></div>
+      <small>Alturas y fachadas ilustrativas. Geometrías: UAGRM y OpenStreetMap (ODbL).</small>
+    </details>
+    <div id="status3d" role="status">Cargando mapa y edificios…</div>
+  </main>
+  <script type="module" src="/src/view3d.ts"></script>
+</body>
+</html>

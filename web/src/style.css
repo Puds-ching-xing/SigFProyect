@@ -1,0 +1,174 @@
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 "Segoe UI",sans-serif;color:#193344;background:#f3f7fa}header{height:76px;background:#124c69;color:white;display:flex;align-items:center;justify-content:space-between;padding:0 28px;border-bottom:5px solid #d1ad49}header strong{font-size:24px;margin-right:24px}header span{font-size:20px}main{display:grid;grid-template-columns:330px minmax(300px,1fr) 310px;height:calc(100dvh - 76px)}aside,#detail{padding:24px;overflow:auto;background:white}aside{border-right:1px solid #cbdbe4}h1{font-size:25px;line-height:1.2;margin:0 0 24px}h2{font-size:23px;line-height:1.3}label{display:block}input[type=search]{width:100%;padding:12px;margin:8px 0 20px;border:1px solid #9db4c1;border-radius:5px;font:inherit}fieldset{border:1px solid #cbdbe4;padding:12px}fieldset label{margin:6px 0}input[type=checkbox]{accent-color:#124c69}#status{font-size:13px;color:#526d7d}.office{display:block;width:100%;text-align:left;background:white;border:0;border-bottom:1px solid #dce6ec;padding:15px 4px;color:inherit;font:inherit;cursor:pointer}.office:hover{background:#edf5fa}.office span{display:block;font-size:12px;color:#6a6043;margin-top:6px}.map-area{position:relative;min-height:350px}#map{height:100%;width:100%}.legend{position:absolute;z-index:500;bottom:25px;left:16px;right:16px;max-width:390px;background:white;padding:12px 16px;box-shadow:0 2px 12px #18334225;font-size:13px}.legend span,.legend small{display:block}.legend span{color:#806000}#detail{border-left:1px solid #cbdbe4}#detail p{font-size:14px}a{color:#05628c}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d5a324;outline-offset:3px}@media(max-width:1000px){main{grid-template-columns:300px 1fr;height:auto}aside{max-height:650px}.map-area{height:650px}#detail{grid-column:1/-1;border-top:1px solid #cbdbe4}header p{display:none}}@media(max-width:620px){main{display:flex;flex-direction:column}.map-area{order:-1;height:420px;min-height:420px}aside{max-height:none}header{padding:12px;height:auto}header span{font-size:16px}header strong{font-size:20px;margin-right:12px}}
+
+select{width:100%;font:inherit;padding:10px;margin:6px 0 14px;border:1px solid #9db4c1;border-radius:5px;background:white;color:inherit;min-height:44px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.actions button{padding:10px 12px;min-height:44px;border:1px solid #aac2ce;background:#edf5fa;color:#124c69;border-radius:4px;cursor:pointer}#inventory{padding:24px;background:white}#table{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}caption{text-align:left;padding:10px 0}th,td{text-align:left;padding:12px;border-bottom:1px solid #dce6ec}th{background:#e6f0f6}td{vertical-align:top}.table-link{background:none;border:0;color:#05628c;text-align:left;font:inherit;cursor:pointer;min-height:44px}.popup-office{display:block;width:100%;min-height:44px;background:white;border:0;border-bottom:1px solid #dce6ec;text-align:left;cursor:pointer;color:#124c69;padding:8px}select:focus-visible{outline:3px solid #d5a324;outline-offset:3px}
+
+header button{background:transparent;color:white;border:1px solid #92b4c6;padding:10px 14px;border-radius:4px;cursor:pointer;min-height:44px}#notice{padding:12px 24px;background:#fff0bb;border-bottom:1px solid #d7b54f}#notice:not([hidden])+main{height:calc(100dvh - 126px)}.primary{background:#124c69;color:white;border:0;border-radius:4px;padding:12px 16px;min-height:44px;cursor:pointer;margin:20px 0}.quality{font-size:13px;background:#f6edcf;padding:8px 12px;border-left:3px solid #ad7c13}.office[aria-pressed=true]{background:#e0eff6;border-left:4px solid #124c69;padding-left:10px}.legend .verified{color:#187658}.legend .simulated{color:#8a52ad}.editor{width:min(680px,95vw);max-height:90dvh;border:1px solid #9eb9c7;border-radius:8px;padding:24px;color:#193344}.editor::backdrop{background:#0d293b99}.editor form{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}.editor h2,.editor form>p{grid-column:1/-1}.editor input{display:block;width:100%;min-height:44px;padding:10px;border:1px solid #9db4c1;border-radius:4px;font:inherit}.editor button{min-height:44px;cursor:pointer;padding:10px;border:1px solid #9db4c1;background:#edf5fa;color:#124c69;border-radius:4px}.editor button[type=submit]{background:#124c69;color:white}.editor button:disabled{opacity:.6;cursor:wait}.office-photo{width:100%;height:auto;margin-top:16px;border-radius:4px}.picking{cursor:crosshair!important}@media(max-width:620px){.editor form{grid-template-columns:1fr}header button{font-size:12px}header span{display:none}}@media print{header button,aside,.map-area,.primary,#notice{display:none!important}main{display:block;height:auto}#detail{overflow:visible;border:0}#inventory{display:block!important}#detail h2{font-size:22px}#detail p{break-inside:avoid}.table-link{color:black}body{background:white}}
+
+.module-label{background:#ffffffde;border:0;box-shadow:none;font-size:11px;line-height:1;padding:2px 4px;color:#16476a;font-weight:600}.module-label::before{display:none}.office-pin{background:#f3c447;border:2px solid #725000;border-radius:50%;color:#392900;display:grid;place-items:center;font-weight:700;box-shadow:0 1px 3px #0004}.legend .official{color:#216aa5}#infrastructure label{font-size:13px;min-height:28px}#infrastructure small{font-size:11px;color:#526d7d}
+
+.office-pin span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;color:white}
+
+.navigation-panel{background:#edf5fa;padding:14px;margin:14px 0;border-left:3px solid #216aa5}.navigation-panel h3{margin:0 0 8px;font-size:18px}.route-link{display:block;text-decoration:none;margin:10px 0}.location-button,.clear-location{min-height:44px;padding:10px;border:1px solid #8da9bb;border-radius:4px;background:white;color:#124c69;cursor:pointer}.navigation-panel p{font-size:12px!important}.location-button:disabled{opacity:.6}
+
+@media screen {
+  body {color:#173a46;background:#fff;font-family:"Segoe UI",sans-serif}
+  header {height:62px;background:#143e4a;border:0;padding:0 22px}
+  header strong {font-size:21px;letter-spacing:.02em;border-right:1px solid #76959b;padding-right:18px;margin-right:18px}
+  header span {font-size:17px}
+  main {position:relative;display:grid;grid-template-columns:clamp(300px,29vw,385px) minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:calc(100dvh - 62px)}
+  main aside,main #detail {grid-column:1;grid-row:1;min-width:0;max-height:none;overflow:auto;padding:24px;background:white}
+  main #detail {z-index:2;border:0}
+  main #detail[hidden] {display:none}
+  main .map-area {grid-column:2;grid-row:1;height:auto;min-height:0}
+  aside h1 {font:600 29px/1.15 Georgia,serif;margin:0 0 20px}
+  aside input[type=search] {background:#f2f6f6;border:1px solid #9ab1b5;border-radius:9px;margin-bottom:10px}
+  .settings summary,.atlas-layers summary {font-weight:650;cursor:pointer;padding:11px 0;min-height:44px}
+  .settings {border-bottom:1px solid #d2dfdf}
+  #status {font-size:13px;color:#4c676c}
+  .faculty {padding:16px 0;border-bottom:1px solid #d2dfdf}
+  .faculty h2 {font-size:16px;line-height:1.35;margin:0}
+  .faculty p {font-size:13px;color:#536c71;margin:4px 0 10px}
+  .faculty .office {display:inline-block;width:auto;border:1px solid #a8c4c4;background:#eef6f4;color:#194c4e;border-radius:7px;font-size:13px;font-weight:600;padding:8px;margin:0 5px 4px 0;min-height:44px}
+  .faculty .office:hover,.faculty .office:focus-visible {background:#d5eae5}
+  .atlas-layers,.atlas-tools {position:absolute;z-index:600;right:12px;background:white;border-radius:10px;box-shadow:0 2px 12px #173a4633}
+  .atlas-layers {top:12px;max-height:75%;overflow:auto;padding:0 14px;max-width:min(300px,80%)}
+  .atlas-layers[open] {padding-bottom:12px}
+  .atlas-layers .legend {position:static;padding:10px 0;box-shadow:none}
+  .atlas-tools {bottom:30px;padding:3px;display:flex;gap:3px}
+  .atlas-tools button,.back-directory,#extent,#reset {min-height:44px;border:0;border-radius:7px;background:#edf4f4;color:#204951;font:inherit;cursor:pointer;padding:8px 12px}
+  .back-directory {margin-bottom:18px}
+  #detail .office-kind {font-weight:650;color:#38665f;margin:2px 0}
+  #detail h2 {font:600 25px/1.2 Georgia,serif;margin:6px 0}
+  @media(max-width:700px){
+    header {height:56px;padding:0 12px}header strong {margin-right:8px;padding-right:8px;font-size:17px}header span {font-size:14px}
+    main {height:auto;display:flex;flex-direction:column}
+    main .map-area {order:-1;height:33dvh;min-height:210px}
+    main aside,main #detail {padding:18px}
+    main:has(#detail:not([hidden])) aside {display:none}
+    .atlas-layers {max-height:90%}
+  }
+}
+@media print { .atlas-layers,.atlas-tools,.back-directory {display:none} }
+.explorer-controls{background:white;position:relative}
+.explorer-controls button{display:grid;place-items:center;background:white;border:0;border-radius:4px;width:36px;height:36px;cursor:pointer;color:#193c48}
+.explorer-controls button+button{border-top:1px solid #cfdbdb;cursor:grab;touch-action:none}
+.explorer-controls button:hover,.explorer-controls button[aria-pressed=true]{background:#e6f3f2}
+.explorer-controls svg{width:22px;height:22px}
+.explorer-status:not(:empty){position:absolute;top:0;left:calc(100% + 6px);width:min(195px,42vw);background:white;color:#193c48;padding:8px;border-radius:5px;box-shadow:0 1px 8px #0003}
+.panorama-ghost{position:fixed;pointer-events:none;width:30px;height:34px;transform:translate(-50%,-95%);z-index:99999}
+.choose-panorama,.choose-panorama .leaflet-interactive{cursor:crosshair}
+@media(pointer:coarse){.explorer-controls button{width:44px;height:44px}}
+dialog.street-view-panel{padding:0;width:min(1040px,96vw);max-width:96vw;max-height:94dvh;border:0;border-radius:12px;color:#173a46;background:white}
+.street-view-panel::backdrop{background:#122a34aa}
+.street-view-panel>div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 14px}
+.street-view-panel button{min-height:44px;cursor:pointer}
+.street-view-panel iframe{display:block;border:0;width:100%;height: min(72dvh,740px);min-height:200px}
+.street-view-panel p{padding:0 16px 16px}
+.view3d-link{color:white;font-weight:650;margin-left:auto;margin-right:16px;min-height:44px;display:inline-flex;align-items:center}@media(max-width:600px){.view3d-link{font-size:12px;margin-right:5px}}
+
+/* Paleta académica FICCT: azul, rojo y blanco. */
+@media screen {
+  body{color:#173354;background:#f4f7fc}
+  header{background:#103b75;border-bottom:4px solid #cc263b;box-shadow:0 3px 14px #0c2c5c24}
+  header strong{border-right-color:#8eaed0;letter-spacing:.07em}
+  header span{font-weight:550}
+  header button{border-color:#91b3dc;background:#ffffff13}
+  header button:hover,.view3d-link:hover{background:#ffffff20}
+  .view3d-link{padding:0 12px;border-radius:7px;text-decoration:none}
+  main aside,main #detail{background:#fff;border-right:1px solid #dce5f0}
+  aside h1,#detail h2{color:#103b75}
+  aside h1:after{content:"";display:block;width:46px;height:4px;margin-top:12px;background:#cc263b;border-radius:4px}
+  aside input[type=search],select{background:#f5f8fc;border-color:#c5d3e5;color:#173354}
+  .settings{border-bottom-color:#dce5f0}
+  .faculty{border-bottom-color:#e3eaf3}
+  .faculty h2{color:#173b70}
+  .faculty p,#status{color:#5a6e86}
+  .faculty .office{background:#edf4fc;border-color:#c9d9ee;color:#103b75}
+  .faculty .office:hover,.faculty .office:focus-visible,.faculty .office[aria-pressed=true]{background:#dceafa;border-color:#7da7d7}
+  .atlas-layers,.atlas-tools,.explorer-controls{border:1px solid #dce5f0;box-shadow:0 6px 22px #0c2c5c25}
+  .atlas-tools button,.back-directory,#extent,#reset,.actions button,.location-button,.clear-location{background:#edf4fc;color:#103b75;border-color:#c6d8ec}
+  .atlas-tools button:hover,.back-directory:hover,#extent:hover,#reset:hover,.actions button:hover,.explorer-controls button:hover{background:#dceafa}
+  .explorer-controls button{color:#103b75}
+  .explorer-controls button+button{border-top-color:#dce5f0}
+  .explorer-controls button[aria-pressed=true]{background:#dceafa}
+  #detail .office-kind{color:#b72439}
+  .navigation-panel{background:#edf4fc;border-left-color:#cc263b;border-radius:0 8px 8px 0}
+  .primary,.editor button[type=submit]{background:#103b75}
+  .primary:hover,.editor button[type=submit]:hover{background:#174e94}
+  .module-label{color:#103b75}
+  .street-view-panel::backdrop{background:#071b39af}
+  a{color:#1559a2}
+  button:focus-visible,input:focus-visible,a:focus-visible,select:focus-visible{outline-color:#cc263b}
+}
+
+/* Visor cartográfico: el mapa ocupa el lienzo y el directorio flota sobre él. */
+@media screen and (min-width:701px){
+  header{height:68px;padding:0 22px 0 24px;position:relative;z-index:700}
+  main{display:block;height:calc(100dvh - 68px);overflow:hidden}
+  main .map-area{position:absolute;inset:0;height:auto;min-height:0}
+  main aside,main #detail{position:absolute;z-index:650;top:16px;bottom:16px;left:16px;width:clamp(340px,27vw,414px);max-height:none;overflow:auto;border:1px solid #d8e1eb;border-radius:14px;box-shadow:0 18px 48px #0b294650;padding:25px 24px;background:#fffffff5;backdrop-filter:blur(14px)}
+  main #detail{z-index:660}
+  .atlas-layers{top:16px;right:16px}
+  .atlas-tools{right:16px;bottom:28px}
+  .leaflet-top.leaflet-left{top:16px;left:430px}
+}
+@media screen{
+  header{background:#102e59;border-bottom:3px solid #be2338;box-shadow:0 4px 18px #09244230}
+  header .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  header .brand-mark{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:8px;background:#be2338;color:white;font:800 23px/1 Arial,sans-serif;letter-spacing:-.08em}
+  header .brand-copy{display:flex;align-items:baseline;gap:14px;min-width:0}
+  header .brand-copy strong{border:0;padding:0;margin:0;color:white;font:800 19px/1.1 Arial,sans-serif;letter-spacing:.03em}
+  header .brand-copy small{color:#d5e1f1;font:500 13px/1.2 "Segoe UI",sans-serif;white-space:nowrap}
+  header .top-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+  header .view3d-link,header #print{display:inline-flex;align-items:center;justify-content:center;min-height:38px;margin:0;padding:0 13px;border-radius:8px;border:1px solid #8299b9;color:white;font-size:13px;font-weight:650;white-space:nowrap;text-decoration:none;background:#ffffff12}
+  header .view3d-link{background:#be2338;border-color:#be2338}
+  header .view3d-link:hover{background:#a51e32}
+  header #print:hover{background:#ffffff2b}
+  .directory-intro{padding:2px 0 23px;border-bottom:1px solid #dce5ef;margin-bottom:21px}
+  .directory-kicker{margin:0 0 10px;color:#b02338;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+  main aside h1{font:750 clamp(29px,2.3vw,36px)/1.05 "Segoe UI",Arial,sans-serif;letter-spacing:-.04em;color:#102e59;margin:0 0 12px}
+  main aside h1:after{display:none}
+  .directory-description{margin:0;max-width:34ch;color:#596a7f;font-size:13px;line-height:1.5}
+  main aside label{color:#27425f;font-size:12px;font-weight:700}
+  main aside input[type=search]{margin:7px 0 14px;min-height:45px;background:white;border:1px solid #c7d4e4;border-radius:9px;box-shadow:0 2px 6px #0d30550b;font-size:14px}
+  .settings summary{font-size:13px;color:#17477b;padding:10px 0}
+  #status{margin:14px 0 8px;color:#596a7f;font-size:12px;font-weight:650}
+  .faculty{padding:14px 0 15px}
+  .faculty h2{font-size:15px;line-height:1.3;font-weight:750;color:#142f55}
+  .faculty p{font-size:12px;margin:3px 0 11px;color:#6c7b8c}
+  .faculty .office{min-height:36px;padding:7px 10px;margin:0 5px 4px 0;border-radius:6px;background:#f2f6fb;border-color:#d6e0ec;color:#17477b;font-size:12px}
+  .faculty .office:hover,.faculty .office[aria-pressed=true]{background:#173f74;color:white;border-color:#173f74}
+  .atlas-layers,.atlas-tools{border:0;border-radius:10px;box-shadow:0 6px 24px #102f5940;background:#fffffff5}
+  .atlas-layers summary{font-size:13px;color:#17365d;min-height:40px;padding:10px 0}
+  .atlas-tools{padding:5px;gap:4px}
+  .atlas-tools button{min-height:38px;background:#f2f6fb;font-size:12px;font-weight:700}
+  .atlas-tools button:hover{background:#dfeaf8}
+  .leaflet-control-layers{border:0!important;border-radius:10px!important;box-shadow:0 6px 24px #102f5940!important;font-size:12px}
+  .leaflet-control-zoom{border:0!important;box-shadow:0 4px 14px #102f593d!important}
+  .back-directory{min-height:38px;margin-bottom:16px;font-size:12px;font-weight:700}
+  #detail .office-kind{font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:800}
+  #detail h2{font:750 26px/1.15 "Segoe UI",Arial,sans-serif;letter-spacing:-.035em}
+}
+@media screen and (max-width:700px){
+  header{height:60px;padding:0 12px}
+  header .brand-mark{width:32px;height:32px;font-size:21px}
+  header .brand-copy{display:block}
+  header .brand-copy strong{display:block;font-size:15px}
+  header .brand-copy small{display:block;font-size:10px;max-width:132px;overflow:hidden;text-overflow:ellipsis}
+  header .top-actions{gap:5px}
+  header .view3d-link,header #print{min-height:36px;padding:0 8px;font-size:11px}
+  main .map-area{height:42dvh;min-height:280px}
+  main aside,main #detail{padding:20px;border:0}
+  .directory-intro{padding-bottom:15px;margin-bottom:15px}
+  main aside h1{font-size:30px}
+  .directory-description{max-width:43ch}
+  .atlas-layers{top:10px;right:10px}
+  .atlas-tools{bottom:12px;right:10px}
+}
+
+/* El selector del mapa base vive dentro de Capas y leyenda. */
+#basemap-switcher{border-bottom:1px solid #dce5ef;padding:4px 0 11px;margin-bottom:9px}
+#basemap-switcher .leaflet-control-layers{position:static;float:none;margin:0;width:100%;border:0!important;box-shadow:none!important;background:transparent}
+#basemap-switcher .leaflet-control-layers-list{display:block!important}
+#basemap-switcher .leaflet-control-layers-base label{display:block;min-height:32px;font-size:12px;cursor:pointer}
+#basemap-switcher .leaflet-control-layers-base input{margin-right:6px}

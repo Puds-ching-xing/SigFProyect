@@ -1,0 +1,58 @@
+# Atlas SIG de decanaturas y vicedecanaturas UAGRM
+
+Proyecto web para explorar facultades, decanaturas y vicedecanaturas en un mapa 2D y una vista 3D. Incluye API local, datos GeoJSON y rutas peatonales. Las ubicaciones de oficinas son referencias de facultad o módulo; no representan puertas verificadas.
+
+## Ejecutar en local
+
+Requisitos: **Node.js 22 o superior**, npm y conexión a Internet para los mapas base. En Windows, abrir PowerShell en la carpeta clonada:
+
+```powershell
+npm ci
+npm run dev
+```
+
+Abrir **http://127.0.0.1:5173/** para el atlas y **http://127.0.0.1:5173/3d.html** para el 3D. La API escucha en **http://127.0.0.1:3001/health**. Los dos servidores se inician con el mismo comando. No hace falta instalar QGIS, PostgreSQL ni Supabase para probar la web.
+
+Para comprobar el proyecto:
+
+```powershell
+npm run check
+npm test
+npm run build
+```
+
+## Configuración opcional
+
+El proyecto funciona sin crear archivos `.env`. En ese caso muestra mapas de calles y guarda las ediciones locales en `backend/storage/`, carpeta ignorada por Git.
+
+- Para imagen satelital, copiar `web/.env.example` a `web/.env.local` y completar `VITE_MAPTILER_KEY` con una clave propia de MapTiler. Reiniciar `npm run dev`.
+- Para Street View integrado, completar `VITE_GOOGLE_MAPS_EMBED_KEY` en el mismo archivo. Es opcional y puede requerir facturación en Google Maps Platform.
+- Si se cambia el puerto de la API, configurar `VITE_API_URL` en `web/.env.local`.
+- `backend/.env.example` documenta configuración avanzada de API y despliegue. No es necesaria para el desarrollo local.
+
+**Nunca subir** `.env`, `.env.local`, tokens ni claves privadas. Las variables `VITE_*` se incorporan al navegador y no son secretas; restringir las claves en el proveedor.
+
+## Dónde está cada cosa
+
+| Ruta | Uso |
+| --- | --- |
+| `web/` | Vite + TypeScript; Leaflet 2D y MapLibre 3D. |
+| `web/public/` | Fotos optimizadas y GeoJSON adicional para el visor. |
+| `backend/` | API Express, datos de oficinas y capas cartográficas. |
+| `backend/data/oficinas.geojson` | Inventario inicial de 36 oficinas. |
+| `backend/data/layers/` | Capas de sedes, módulos, edificios, entradas y senderos. |
+| `docs/` | Fuentes, límites de precisión e instrucciones técnicas. |
+| `AGENTS.md` | Guía de arranque para asistentes de IA. |
+
+El horario **08:00–16:00** es una referencia del proyecto **por confirmar**, no un horario oficial verificado. Las fachadas y alturas del 3D son ilustrativas. Algunas fotos son referencias aportadas y dos fueron editadas con IA; ver `docs/medios-facultades.md`.
+
+## Si algo no abre
+
+1. Confirmar `node --version` (22 o superior) y ejecutar `npm ci` en la **raíz**, no dentro de `web/`.
+2. Confirmar que `http://127.0.0.1:3001/health` responde. Si el puerto 3001 está ocupado, cerrar el proceso anterior o configurar otro puerto y `VITE_API_URL`.
+3. Si el mapa base está vacío, revisar la conexión a Internet. El atlas puede arrancar sin claves, pero los mosaicos se descargan en línea.
+4. Si se copiaron archivos `.env`, comprobar que `CORS_ORIGINS` incluye exactamente el origen abierto en el navegador (`localhost` o `127.0.0.1`).
+
+## Publicación posterior
+
+El repositorio puede alojarse en GitHub. El frontend está preparado para Vercel con raíz `web/` y el backend para Railway con raíz `backend/`. Una publicación funcional requiere configurar `VITE_API_URL` en Vercel, `CORS_ORIGINS` en Railway y almacenamiento persistente para ediciones. Ver `docs/uso-y-despliegue.md`. El arranque local no depende de esos servicios.

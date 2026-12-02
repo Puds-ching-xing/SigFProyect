@@ -1,0 +1,1 @@
+import {rm} from 'node:fs/promises';import path from 'node:path';export default async function(){const root=path.resolve('tmp');const target=path.resolve(root,'e2e-storage');if(!target.startsWith(root+path.sep))throw Error('Unsafe test path');await rm(target,{recursive:true,force:true})}

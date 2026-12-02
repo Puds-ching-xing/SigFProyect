@@ -1,0 +1,8 @@
+import {Pool} from 'pg';
+import type {Office,OfficeCollection,OfficeRepository} from './offices.js';
+export class PostgresOfficeRepository implements OfficeRepository {
+ constructor(private readonly pool:Pool){}
+ async list():Promise<OfficeCollection>{const result=await this.pool.query('SELECT propiedades, ST_AsGeoJSON(geom)::json AS geometry FROM sig_oficina ORDER BY codigo');return {type:'FeatureCollection',features:result.rows.map(r=>({type:'Feature',geometry:r.geometry,properties:r.propiedades}))}}
+ async update(id:string,office:Office,actor='sistema'):Promise<Office|null>{const client=await this.pool.connect();try{await client.query('BEGIN');const old=await client.query('SELECT propiedades, ST_AsGeoJSON(geom)::json AS geometry FROM sig_oficina WHERE codigo=$1 FOR UPDATE',[id]);if(!old.rowCount){await client.query('ROLLBACK');return null}await client.query('UPDATE sig_oficina SET propiedades=$2::jsonb,geom=ST_SetSRID(ST_GeomFromGeoJSON($3),4326),version=version+1,actualizado_en=now() WHERE codigo=$1',[id,JSON.stringify(office.properties),office.geometry?JSON.stringify(office.geometry):null]);await client.query('INSERT INTO sig_historial(codigo,anterior,nuevo,actor) VALUES($1,$2::jsonb,$3::jsonb,$4)',[id,JSON.stringify({type:'Feature',geometry:old.rows[0].geometry,properties:old.rows[0].propiedades}),JSON.stringify(office),actor]);await client.query('COMMIT');return office}catch(e){await client.query('ROLLBACK');throw e}finally{client.release()}}
+ async layers(){const result=await this.pool.query('SELECT nombre,contenido FROM sig_capa ORDER BY nombre');return result.rows.map(r=>({name:r.nombre,...r.contenido}))}
+}

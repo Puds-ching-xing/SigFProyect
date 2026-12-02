@@ -1,0 +1,6319 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.193689,
+              -17.773991
+            ],
+            [
+              -63.193281,
+              -17.773999
+            ],
+            [
+              -63.19329,
+              -17.774375
+            ],
+            [
+              -63.193518,
+              -17.774369
+            ],
+            [
+              -63.193514,
+              -17.774257
+            ],
+            [
+              -63.193696,
+              -17.774251
+            ],
+            [
+              -63.193689,
+              -17.773992
+            ],
+            [
+              -63.193689,
+              -17.773991
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-9",
+        "nombre": "Cancha Polifuncional",
+        "modulo": "",
+        "descripcion_publicada": "Cancha Polifuncional  Universidad Autónoma Gabriel René Moreno  -17.7741408, -63.1937158",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.7741408,
+          -63.1937158
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1556.97,
+        "perimetro_m": 169.58
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19368660090355,
+              -17.774716399951842
+            ],
+            [
+              -63.19336240542988,
+              -17.774724819581436
+            ],
+            [
+              -63.19335760596924,
+              -17.774793577872686
+            ],
+            [
+              -63.19332056138042,
+              -17.77479622358905
+            ],
+            [
+              -63.193252955005505,
+              -17.77486148458425
+            ],
+            [
+              -63.19325480723485,
+              -17.774939974128387
+            ],
+            [
+              -63.19332333972446,
+              -17.77493468269867
+            ],
+            [
+              -63.19332333972446,
+              -17.77489940650318
+            ],
+            [
+              -63.193355753739894,
+              -17.774902934122963
+            ],
+            [
+              -63.193355753739894,
+              -17.77494526555678
+            ],
+            [
+              -63.19370397287648,
+              -17.774920572221788
+            ],
+            [
+              -63.193687302811725,
+              -17.774716852075954
+            ],
+            [
+              -63.19368660090355,
+              -17.774716399951842
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-10",
+        "nombre": "Módulo 201",
+        "modulo": "201",
+        "descripcion_publicada": "Módulo 201  Universidad Autónoma Gabriel René Moreno  -17.7747168, -63.1936147",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.7747168,
+          -63.1936147
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 975.05,
+        "perimetro_m": 143.89
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19425019554805,
+              -17.77395370027432
+            ],
+            [
+              -63.19425966413192,
+              -17.77405851572435
+            ],
+            [
+              -63.19379302424605,
+              -17.774090336133412
+            ],
+            [
+              -63.19378387415732,
+              -17.773983727530307
+            ],
+            [
+              -63.19424991593941,
+              -17.773953375368507
+            ],
+            [
+              -63.19425019554805,
+              -17.77395370027432
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-11",
+        "nombre": "Módulo 210",
+        "modulo": "210",
+        "descripcion_publicada": "Módulo 210  Universidad Autónoma Gabriel René Moreno  -17.774007, -63.194080",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774007928523716,
+          -63.19408057904792
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 583.06,
+        "perimetro_m": 122.67
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19427031474943,
+              -17.774114244913008
+            ],
+            [
+              -63.19419039055748,
+              -17.77411885759166
+            ],
+            [
+              -63.19419070888807,
+              -17.77413393799553
+            ],
+            [
+              -63.193817532346515,
+              -17.77415860334868
+            ],
+            [
+              -63.193830962864595,
+              -17.77435592605248
+            ],
+            [
+              -63.19416576649719,
+              -17.774339482501873
+            ],
+            [
+              -63.194276088611375,
+              -17.774210674638425
+            ],
+            [
+              -63.19427033267469,
+              -17.774112013234173
+            ],
+            [
+              -63.19427031474943,
+              -17.774114244913008
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-12",
+        "nombre": "Módulo 211",
+        "modulo": "211",
+        "descripcion_publicada": "Módulo 211  Universidad Autónoma Gabriel René Moreno  -17.774235, -63.194037",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774235339981004,
+          -63.19403721725155
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1002.56,
+        "perimetro_m": 136.88
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19376572966577,
+              -17.775784632171614
+            ],
+            [
+              -63.19376572966577,
+              -17.775737380272897
+            ],
+            [
+              -63.19370806217194,
+              -17.7757386573514
+            ],
+            [
+              -63.193706721067436,
+              -17.77567352633586
+            ],
+            [
+              -63.193718791008,
+              -17.775655647229414
+            ],
+            [
+              -63.19368258118631,
+              -17.775630105645646
+            ],
+            [
+              -63.193712085485465,
+              -17.77559307034272
+            ],
+            [
+              -63.19371074438096,
+              -17.775575191228214
+            ],
+            [
+              -63.19365173578263,
+              -17.775577745387537
+            ],
+            [
+              -63.19363564252854,
+              -17.7753210521929
+            ],
+            [
+              -63.19360479712488,
+              -17.7753210521929
+            ],
+            [
+              -63.193602114915855,
+              -17.775250812697287
+            ],
+            [
+              -63.1937362253666,
+              -17.775246981451282
+            ],
+            [
+              -63.19377779960632,
+              -17.775278908498837
+            ],
+            [
+              -63.19374024868012,
+              -17.77531594386689
+            ],
+            [
+              -63.19374293088914,
+              -17.775331268844514
+            ],
+            [
+              -63.19380864501001,
+              -17.775329991763098
+            ],
+            [
+              -63.193822056055076,
+              -17.775579022467184
+            ],
+            [
+              -63.19385021924973,
+              -17.775577745387537
+            ],
+            [
+              -63.19385558366776,
+              -17.77565820138758
+            ],
+            [
+              -63.19378852844239,
+              -17.77566330970383
+            ],
+            [
+              -63.19378852844239,
+              -17.7757080074647
+            ],
+            [
+              -63.19384619593621,
+              -17.775706730385966
+            ],
+            [
+              -63.19385021924973,
+              -17.775779523858834
+            ],
+            [
+              -63.19376572966577,
+              -17.775784632171614
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-2",
+        "nombre": "Módulo 202",
+        "modulo": "202",
+        "descripcion_publicada": "Módulo 202  Facultad Politecnica  -17.775467277963397, -63.19373220205308",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775467277963397,
+          -63.19373220205308
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 922.29,
+        "perimetro_m": 187.63
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19428004324437,
+              -17.775208708895498
+            ],
+            [
+              -63.19414190948011,
+              -17.775212540142316
+            ],
+            [
+              -63.194101676344886,
+              -17.7752508526061
+            ],
+            [
+              -63.194124475121505,
+              -17.77527256299859
+            ],
+            [
+              -63.194124475121505,
+              -17.775280225489432
+            ],
+            [
+              -63.19406948983671,
+              -17.775281502571207
+            ],
+            [
+              -63.19408290088177,
+              -17.77553436458281
+            ],
+            [
+              -63.19415263831617,
+              -17.775535641662763
+            ],
+            [
+              -63.19415397942067,
+              -17.77555096662156
+            ],
+            [
+              -63.19414995610714,
+              -17.77555096662156
+            ],
+            [
+              -63.194151297211654,
+              -17.77557139989789
+            ],
+            [
+              -63.19412715733052,
+              -17.775598218569563
+            ],
+            [
+              -63.19415397942067,
+              -17.775631422633648
+            ],
+            [
+              -63.194145932793624,
+              -17.77563908510911
+            ],
+            [
+              -63.19414995610714,
+              -17.775761684671693
+            ],
+            [
+              -63.19429613649846,
+              -17.775755299279876
+            ],
+            [
+              -63.19429479539396,
+              -17.77566334961254
+            ],
+            [
+              -63.194239810109146,
+              -17.775664626691576
+            ],
+            [
+              -63.194239810109146,
+              -17.77562248307854
+            ],
+            [
+              -63.1943041831255,
+              -17.77562120599921
+            ],
+            [
+              -63.19430552423002,
+              -17.775553520781212
+            ],
+            [
+              -63.194274678826346,
+              -17.775553520781212
+            ],
+            [
+              -63.19425456225872,
+              -17.77530193587835
+            ],
+            [
+              -63.1941781193018,
+              -17.7753057671232
+            ],
+            [
+              -63.19417677819729,
+              -17.77527511716224
+            ],
+            [
+              -63.194282725453384,
+              -17.77527511716224
+            ],
+            [
+              -63.19428004324437,
+              -17.775208708895498
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-3",
+        "nombre": "Módulo 212",
+        "modulo": "212",
+        "descripcion_publicada": "Módulo 212  Facultad Politecnica  -17.775467277963397, -63.19373220205308",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775457061319557,
+          -63.19418281316758
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1028.9,
+        "perimetro_m": 205.73
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19390386343003,
+              -17.776432109633326
+            ],
+            [
+              -63.19382876157761,
+              -17.776437217927455
+            ],
+            [
+              -63.193822056055076,
+              -17.776308233456245
+            ],
+            [
+              -63.19386094808579,
+              -17.776264812920246
+            ],
+            [
+              -63.193895816802986,
+              -17.776295462711467
+            ],
+            [
+              -63.19391861557961,
+              -17.776292908562386
+            ],
+            [
+              -63.19391325116158,
+              -17.776226500673836
+            ],
+            [
+              -63.194180130958564,
+              -17.776206067472387
+            ],
+            [
+              -63.19417744874955,
+              -17.7761843571933
+            ],
+            [
+              -63.194252550601966,
+              -17.776179248891946
+            ],
+            [
+              -63.194257915019996,
+              -17.776245656798054
+            ],
+            [
+              -63.19429814815522,
+              -17.776243102648287
+            ],
+            [
+              -63.19429680705072,
+              -17.77619968209646
+            ],
+            [
+              -63.194389343261726,
+              -17.776193296720304
+            ],
+            [
+              -63.19439873099328,
+              -17.776331220794575
+            ],
+            [
+              -63.1942753493786,
+              -17.776338883240008
+            ],
+            [
+              -63.19426193833352,
+              -17.7763248354231
+            ],
+            [
+              -63.19422572851182,
+              -17.776355485204025
+            ],
+            [
+              -63.194194883108146,
+              -17.776327389571723
+            ],
+            [
+              -63.194164037704475,
+              -17.776328666646016
+            ],
+            [
+              -63.19416671991349,
+              -17.77638868912743
+            ],
+            [
+              -63.193906545639045,
+              -17.77640656816055
+            ],
+            [
+              -63.19390386343003,
+              -17.776432109633326
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-4",
+        "nombre": "Módulo 213",
+        "modulo": "213",
+        "descripcion_publicada": "Módulo 213  Facultad de Ciencias Economicas, Administrativas y Financieras  -17.776299772837916, -63.19408357143403",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776299772837916,
+          -63.19408357143403
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1045.9,
+        "perimetro_m": 189.09
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19437263926929,
+              -17.776491410161896
+            ],
+            [
+              -63.19375005836258,
+              -17.776530003252105
+            ],
+            [
+              -63.193759543666744,
+              -17.776718862935397
+            ],
+            [
+              -63.19438471147511,
+              -17.77667780649969
+            ],
+            [
+              -63.19437283105286,
+              -17.77649133838125
+            ],
+            [
+              -63.19437263926929,
+              -17.776491410161896
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-14",
+        "nombre": "Módulo 214 - Facultad Contaduria Pública",
+        "modulo": "214",
+        "descripcion_publicada": "Módulo 214  Facultad Contaduria Pública  -17.77660322668936, -63.194065526232066",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77660322668936,
+          -63.194065526232066
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1379.03,
+        "perimetro_m": 174.23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.194298087077144,
+              -17.77469187134089
+            ],
+            [
+              -63.19431398545562,
+              -17.77485537741805
+            ],
+            [
+              -63.193789338972465,
+              -17.774903823634716
+            ],
+            [
+              -63.19377185075629,
+              -17.77472517814668
+            ],
+            [
+              -63.19429649723939,
+              -17.77469187134089
+            ],
+            [
+              -63.194298087077144,
+              -17.77469187134089
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-15",
+        "nombre": "Módulo 215 - Fac. Politécnica - Lab Especialidades",
+        "modulo": "215",
+        "descripcion_publicada": "Módulo 215  Fac. Politécnica - Lab Especialidades  -17.774785673678082, -63.1940249851821",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774785673678082,
+          -63.1940249851821
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1063.28,
+        "perimetro_m": 149.85
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.194319425360476,
+              -17.773583093464836
+            ],
+            [
+              -63.1942197578974,
+              -17.77358950632643
+            ],
+            [
+              -63.19426016362529,
+              -17.773946061090058
+            ],
+            [
+              -63.194366565376896,
+              -17.773938365670602
+            ],
+            [
+              -63.19432346593308,
+              -17.773581810892438
+            ],
+            [
+              -63.194319425360476,
+              -17.773583093464836
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-16",
+        "nombre": "Módulo 220 - Oficinas C.I.D.T.A",
+        "modulo": "220",
+        "descripcion_publicada": "Módulo 220  Oficinas C.I.D.T.A  -17.773766, -63.194283",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.773766501226135,
+          -63.19428306020521
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 442.78,
+        "perimetro_m": 101.78
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19521901600217,
+              -17.773682563401692
+            ],
+            [
+              -63.19512696671909,
+              -17.773551079737302
+            ],
+            [
+              -63.19500039895479,
+              -17.77363462666014
+            ],
+            [
+              -63.19495868912267,
+              -17.77357984179649
+            ],
+            [
+              -63.194859448489765,
+              -17.773646953252253
+            ],
+            [
+              -63.19481630038773,
+              -17.77358805952744
+            ],
+            [
+              -63.194741510345295,
+              -17.773637365902758
+            ],
+            [
+              -63.19470411532407,
+              -17.77357984179649
+            ],
+            [
+              -63.19455885004818,
+              -17.773675715296022
+            ],
+            [
+              -63.19462644874075,
+              -17.773771588744182
+            ],
+            [
+              -63.19469692397324,
+              -17.773722282405885
+            ],
+            [
+              -63.19473719553443,
+              -17.773779806466294
+            ],
+            [
+              -63.19483787443828,
+              -17.773711325439734
+            ],
+            [
+              -63.19487958427037,
+              -17.773767479883432
+            ],
+            [
+              -63.19499752241484,
+              -17.773693520368752
+            ],
+            [
+              -63.19503635570602,
+              -17.77374830519763
+            ],
+            [
+              -63.195125528449125,
+              -17.7736962596113
+            ],
+            [
+              -63.1951514173096,
+              -17.773727760888292
+            ],
+            [
+              -63.19522189254306,
+              -17.77368119378073
+            ],
+            [
+              -63.19512696671909,
+              -17.77354560124857
+            ],
+            [
+              -63.19521901600217,
+              -17.773682563401692
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-17",
+        "nombre": "Módulo 221 - Laboratorio Ing. Civil",
+        "modulo": "221",
+        "descripcion_publicada": "Módulo 221  Laboratorio Ing. Civil  -17.77367023681201, -63.19488677562022",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77367023681201,
+          -63.19488677562022
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 917.85,
+        "perimetro_m": 231.41
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19493712226607,
+              -17.774106930675515
+            ],
+            [
+              -63.19494125709751,
+              -17.77430577257664
+            ],
+            [
+              -63.19460633573233,
+              -17.77432545988181
+            ],
+            [
+              -63.194608403148735,
+              -17.774282147807824
+            ],
+            [
+              -63.19455878516871,
+              -17.774282147807824
+            ],
+            [
+              -63.194556717752306,
+              -17.77432545988181
+            ],
+            [
+              -63.19449469527726,
+              -17.77432349115152
+            ],
+            [
+              -63.19449469527726,
+              -17.774244741916917
+            ],
+            [
+              -63.19454844808941,
+              -17.77418371123771
+            ],
+            [
+              -63.19462287505945,
+              -17.774122680536294
+            ],
+            [
+              -63.19493505485033,
+              -17.77410496194281
+            ],
+            [
+              -63.19493712226607,
+              -17.774106930675515
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-18",
+        "nombre": "Módulo 222 - Aulas",
+        "modulo": "222",
+        "descripcion_publicada": "Módulo 222  Aulas  -17.774218, -63.194739",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774218160077666,
+          -63.19473919913993
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 942.52,
+        "perimetro_m": 140.45
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19452440795936,
+              -17.774671292183328
+            ],
+            [
+              -63.194419321212635,
+              -17.774676295701553
+            ],
+            [
+              -63.194419321212635,
+              -17.77470298113208
+            ],
+            [
+              -63.19437903795965,
+              -17.774707984649396
+            ],
+            [
+              -63.1943807894059,
+              -17.774743009269216
+            ],
+            [
+              -63.19435802061028,
+              -17.77474134143037
+            ],
+            [
+              -63.19436327494793,
+              -17.774883107678576
+            ],
+            [
+              -63.19443333277928,
+              -17.774876436327546
+            ],
+            [
+              -63.194440338562,
+              -17.774906457402636
+            ],
+            [
+              -63.194543673862995,
+              -17.774896450377796
+            ],
+            [
+              -63.194543673862995,
+              -17.774873100652442
+            ],
+            [
+              -63.19460322301967,
+              -17.7748647614645
+            ],
+            [
+              -63.19460322301967,
+              -17.774809722810787
+            ],
+            [
+              -63.19456819410371,
+              -17.774813058487084
+            ],
+            [
+              -63.194569945549986,
+              -17.774774698204112
+            ],
+            [
+              -63.19459972012773,
+              -17.77477136252712
+            ],
+            [
+              -63.19460497446535,
+              -17.77472966655742
+            ],
+            [
+              -63.19457695133269,
+              -17.774731334396307
+            ],
+            [
+              -63.194561188320975,
+              -17.7746996454526
+            ],
+            [
+              -63.19452440795936,
+              -17.77469297409577
+            ],
+            [
+              -63.194527910851306,
+              -17.774669624343858
+            ],
+            [
+              -63.19452440795936,
+              -17.774671292183328
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-19",
+        "nombre": "Módulo 223 - Snack",
+        "modulo": "223",
+        "descripcion_publicada": "Módulo 223  SNACK  -17.774816394163267, -63.194473616031686",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774816394163267,
+          -63.194473616031686
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 525.74,
+        "perimetro_m": 107.03
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.194577084094675,
+              -17.775186059053397
+            ],
+            [
+              -63.194429962649295,
+              -17.775199401731115
+            ],
+            [
+              -63.19440018807097,
+              -17.775237761922924
+            ],
+            [
+              -63.19443696843261,
+              -17.775266115102312
+            ],
+            [
+              -63.19443871987829,
+              -17.77528612910895
+            ],
+            [
+              -63.19437041349265,
+              -17.77528612910895
+            ],
+            [
+              -63.194389679396295,
+              -17.775549646653772
+            ],
+            [
+              -63.194365159155595,
+              -17.775552982317294
+            ],
+            [
+              -63.19437391638458,
+              -17.775619695556585
+            ],
+            [
+              -63.19443521698693,
+              -17.77561469206475
+            ],
+            [
+              -63.19443871987829,
+              -17.775656387827965
+            ],
+            [
+              -63.194386176504935,
+              -17.775654719997718
+            ],
+            [
+              -63.19439143084196,
+              -17.77575145413219
+            ],
+            [
+              -63.19453504939602,
+              -17.775741447154616
+            ],
+            [
+              -63.19453329795033,
+              -17.775618027725997
+            ],
+            [
+              -63.19451228060099,
+              -17.77561469206475
+            ],
+            [
+              -63.19454205517931,
+              -17.775571328460742
+            ],
+            [
+              -63.19449476614302,
+              -17.77553463617194
+            ],
+            [
+              -63.194500020480646,
+              -17.77550961869727
+            ],
+            [
+              -63.19457533264901,
+              -17.775506283033977
+            ],
+            [
+              -63.19455781819103,
+              -17.775259443766643
+            ],
+            [
+              -63.19458759276935,
+              -17.775257775932744
+            ],
+            [
+              -63.194582338432326,
+              -17.775186059053397
+            ],
+            [
+              -63.194577084094675,
+              -17.775186059053397
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-20",
+        "nombre": "Módulo 224 - Tecnología",
+        "modulo": "224",
+        "descripcion_publicada": "Módulo 224  Tecnología  -17.77545291241117, -63.19446849445664",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77545291241117,
+          -63.19446849445664
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1041.4,
+        "perimetro_m": 195.45
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19519175529322,
+              -17.775496164396273
+            ],
+            [
+              -63.19468526879308,
+              -17.77552531480842
+            ],
+            [
+              -63.19469640036482,
+              -17.77572406749026
+            ],
+            [
+              -63.195208452650334,
+              -17.77568431697192
+            ],
+            [
+              -63.19519732107864,
+              -17.775488214282674
+            ],
+            [
+              -63.19519175529322,
+              -17.775496164396273
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-21",
+        "nombre": "Módulo 225 - Facultad de Ciencias Exactas y Tecnología",
+        "modulo": "225",
+        "descripcion_publicada": "Módulo 225  Facultad de Ciencias Exactas y Tecnología  -17.77560487636481, -63.19494540379951",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77560487636481,
+          -63.19494540379951
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1168.78,
+        "perimetro_m": 153.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.194860779785955,
+              -17.776042196961114
+            ],
+            [
+              -63.194886397553006,
+              -17.776547515053807
+            ],
+            [
+              -63.194571664991116,
+              -17.77657016721062
+            ],
+            [
+              -63.19454604722466,
+              -17.776061364225328
+            ],
+            [
+              -63.19485894994558,
+              -17.776042196961114
+            ],
+            [
+              -63.194860779785955,
+              -17.776042196961114
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-22",
+        "nombre": "Módulo 226 - Cancha Polifuncional",
+        "modulo": "226",
+        "descripcion_publicada": "Módulo 226  Cancha Polifuncional  -17.776294856186084, -63.19471805222891",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776294856186084,
+          -63.19471805222891
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1879.43,
+        "perimetro_m": 179.28
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -63.19537831436482,
+              -17.776794514619986
+            ],
+            [
+              -63.19534418312503,
+              -17.776692617748864
+            ],
+            [
+              -63.19528954820291,
+              -17.77671026952892
+            ],
+            [
+              -63.19527979196677,
+              -17.776678682130466
+            ],
+            [
+              -63.19513735092049,
+              -17.776717701858132
+            ],
+            [
+              -63.195133448426304,
+              -17.776703766241752
+            ],
+            [
+              -63.19507198413868,
+              -17.776722347062943
+            ],
+            [
+              -63.19506320352669,
+              -17.776704695282817
+            ],
+            [
+              -63.19498710488518,
+              -17.776726063226718
+            ],
+            [
+              -63.19497832427257,
+              -17.776706553364875
+            ],
+            [
+              -63.19490027438459,
+              -17.776729779390408
+            ],
+            [
+              -63.19489442064264,
+              -17.776708411446904
+            ],
+            [
+              -63.19481637075465,
+              -17.776734424596157
+            ],
+            [
+              -63.19480563889495,
+              -17.776717701858132
+            ],
+            [
+              -63.194613441044304,
+              -17.776770657188322
+            ],
+            [
+              -63.19460270918461,
+              -17.776736282677916
+            ],
+            [
+              -63.19466807596643,
+              -17.776715843776202
+            ],
+            [
+              -63.194645636623456,
+              -17.776646165685065
+            ],
+            [
+              -63.194444658160876,
+              -17.776699121036458
+            ],
+            [
+              -63.19448270748131,
+              -17.776837548109867
+            ],
+            [
+              -63.194515878684015,
+              -17.77682918674651
+            ],
+            [
+              -63.194526610543726,
+              -17.776870064521688
+            ],
+            [
+              -63.194543196144735,
+              -17.776867277399873
+            ],
+            [
+              -63.194555879251546,
+              -17.776923019806745
+            ],
+            [
+              -63.194591977324905,
+              -17.776917445567207
+            ],
+            [
+              -63.19462027040983,
+              -17.77701499473885
+            ],
+            [
+              -63.19467100283708,
+              -17.77700105914559
+            ],
+            [
+              -63.19467685657905,
+              -17.777032646488365
+            ],
+            [
+              -63.19479393141168,
+              -17.776999201066616
+            ],
+            [
+              -63.194773443315796,
+              -17.776928594046126
+            ],
+            [
+              -63.194911006244304,
+              -17.776889574364432
+            ],
+            [
+              -63.19492076247982,
+              -17.776916516527265
+            ],
+            [
+              -63.19508174037482,
+              -17.776870064521688
+            ],
+            [
+              -63.195086497086905,
+              -17.776884119891363
+            ],
+            [
+              -63.19538110140348,
+              -17.77680222376199
+            ],
+            [
+              -63.19537831436482,
+              -17.776794514619986
+            ]
+          ],
+          [
+            [
+              -63.19537831436482,
+              -17.776794514619986
+            ],
+            [
+              -63.19538028119837,
+              -17.776800386489455
+            ],
+            [
+              -63.195342674753206,
+              -17.776695932985106
+            ],
+            [
+              -63.19537831436482,
+              -17.776794514619986
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-23",
+        "nombre": "Módulo 228 - Edif. Central Facultad de Veterinaria",
+        "modulo": "228",
+        "descripcion_publicada": "Módulo 228  Edif. Central Facultad de Veterinaria  -17.776294856186084, -63.19471805222891",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776809676895937,
+          -63.19486320068769
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 2049.05,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 316.62
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.194466154048584,
+              -17.776866484767467
+            ],
+            [
+              -63.19451555839095,
+              -17.7770336291905
+            ],
+            [
+              -63.19446440539659,
+              -17.77704687184439
+            ],
+            [
+              -63.19447750319334,
+              -17.777093370502087
+            ],
+            [
+              -63.19466191521384,
+              -17.777042138187213
+            ],
+            [
+              -63.19470282635665,
+              -17.77718605785681
+            ],
+            [
+              -63.19432930483771,
+              -17.777286359972223
+            ],
+            [
+              -63.19423545326195,
+              -17.776972748514297
+            ],
+            [
+              -63.19434659399076,
+              -17.776938373312007
+            ],
+            [
+              -63.194336327260274,
+              -17.776899616156726
+            ],
+            [
+              -63.194465345172304,
+              -17.77686427289747
+            ],
+            [
+              -63.194466154048584,
+              -17.776866484767467
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-24",
+        "nombre": "Módulo 229 - Biblioteca Veterinaria",
+        "modulo": "229",
+        "descripcion_publicada": "Módulo 229  Biblioteca Veterinaria  -17.77709574636532, -63.19444286722404",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77709574636532,
+          -63.19444286722404
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1247.31,
+        "perimetro_m": 175.58
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19544662158795,
+              -17.773340767666355
+            ],
+            [
+              -63.19547482586596,
+              -17.773403801120637
+            ],
+            [
+              -63.19544672578782,
+              -17.773416800217802
+            ],
+            [
+              -63.19553169281269,
+              -17.773617438404088
+            ],
+            [
+              -63.195341506620636,
+              -17.77369277595247
+            ],
+            [
+              -63.19525158924807,
+              -17.773482124028604
+            ],
+            [
+              -63.195299797507076,
+              -17.77346245674444
+            ],
+            [
+              -63.195276143438164,
+              -17.77340834294324
+            ],
+            [
+              -63.19544662158795,
+              -17.773340767666355
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-25",
+        "nombre": "Módulo 230 - Laboratorio Hidraulica Tecnología",
+        "modulo": "230",
+        "descripcion_publicada": "Módulo 230  Laboratorio Hidraulica Tecnología  -17.77709574636532, -63.19444286722404",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77352197191125,
+          -63.19538855750895
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 682.85,
+        "perimetro_m": 113.49
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19523631877162,
+              -17.773953480966384
+            ],
+            [
+              -63.195148350270856,
+              -17.77395953195716
+            ],
+            [
+              -63.195154289643355,
+              -17.774013712571318
+            ],
+            [
+              -63.195113398773486,
+              -17.77401571225427
+            ],
+            [
+              -63.19512229517369,
+              -17.774151486020884
+            ],
+            [
+              -63.195470841064534,
+              -17.774130037207115
+            ],
+            [
+              -63.1955554522293,
+              -17.774050783167468
+            ],
+            [
+              -63.19554902878403,
+              -17.773962082084807
+            ],
+            [
+              -63.19550995391205,
+              -17.773964305295323
+            ],
+            [
+              -63.195510934717205,
+              -17.773978843334646
+            ],
+            [
+              -63.19546748908152,
+              -17.77398334169419
+            ],
+            [
+              -63.1954638424736,
+              -17.77394491552451
+            ],
+            [
+              -63.19538310338703,
+              -17.77394939487283
+            ],
+            [
+              -63.19538641884016,
+              -17.774001142667757
+            ],
+            [
+              -63.1952435701035,
+              -17.774008877992415
+            ],
+            [
+              -63.19523840407628,
+              -17.77395444092501
+            ],
+            [
+              -63.19523631877162,
+              -17.773953480966384
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-26",
+        "nombre": "Módulo 232 - Módulo Aulas",
+        "modulo": "232",
+        "descripcion_publicada": "Módulo 232  Módulo Aulas  -17.774056, -63.195325",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774056179351476,
+          -63.19532503530067
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 781.41,
+        "perimetro_m": 144.65
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19559504748993,
+              -17.77456931727238
+            ],
+            [
+              -63.19559103175291,
+              -17.77470772098833
+            ],
+            [
+              -63.19525398230968,
+              -17.774717925742536
+            ],
+            [
+              -63.19525373296639,
+              -17.77468167609203
+            ],
+            [
+              -63.19523019415094,
+              -17.774683701736393
+            ],
+            [
+              -63.19523067822483,
+              -17.774718222077766
+            ],
+            [
+              -63.195158949972395,
+              -17.774718887557498
+            ],
+            [
+              -63.19515593840333,
+              -17.774670342137924
+            ],
+            [
+              -63.19522386712927,
+              -17.77458340869694
+            ],
+            [
+              -63.195593466222675,
+              -17.774567364436024
+            ],
+            [
+              -63.19559504748993,
+              -17.77456931727238
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-27",
+        "nombre": "Módulo 233 - Módulo Aulas",
+        "modulo": "233",
+        "descripcion_publicada": "Módulo 233  Módulo Aulas  -17.774646, -63.195388",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774646916442435,
+          -63.19538843333109
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 659.74,
+        "perimetro_m": 125.93
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.195216085146726,
+              -17.775007831145132
+            ],
+            [
+              -63.195232224355635,
+              -17.775220045536543
+            ],
+            [
+              -63.19518419818753,
+              -17.775223087467225
+            ],
+            [
+              -63.195181722614194,
+              -17.775245843501168
+            ],
+            [
+              -63.195202687529715,
+              -17.775264423573617
+            ],
+            [
+              -63.19521154411552,
+              -17.775382351842325
+            ],
+            [
+              -63.19498187680695,
+              -17.775396603794093
+            ],
+            [
+              -63.19496502036553,
+              -17.775170241389333
+            ],
+            [
+              -63.195022029914014,
+              -17.77516666732673
+            ],
+            [
+              -63.195019831718255,
+              -17.775125773998155
+            ],
+            [
+              -63.19499110350148,
+              -17.775126856283478
+            ],
+            [
+              -63.194965866824234,
+              -17.77514744106594
+            ],
+            [
+              -63.194925529071384,
+              -17.775117000382096
+            ],
+            [
+              -63.194951389170654,
+              -17.775086495849422
+            ],
+            [
+              -63.19494889386253,
+              -17.775071833507695
+            ],
+            [
+              -63.19478817978805,
+              -17.775081128186386
+            ],
+            [
+              -63.19478096702895,
+              -17.774957441488212
+            ],
+            [
+              -63.19497849893047,
+              -17.77494371339519
+            ],
+            [
+              -63.194982885049114,
+              -17.774993205583854
+            ],
+            [
+              -63.195043646211616,
+              -17.774989578227505
+            ],
+            [
+              -63.19504384951355,
+              -17.774939279213598
+            ],
+            [
+              -63.19512869350939,
+              -17.774931803871212
+            ],
+            [
+              -63.19513307097715,
+              -17.775003342875223
+            ],
+            [
+              -63.19512502786591,
+              -17.775005142651793
+            ],
+            [
+              -63.19512702978926,
+              -17.775019946849
+            ],
+            [
+              -63.19517402268947,
+              -17.77501873996104
+            ],
+            [
+              -63.19517499053394,
+              -17.77500820852751
+            ],
+            [
+              -63.19521546697558,
+              -17.775006824521085
+            ],
+            [
+              -63.195216085146726,
+              -17.775007831145132
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-28",
+        "nombre": "Módulo 234 - Biblioteca de Tecnología",
+        "modulo": "234",
+        "descripcion_publicada": "Módulo 234  Biblioteca de Tecnología  -17.775161837438418, -63.195114950658265",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775161837438418,
+          -63.195114950658265
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1447.72,
+        "perimetro_m": 224.79
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19509074091912,
+              -17.77602089147779
+            ],
+            [
+              -63.194893598556526,
+              -17.77606303499687
+            ],
+            [
+              -63.19502770900727,
+              -17.776661982724114
+            ],
+            [
+              -63.19522619247437,
+              -17.776618562274052
+            ],
+            [
+              -63.19509074091912,
+              -17.77602089147779
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-5",
+        "nombre": "Módulo 236 - Fac. Informática",
+        "modulo": "236",
+        "descripcion_publicada": "Módulo 236  Fac. Informática  -17.776340160314223, -63.19505989551545",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776340160314223,
+          -63.19505989551545
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1456.67,
+        "perimetro_m": 178.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19540069130407,
+              -17.777672458262074
+            ],
+            [
+              -63.19532412435571,
+              -17.777698393024494
+            ],
+            [
+              -63.195327052831516,
+              -17.777711979752894
+            ],
+            [
+              -63.195300353657615,
+              -17.77772226548298
+            ],
+            [
+              -63.195317894514034,
+              -17.777773602624663
+            ],
+            [
+              -63.1953457140299,
+              -17.77776554008983
+            ],
+            [
+              -63.19536081757269,
+              -17.777817170419155
+            ],
+            [
+              -63.19544000866158,
+              -17.777791924204664
+            ],
+            [
+              -63.19540083883888,
+              -17.77767087796248
+            ],
+            [
+              -63.19540069130407,
+              -17.777672458262074
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-29",
+        "nombre": "Módulo 237 -  Horno crematorio - Centro Interno",
+        "modulo": "237",
+        "descripcion_publicada": "Módulo 237  Horno crematorio - Centro Interno  -17.777743, -63.195372",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.777743879697752,
+          -63.19537275939908
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 139.46,
+        "perimetro_m": 51.24
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19511699258106,
+              -17.777532675261014
+            ],
+            [
+              -63.1948799065662,
+              -17.777593421586346
+            ],
+            [
+              -63.19488858732005,
+              -17.777627746849348
+            ],
+            [
+              -63.194730299136296,
+              -17.777672726089506
+            ],
+            [
+              -63.194754177427,
+              -17.777753168454268
+            ],
+            [
+              -63.194870535387864,
+              -17.7777218791921
+            ],
+            [
+              -63.19487646228332,
+              -17.777747889832582
+            ],
+            [
+              -63.19500764939485,
+              -17.77771638864651
+            ],
+            [
+              -63.19503001408529,
+              -17.777804086971585
+            ],
+            [
+              -63.194902487264386,
+              -17.777838291775367
+            ],
+            [
+              -63.19491414442618,
+              -17.777895052603128
+            ],
+            [
+              -63.195134271881,
+              -17.777837132429696
+            ],
+            [
+              -63.19514939270428,
+              -17.7779013364744
+            ],
+            [
+              -63.195249912447,
+              -17.777875096478965
+            ],
+            [
+              -63.19517945734937,
+              -17.777605331893426
+            ],
+            [
+              -63.195138433558185,
+              -17.77761341089031
+            ],
+            [
+              -63.19511699258106,
+              -17.777532675261014
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-30",
+        "nombre": "Módulo 238 -  Laboratorio Hospital para animales",
+        "modulo": "238",
+        "descripcion_publicada": "Módulo 238  Laboratorio Hospital para animales  -17.777714230276104, -63.19503212516483",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.777714230276104,
+          -63.19503212516483
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1151.89,
+        "perimetro_m": 204.21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19571623805328,
+              -17.773328282895676
+            ],
+            [
+              -63.19553368614673,
+              -17.773338850437156
+            ],
+            [
+              -63.19555364895123,
+              -17.77366970641515
+            ],
+            [
+              -63.19574374715492,
+              -17.773659655251876
+            ],
+            [
+              -63.19571752415415,
+              -17.773326703998805
+            ],
+            [
+              -63.19571623805328,
+              -17.773328282895676
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-31",
+        "nombre": "Módulo 240 - Editorial Universitaria-Archivo central",
+        "modulo": "240",
+        "descripcion_publicada": "Módulo 240  Editorial Universitaria-Archivo central  -17.773496810938, -63.19562941933866",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.773496810938,
+          -63.19562941933866
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 729.69,
+        "perimetro_m": 113.44
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.195542917949105,
+                -17.77595980014662
+              ],
+              [
+                -63.19533401396295,
+                -17.775995416972307
+              ],
+              [
+                -63.1953594938731,
+                -17.776204255616904
+              ],
+              [
+                -63.195577166113175,
+                -17.776184427204456
+              ],
+              [
+                -63.195542917949105,
+                -17.77595980014662
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.195542917949105,
+                -17.77595980014662
+              ],
+              [
+                -63.195545091935884,
+                -17.775959429495444
+              ],
+              [
+                -63.195542901611006,
+                -17.775959692988195
+              ],
+              [
+                -63.195542917949105,
+                -17.77595980014662
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-32",
+        "nombre": "Módulo 241 - Proyección",
+        "modulo": "241",
+        "descripcion_publicada": "Módulo 241  Proyección  -17.776080, -63.195434",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.7760808219043,
+          -63.195434355254264
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 552.23,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 94.56
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19618291430463,
+              -17.774040710282478
+            ],
+            [
+              -63.195810340049476,
+              -17.774061524921393
+            ],
+            [
+              -63.19574478215708,
+              -17.774137427957683
+            ],
+            [
+              -63.195750950563024,
+              -17.77423671006592
+            ],
+            [
+              -63.19585848869826,
+              -17.77423444254785
+            ],
+            [
+              -63.19586144917696,
+              -17.77425675854043
+            ],
+            [
+              -63.196200068556976,
+              -17.774233360395
+            ],
+            [
+              -63.19618652738562,
+              -17.774036274661228
+            ],
+            [
+              -63.19618291430463,
+              -17.774040710282478
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-33",
+        "nombre": "Módulo 242 - Módulo Aulas",
+        "modulo": "242",
+        "descripcion_publicada": "Módulo 242  Módulo Aulas  -17.77415075934566, -63.19597763418194",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77415075934566,
+          -63.19597763418194
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 970.17,
+        "perimetro_m": 133.87
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.196096993482186,
+              -17.774514275474502
+            ],
+            [
+              -63.196101511923345,
+              -17.77457342467089
+            ],
+            [
+              -63.19575421952828,
+              -17.77459829946916
+            ],
+            [
+              -63.19574769859712,
+              -17.774373519181566
+            ],
+            [
+              -63.195864627619855,
+              -17.774368433051848
+            ],
+            [
+              -63.195866846544746,
+              -17.774393522356377
+            ],
+            [
+              -63.19597483230042,
+              -17.7743879273295
+            ],
+            [
+              -63.19598075793628,
+              -17.77437823414597
+            ],
+            [
+              -63.196083289292005,
+              -17.774377521318755
+            ],
+            [
+              -63.19609481379679,
+              -17.774418395325142
+            ],
+            [
+              -63.19613843228116,
+              -17.774416845844172
+            ],
+            [
+              -63.19613496593753,
+              -17.774378171976522
+            ],
+            [
+              -63.1961985170817,
+              -17.774376337631438
+            ],
+            [
+              -63.19621043874041,
+              -17.774457839483247
+            ],
+            [
+              -63.19615201522997,
+              -17.77451505197351
+            ],
+            [
+              -63.196098223480746,
+              -17.774515184016764
+            ],
+            [
+              -63.196096993482186,
+              -17.774514275474502
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-34",
+        "nombre": "Módulo 243 - Módulo Aulas",
+        "modulo": "243",
+        "descripcion_publicada": "Módulo 243  Módulo Aulas  -17.77447760119385, -63.19594956138015",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77447760119385,
+          -63.19594956138015
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 975.71,
+        "perimetro_m": 151.35
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19575207266436,
+              -17.77542842943086
+            ],
+            [
+              -63.195449151132365,
+              -17.775452442396954
+            ],
+            [
+              -63.19545227411328,
+              -17.77549387006046
+            ],
+            [
+              -63.19534555950115,
+              -17.77550331819944
+            ],
+            [
+              -63.195357706683765,
+              -17.775630656366005
+            ],
+            [
+              -63.19545989752868,
+              -17.775622882255007
+            ],
+            [
+              -63.19546169273505,
+              -17.77565430123451
+            ],
+            [
+              -63.19576752761779,
+              -17.775625418546227
+            ],
+            [
+              -63.19576777300007,
+              -17.775591494442608
+            ],
+            [
+              -63.195861641543985,
+              -17.77558359167
+            ],
+            [
+              -63.19585347768502,
+              -17.775486279431988
+            ],
+            [
+              -63.19575581060734,
+              -17.775492379526483
+            ],
+            [
+              -63.19575090484018,
+              -17.775428569918773
+            ],
+            [
+              -63.19575207266436,
+              -17.77542842943086
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-35",
+        "nombre": "Módulo 244 - Oficinas Tecnología-Económicas",
+        "modulo": "244",
+        "descripcion_publicada": "Módulo 244  Oficinas Tecnología-Económicas  -17.775537147705165, -63.19542123512494",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775537147705165,
+          -63.19542123512494
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 985.97,
+        "perimetro_m": 151.42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.195845856227976,
+              -17.776105790271842
+            ],
+            [
+              -63.195795629526074,
+              -17.776111715210973
+            ],
+            [
+              -63.19579338874725,
+              -17.776134033999455
+            ],
+            [
+              -63.19577052114319,
+              -17.776136672596436
+            ],
+            [
+              -63.195766629886066,
+              -17.776112601064625
+            ],
+            [
+              -63.1957055595808,
+              -17.776118411679292
+            ],
+            [
+              -63.19570914068166,
+              -17.776178128494394
+            ],
+            [
+              -63.195678190384186,
+              -17.776185348955522
+            ],
+            [
+              -63.19568485244915,
+              -17.7762850166461
+            ],
+            [
+              -63.19571489243374,
+              -17.776284340360576
+            ],
+            [
+              -63.1957216645763,
+              -17.776356602501068
+            ],
+            [
+              -63.19586256141973,
+              -17.77634617202807
+            ],
+            [
+              -63.19586155112809,
+              -17.776316470825805
+            ],
+            [
+              -63.1958914310662,
+              -17.776311622272885
+            ],
+            [
+              -63.195889440457336,
+              -17.77627654855513
+            ],
+            [
+              -63.19591414868158,
+              -17.776268070694044
+            ],
+            [
+              -63.195908667013924,
+              -17.77616553575045
+            ],
+            [
+              -63.19588593946041,
+              -17.77616509753598
+            ],
+            [
+              -63.195882278296,
+              -17.776130204775896
+            ],
+            [
+              -63.195849747485,
+              -17.776129861805927
+            ],
+            [
+              -63.19584730670829,
+              -17.77610659996199
+            ],
+            [
+              -63.195845856227976,
+              -17.776105790271842
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-36",
+        "nombre": "Módulo 245 - Módulo Servicios #1",
+        "modulo": "245",
+        "descripcion_publicada": "Módulo 245  Módulo Servicios #1  -17.77415075934566, -63.19597763418194",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77623056774803,
+          -63.19579476906178
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 532.41,
+        "perimetro_m": 103.79
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19600422941522,
+              -17.776579414328083
+            ],
+            [
+              -63.19600773217334,
+              -17.776776604438936
+            ],
+            [
+              -63.19595989630929,
+              -17.77677918405334
+            ],
+            [
+              -63.195956278583154,
+              -17.776816148142146
+            ],
+            [
+              -63.19588590054869,
+              -17.776820445031646
+            ],
+            [
+              -63.195885910429595,
+              -17.77685395176539
+            ],
+            [
+              -63.19604196758419,
+              -17.77685223386058
+            ],
+            [
+              -63.196044589377095,
+              -17.77695351855499
+            ],
+            [
+              -63.19588503863143,
+              -17.776954376276038
+            ],
+            [
+              -63.19588502415425,
+              -17.776906327741983
+            ],
+            [
+              -63.19569747047318,
+              -17.77690890260412
+            ],
+            [
+              -63.19569389642781,
+              -17.776928640075113
+            ],
+            [
+              -63.195787664760175,
+              -17.776932930096194
+            ],
+            [
+              -63.19578590913876,
+              -17.77698010305565
+            ],
+            [
+              -63.195812946568736,
+              -17.77698010305565
+            ],
+            [
+              -63.19581560667393,
+              -17.776925207869255
+            ],
+            [
+              -63.1958715072133,
+              -17.776928640075113
+            ],
+            [
+              -63.195867925216206,
+              -17.7769861046158
+            ],
+            [
+              -63.196145497650505,
+              -17.7769861046158
+            ],
+            [
+              -63.196145289032046,
+              -17.777120576486254
+            ],
+            [
+              -63.1956942080098,
+              -17.77711629790946
+            ],
+            [
+              -63.19569164478713,
+              -17.777198401028357
+            ],
+            [
+              -63.19564662159944,
+              -17.777183014009125
+            ],
+            [
+              -63.19565285100151,
+              -17.777147097836405
+            ],
+            [
+              -63.195561921980655,
+              -17.777142820877216
+            ],
+            [
+              -63.195567123843375,
+              -17.776712943991413
+            ],
+            [
+              -63.19563754412354,
+              -17.776707779809954
+            ],
+            [
+              -63.19563465625508,
+              -17.77662165430054
+            ],
+            [
+              -63.195846989958326,
+              -17.776622516077808
+            ],
+            [
+              -63.195846063540245,
+              -17.776582863438833
+            ],
+            [
+              -63.195877900250366,
+              -17.7765797452261
+            ],
+            [
+              -63.19588172365104,
+              -17.776583392125374
+            ],
+            [
+              -63.195885928214025,
+              -17.7765797452261
+            ],
+            [
+              -63.19600329214522,
+              -17.776578286341262
+            ],
+            [
+              -63.19600422941522,
+              -17.776579414328083
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-37",
+        "nombre": "Módulo 246 - Hospital de Veterinaria",
+        "modulo": "246",
+        "descripcion_publicada": "Módulo 246  Hospital de Veterinaria  -17.776717, -63.195734",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77671743798801,
+          -63.19573466765199
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 2708.85,
+        "perimetro_m": 379.43
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19610381297312,
+              -17.77719541854559
+            ],
+            [
+              -63.19610381515531,
+              -17.777203154887104
+            ],
+            [
+              -63.19602867245236,
+              -17.77731385568984
+            ],
+            [
+              -63.19602282305007,
+              -17.777315569237615
+            ],
+            [
+              -63.19594391831349,
+              -17.777264126394613
+            ],
+            [
+              -63.195944356734245,
+              -17.77725940702871
+            ],
+            [
+              -63.19601896716131,
+              -17.777144229871496
+            ],
+            [
+              -63.196025281382774,
+              -17.777142077454386
+            ],
+            [
+              -63.1961042637571,
+              -17.77719498869915
+            ],
+            [
+              -63.19610381297312,
+              -17.77719541854559
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-38",
+        "nombre": "Modulo 247 - Hospital Escuela de Veterinaria",
+        "modulo": "",
+        "descripcion_publicada": "Módulo 247  Hospital Escuela de Veterinaria  -17.776717, -63.195734",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.777228,
+          -63.196024
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 174.12,
+        "perimetro_m": 52.77
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1958078563202,
+              -17.777301063781522
+            ],
+            [
+              -63.19585683677822,
+              -17.777457193122302
+            ],
+            [
+              -63.19548216794888,
+              -17.777565621801216
+            ],
+            [
+              -63.19543700566892,
+              -17.777408945212088
+            ],
+            [
+              -63.19561855212302,
+              -17.777355026575606
+            ],
+            [
+              -63.195611774324476,
+              -17.77734375441929
+            ],
+            [
+              -63.195617632001074,
+              -17.777303480970787
+            ],
+            [
+              -63.19564973144114,
+              -17.777280917086713
+            ],
+            [
+              -63.19568693873279,
+              -17.77728252904906
+            ],
+            [
+              -63.19570640021368,
+              -17.777299452272345
+            ],
+            [
+              -63.19571063903197,
+              -17.77731476001712
+            ],
+            [
+              -63.19571064990686,
+              -17.777329258812756
+            ],
+            [
+              -63.19580870176685,
+              -17.777299452272345
+            ],
+            [
+              -63.1958078563202,
+              -17.777301063781522
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-39",
+        "nombre": "Modulo 248 - Laboratorio Morfosiológico",
+        "modulo": "",
+        "descripcion_publicada": "Módulo 248  Laboratorio Morfosiológico  -17.777422, -63.195652",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77742293247968,
+          -63.195652345240106
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 807.09,
+        "perimetro_m": 129.05
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.19574410726067,
+                -17.77780845708011
+              ],
+              [
+                -63.195314903497575,
+                -17.777978959913312
+              ],
+              [
+                -63.19542442523282,
+                -17.778205042438557
+              ],
+              [
+                -63.1958456055856,
+                -17.77803928908679
+              ],
+              [
+                -63.19574410726067,
+                -17.77780845708011
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.19574410726067,
+                -17.77780845708011
+              ],
+              [
+                -63.195744324948954,
+                -17.777808370602614
+              ],
+              [
+                -63.19574274070618,
+                -17.777805349201074
+              ],
+              [
+                -63.19574410726067,
+                -17.77780845708011
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-40",
+        "nombre": "Modulo 249 - Cancha Polifuncional",
+        "modulo": "",
+        "descripcion_publicada": "Módulo 249  Cancha Polifuncional  -17.778014, -63.195595",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.778014203973086,
+          -63.195595251871524
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1348.2,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 153.63
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19654241041101,
+              -17.773289885561866
+            ],
+            [
+              -63.19655143678516,
+              -17.773449179162455
+            ],
+            [
+              -63.19620924562487,
+              -17.77346613706662
+            ],
+            [
+              -63.196201479537635,
+              -17.773274501902208
+            ],
+            [
+              -63.19629647295429,
+              -17.773270452975993
+            ],
+            [
+              -63.19629986588758,
+              -17.77330202802935
+            ],
+            [
+              -63.196542413369244,
+              -17.773288266397643
+            ],
+            [
+              -63.19654241041101,
+              -17.773289885561866
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-41",
+        "nombre": "Módulo 250 -  Laboratorio Cs. de la Salud Humana",
+        "modulo": "250",
+        "descripcion_publicada": "Módulo 250  Laboratorio Cs. de la Salud Humana  -17.773370, -63.196371",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77337,
+          -63.196371
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 677.25,
+        "perimetro_m": 114.76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19638821248127,
+              -17.77353159941903
+            ],
+            [
+              -63.19587741333751,
+              -17.773577691037616
+            ],
+            [
+              -63.19590122428859,
+              -17.7738223761351
+            ],
+            [
+              -63.19641134782023,
+              -17.77377752857609
+            ],
+            [
+              -63.19639750549875,
+              -17.773612525466334
+            ],
+            [
+              -63.19641991370233,
+              -17.773611401980233
+            ],
+            [
+              -63.196417634319005,
+              -17.773569823372227
+            ],
+            [
+              -63.1963952210654,
+              -17.773570947365002
+            ],
+            [
+              -63.196390572051044,
+              -17.77353159941903
+            ],
+            [
+              -63.19638821248127,
+              -17.77353159941903
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-42",
+        "nombre": "Módulo 251 - Fac. de Tecnología - Lab Especialidades",
+        "modulo": "251",
+        "descripcion_publicada": "Módulo 251  Fac. de Tecnología - Lab Especialidades  -17.773674, -63.196143",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.773674296017163,
+          -63.19614393761728
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1497.25,
+        "perimetro_m": 168.25
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -63.196680915575385,
+              -17.773851840563424
+            ],
+            [
+              -63.196349646865386,
+              -17.77387818138405
+            ],
+            [
+              -63.19636230146129,
+              -17.774049067668486
+            ],
+            [
+              -63.19669992393413,
+              -17.774024606581364
+            ],
+            [
+              -63.19675980310826,
+              -17.77395174753515
+            ],
+            [
+              -63.19674962483195,
+              -17.773807501785555
+            ],
+            [
+              -63.19667916103259,
+              -17.77381469419676
+            ],
+            [
+              -63.196680915575385,
+              -17.773851840563424
+            ]
+          ],
+          [
+            [
+              -63.196680915575385,
+              -17.773851840563424
+            ],
+            [
+              -63.19668094540059,
+              -17.773851838191874
+            ],
+            [
+              -63.19668094374976,
+              -17.77385243705848
+            ],
+            [
+              -63.196680915575385,
+              -17.773851840563424
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-43",
+        "nombre": "Módulo 252 - Módulo Aulas",
+        "modulo": "252",
+        "descripcion_publicada": "Módulo 252  Módulo Aulas  -17.773940, -63.196557",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77394,
+          -63.196557
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 824.23,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 128.14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19649148400289,
+              -17.774322168663474
+            ],
+            [
+              -63.196431073318465,
+              -17.774326968339196
+            ],
+            [
+              -63.19643169854241,
+              -17.774348561073296
+            ],
+            [
+              -63.196404018381855,
+              -17.774350959679595
+            ],
+            [
+              -63.19640275740235,
+              -17.7743251685159
+            ],
+            [
+              -63.196350533902404,
+              -17.774331767546315
+            ],
+            [
+              -63.19634991945074,
+              -17.774354557368255
+            ],
+            [
+              -63.19631846870455,
+              -17.774356955681398
+            ],
+            [
+              -63.19631913290604,
+              -17.77439351542874
+            ],
+            [
+              -63.19629901442964,
+              -17.774396510920837
+            ],
+            [
+              -63.196302906018545,
+              -17.774501835777812
+            ],
+            [
+              -63.19632865778978,
+              -17.774500640175305
+            ],
+            [
+              -63.196331831282066,
+              -17.77454007965052
+            ],
+            [
+              -63.19636448032962,
+              -17.774539482319994
+            ],
+            [
+              -63.196367003731325,
+              -17.774564563942064
+            ],
+            [
+              -63.19650699275097,
+              -17.77455560769549
+            ],
+            [
+              -63.19650391511631,
+              -17.774489280496837
+            ],
+            [
+              -63.196532188359896,
+              -17.774485692682248
+            ],
+            [
+              -63.19652664903472,
+              -17.774386325500814
+            ],
+            [
+              -63.196499174135425,
+              -17.774385573589356
+            ],
+            [
+              -63.196491615339596,
+              -17.774321708022995
+            ],
+            [
+              -63.19649148400289,
+              -17.774322168663474
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-44",
+        "nombre": "Módulo 253 - Módulo Servicios #2",
+        "modulo": "253",
+        "descripcion_publicada": "Módulo 253  Módulo Servicios #2  -17.774444, -63.196417",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774444939588037,
+          -63.196417796285786
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 521.26,
+        "perimetro_m": 103.66
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.1967537430838,
+                -17.77463684752853
+              ],
+              [
+                -63.19668766425258,
+                -17.77464041317471
+              ],
+              [
+                -63.19668639018338,
+                -17.774649410736785
+              ],
+              [
+                -63.196417127248864,
+                -17.77466740091097
+              ],
+              [
+                -63.196419715123305,
+                -17.77474049303848
+              ],
+              [
+                -63.196392063009,
+                -17.77474468354508
+              ],
+              [
+                -63.196362480859165,
+                -17.774718936200316
+              ],
+              [
+                -63.196332985957035,
+                -17.774748275123088
+              ],
+              [
+                -63.19631661382664,
+                -17.774733308479355
+              ],
+              [
+                -63.19619467067962,
+                -17.77473630217358
+              ],
+              [
+                -63.196198244266824,
+                -17.774869038172454
+              ],
+              [
+                -63.19628800743947,
+                -17.774866649712692
+              ],
+              [
+                -63.19628415745879,
+                -17.774831406392465
+              ],
+              [
+                -63.19632622615595,
+                -17.77482782090418
+              ],
+              [
+                -63.196332621480664,
+                -17.7748893353739
+              ],
+              [
+                -63.196409182409184,
+                -17.774880978722265
+              ],
+              [
+                -63.19640790467152,
+                -17.774860678054324
+              ],
+              [
+                -63.19667036377581,
+                -17.774837979105413
+              ],
+              [
+                -63.19666481394182,
+                -17.774771015671547
+              ],
+              [
+                -63.19669435768794,
+                -17.7747656307059
+              ],
+              [
+                -63.19673199670751,
+                -17.774795539694964
+              ],
+              [
+                -63.19676160572848,
+                -17.774762638801903
+              ],
+              [
+                -63.1967537430838,
+                -17.77463684752853
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.1967537430838,
+                -17.77463684752853
+              ],
+              [
+                -63.19675437021061,
+                -17.77463681368846
+              ],
+              [
+                -63.1967537409686,
+                -17.77463681368846
+              ],
+              [
+                -63.1967537430838,
+                -17.77463684752853
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-45",
+        "nombre": "Módulo 254 - Fac. Humanidades",
+        "modulo": "254",
+        "descripcion_publicada": "Módulo 254  Fac. Humanidades  -17.774763, -63.196488",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774763237197675,
+          -63.196488864909
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1039.88,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 184.32
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19677249922806,
+              -17.776128220946944
+            ],
+            [
+              -63.19678224541882,
+              -17.776258640580195
+            ],
+            [
+              -63.19670784015297,
+              -17.776264714820996
+            ],
+            [
+              -63.19670715068909,
+              -17.77623906348242
+            ],
+            [
+              -63.19643857020414,
+              -17.776249865497448
+            ],
+            [
+              -63.19643259807488,
+              -17.77607542509719
+            ],
+            [
+              -63.19667463165406,
+              -17.776057815281135
+            ],
+            [
+              -63.196676728935614,
+              -17.776126867836297
+            ],
+            [
+              -63.19670155920731,
+              -17.776126191268133
+            ],
+            [
+              -63.19673209864743,
+              -17.776090998342937
+            ],
+            [
+              -63.19677178891605,
+              -17.776128897489357
+            ],
+            [
+              -63.19677249922806,
+              -17.776128220946944
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-46",
+        "nombre": "Módulo 255 - Fac. Cs. Económicas",
+        "modulo": "255",
+        "descripcion_publicada": "Módulo 255   Fac. Cs. Económicas  -17.774763, -63.196488",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776162037955586,
+          -63.19659799155795
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 670.8,
+        "perimetro_m": 120.18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -63.196277707141896,
+              -17.776236534119086
+            ],
+            [
+              -63.196253413084854,
+              -17.77621625736016
+            ],
+            [
+              -63.19614458137495,
+              -17.776220248769818
+            ],
+            [
+              -63.19615154319808,
+              -17.776329518521223
+            ],
+            [
+              -63.19617998301351,
+              -17.77632872159394
+            ],
+            [
+              -63.1962015669558,
+              -17.77665781886988
+            ],
+            [
+              -63.19631838012103,
+              -17.776653854171258
+            ],
+            [
+              -63.196319979177176,
+              -17.77659197358568
+            ],
+            [
+              -63.19640179292667,
+              -17.77659197358568
+            ],
+            [
+              -63.19638659850433,
+              -17.776319954757213
+            ],
+            [
+              -63.19629959643524,
+              -17.776321548815304
+            ],
+            [
+              -63.19629538531113,
+              -17.776300025745456
+            ],
+            [
+              -63.19632464046457,
+              -17.776272912515594
+            ],
+            [
+              -63.196277707141896,
+              -17.776236534119086
+            ]
+          ],
+          [
+            [
+              -63.196277707141896,
+              -17.776236534119086
+            ],
+            [
+              -63.19632129294587,
+              -17.776272912515594
+            ],
+            [
+              -63.196252577151675,
+              -17.776217055661206
+            ],
+            [
+              -63.196277707141896,
+              -17.776236534119086
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-47",
+        "nombre": "Módulo 256 - Fac. Cs. Económicas",
+        "modulo": "256",
+        "descripcion_publicada": "Módulo 256   Fac. Cs. Económicas  -17.776430, -63.196273",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776430919112926,
+          -63.19627348856504
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 926.63,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 166.15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.19621990275445,
+                -17.776687662022585
+              ],
+              [
+                -63.19621628207775,
+                -17.77668768372223
+              ],
+              [
+                -63.19622209413058,
+                -17.776909559600483
+              ],
+              [
+                -63.19644779089844,
+                -17.776895978348648
+              ],
+              [
+                -63.196442374450214,
+                -17.776754916215197
+              ],
+              [
+                -63.196469161424034,
+                -17.776731945321103
+              ],
+              [
+                -63.196462379031544,
+                -17.776725626294315
+              ],
+              [
+                -63.19621990275445,
+                -17.776687662022585
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.196462379031544,
+                -17.776725626294315
+              ],
+              [
+                -63.196464693492196,
+                -17.77672598866714
+              ],
+              [
+                -63.19638781127016,
+                -17.776654469056666
+              ],
+              [
+                -63.19638698188285,
+                -17.776655380197187
+              ],
+              [
+                -63.196462379031544,
+                -17.776725626294315
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.19638698188285,
+                -17.776655380197187
+              ],
+              [
+                -63.19638691825166,
+                -17.776655320913207
+              ],
+              [
+                -63.19635743995913,
+                -17.77668602307162
+              ],
+              [
+                -63.196215895060774,
+                -17.776687034541936
+              ],
+              [
+                -63.19621990275445,
+                -17.776687662022585
+              ],
+              [
+                -63.19635835189436,
+                -17.776686832261333
+              ],
+              [
+                -63.19638698188285,
+                -17.776655380197187
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-48",
+        "nombre": "Módulo 257 - Biblioteca Cs. Económicas",
+        "modulo": "257",
+        "descripcion_publicada": "Módulo 257  Biblioteca Cs. Económicas  -17.776790249119244, -63.19633476672614",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776790249119244,
+          -63.19633476672614
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 531.91,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 157.68
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19675533859507,
+              -17.77791737490189
+            ],
+            [
+              -63.19645547265449,
+              -17.777973747963685
+            ],
+            [
+              -63.19651441756277,
+              -17.77826231443254
+            ],
+            [
+              -63.19680289823542,
+              -17.7782078126
+            ],
+            [
+              -63.19676089091212,
+              -17.77791737490189
+            ],
+            [
+              -63.19675533859507,
+              -17.77791737490189
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-49",
+        "nombre": "Módulo 258 - Laboratorio Fac. Verterinarias",
+        "modulo": "258",
+        "descripcion_publicada": "Módulo 258  Laboratorio Fac. Verterinarias  -17.776790249119244, -63.19633476672614",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.778058266255954,
+          -63.1965497547488
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1043.58,
+        "perimetro_m": 129.17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19653749244388,
+              -17.77349996367765
+            ],
+            [
+              -63.19654709662558,
+              -17.773596888779664
+            ],
+            [
+              -63.19652481047362,
+              -17.77360087015188
+            ],
+            [
+              -63.19653027478097,
+              -17.77367383611407
+            ],
+            [
+              -63.196789249720865,
+              -17.77365261471202
+            ],
+            [
+              -63.1967851984339,
+              -17.773604851378863
+            ],
+            [
+              -63.196821417697905,
+              -17.77359954304376
+            ],
+            [
+              -63.19687141597035,
+              -17.773643329043594
+            ],
+            [
+              -63.19699458902166,
+              -17.7734601063475
+            ],
+            [
+              -63.19653749834515,
+              -17.77349597860328
+            ],
+            [
+              -63.19653749244388,
+              -17.77349996367765
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-50",
+        "nombre": "Módulo 260 - Lab. Física - Química",
+        "modulo": "260",
+        "descripcion_publicada": "Módulo 260  Lab. Física - Química  -17.773550, -63.196721",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77355042863826,
+          -63.196721271030725
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 785.64,
+        "perimetro_m": 138.4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.196993396411095,
+                -17.773462711227644
+              ],
+              [
+                -63.1968450250583,
+                -17.773622101673567
+              ],
+              [
+                -63.196871411964906,
+                -17.77364465561554
+              ],
+              [
+                -63.19687267978116,
+                -17.773685771329212
+              ],
+              [
+                -63.196825338229615,
+                -17.77369107544739
+              ],
+              [
+                -63.19684547866077,
+                -17.773945368571574
+              ],
+              [
+                -63.19691364150067,
+                -17.77393346189598
+              ],
+              [
+                -63.19691511720711,
+                -17.773906997932528
+              ],
+              [
+                -63.19702778581844,
+                -17.773897734018874
+              ],
+              [
+                -63.19700785476672,
+                -17.773643329043594
+              ],
+              [
+                -63.19701900244189,
+                -17.77364067584928
+              ],
+              [
+                -63.1970164478393,
+                -17.773578307108593
+              ],
+              [
+                -63.19700251172931,
+                -17.773580961827932
+              ],
+              [
+                -63.196993396411095,
+                -17.773462711227644
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.196993396411095,
+                -17.773462711227644
+              ],
+              [
+                -63.196994584259826,
+                -17.773461435160968
+              ],
+              [
+                -63.19699319561455,
+                -17.7734601063475
+              ],
+              [
+                -63.196993396411095,
+                -17.773462711227644
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-51",
+        "nombre": "Módulo 261 - Lab. Física - Química",
+        "modulo": "261",
+        "descripcion_publicada": "Módulo 261  Lab. Física - Química  -17.773758, -63.196937",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.773758680238558,
+          -63.196937859351664
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 767.97,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 139.17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19693174306708,
+              -17.77432502268897
+            ],
+            [
+              -63.196670683091824,
+              -17.774343970635073
+            ],
+            [
+              -63.19666790102323,
+              -17.774328181260287
+            ],
+            [
+              -63.19658344602789,
+              -17.77432607557229
+            ],
+            [
+              -63.19658872587857,
+              -17.77445800820057
+            ],
+            [
+              -63.19660526427491,
+              -17.77446010743907
+            ],
+            [
+              -63.19664114936546,
+              -17.774495778808657
+            ],
+            [
+              -63.196675815430964,
+              -17.774466404539425
+            ],
+            [
+              -63.196698410035864,
+              -17.774466929255752
+            ],
+            [
+              -63.196703986353796,
+              -17.774530896651868
+            ],
+            [
+              -63.19697053980417,
+              -17.774514651666863
+            ],
+            [
+              -63.19697656782927,
+              -17.77452880086993
+            ],
+            [
+              -63.19704872334137,
+              -17.77452303694315
+            ],
+            [
+              -63.1970435721271,
+              -17.774401289976808
+            ],
+            [
+              -63.19699952757625,
+              -17.774370273393146
+            ],
+            [
+              -63.196968018878536,
+              -17.77440076445859
+            ],
+            [
+              -63.19693768666495,
+              -17.77440076445859
+            ],
+            [
+              -63.19693174477477,
+              -17.774323969781307
+            ],
+            [
+              -63.19693174306708,
+              -17.77432502268897
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-52",
+        "nombre": "Módulo 262 - Fac. Humanidades",
+        "modulo": "262",
+        "descripcion_publicada": "Módulo 262  Fac. Humanidades  -17.774433, -63.196821",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774433,
+          -63.196821
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 886.57,
+        "perimetro_m": 148.34
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19692807783076,
+              -17.774727094833906
+            ],
+            [
+              -63.196920377885164,
+              -17.77464487884636
+            ],
+            [
+              -63.19682765093077,
+              -17.774657340084346
+            ],
+            [
+              -63.19683540259658,
+              -17.774727094833906
+            ],
+            [
+              -63.196813210070104,
+              -17.77472958519101
+            ],
+            [
+              -63.19675311707151,
+              -17.774794313083646
+            ],
+            [
+              -63.196754380725864,
+              -17.774846563251444
+            ],
+            [
+              -63.19684048200119,
+              -17.77484407575662
+            ],
+            [
+              -63.19684436499334,
+              -17.774868947965047
+            ],
+            [
+              -63.19673349050697,
+              -17.774872678271805
+            ],
+            [
+              -63.19675675390242,
+              -17.7751409011575
+            ],
+            [
+              -63.196734604862016,
+              -17.77514710164141
+            ],
+            [
+              -63.19674238236368,
+              -17.77519917076461
+            ],
+            [
+              -63.19687521274969,
+              -17.77519917076461
+            ],
+            [
+              -63.1969026223356,
+              -17.77515826155893
+            ],
+            [
+              -63.19686879704949,
+              -17.77512849905297
+            ],
+            [
+              -63.19687274943186,
+              -17.77509624649113
+            ],
+            [
+              -63.196939200382474,
+              -17.775095005803365
+            ],
+            [
+              -63.1969239742633,
+              -17.77484283198646
+            ],
+            [
+              -63.1969487692558,
+              -17.774837856754317
+            ],
+            [
+              -63.196943666391064,
+              -17.77477066728204
+            ],
+            [
+              -63.19687709898294,
+              -17.774779379532475
+            ],
+            [
+              -63.19687715439558,
+              -17.7747395460092
+            ],
+            [
+              -63.19692676033314,
+              -17.774734565722426
+            ],
+            [
+              -63.19692807783076,
+              -17.774727094833906
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-53",
+        "nombre": "Módulo 263 - Fac. Humanidades",
+        "modulo": "263",
+        "descripcion_publicada": "Módulo 261  Lab. Física - Química  -17.775019, -63.196824",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775019,
+          -63.196824
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 981.55,
+        "perimetro_m": 197.05
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19699655636167,
+              -17.77630177516899
+            ],
+            [
+              -63.19695972639593,
+              -17.776262617323226
+            ],
+            [
+              -63.19681914481869,
+              -17.77627523056279
+            ],
+            [
+              -63.196827504653726,
+              -17.77634753410713
+            ],
+            [
+              -63.196851844625144,
+              -17.77634355660112
+            ],
+            [
+              -63.19686847207353,
+              -17.776596210434164
+            ],
+            [
+              -63.19694896468168,
+              -17.776586971652108
+            ],
+            [
+              -63.196948979766816,
+              -17.7765717902286
+            ],
+            [
+              -63.19697535669373,
+              -17.77656716894981
+            ],
+            [
+              -63.19698362929262,
+              -17.77660940595601
+            ],
+            [
+              -63.197061340022074,
+              -17.776603468369103
+            ],
+            [
+              -63.197045152693974,
+              -17.776356813819035
+            ],
+            [
+              -63.19697005252766,
+              -17.776358139362628
+            ],
+            [
+              -63.196966601791445,
+              -17.776335600714717
+            ],
+            [
+              -63.196998640608484,
+              -17.776303765491605
+            ],
+            [
+              -63.19699655636167,
+              -17.77630177516899
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-54",
+        "nombre": "Módulo 264 - Fac. Cs. Económicas",
+        "modulo": "264",
+        "descripcion_publicada": "Módulo 264  Fac. Cs. Económicas  -17.776436, -63.196947",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776436743631706,
+          -63.196947385982966
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 693.19,
+        "perimetro_m": 128.68
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.196865178795235,
+                -17.776709502893
+              ],
+              [
+                -63.196835995004506,
+                -17.776713206993833
+              ],
+              [
+                -63.19683255713845,
+                -17.776639106232736
+              ],
+              [
+                -63.196567103544965,
+                -17.776654331625465
+              ],
+              [
+                -63.19656846986695,
+                -17.77664241646454
+              ],
+              [
+                -63.196476747867216,
+                -17.77664705044944
+              ],
+              [
+                -63.19647922625571,
+                -17.776787866749174
+              ],
+              [
+                -63.19652511521113,
+                -17.776822848705905
+              ],
+              [
+                -63.19657843533265,
+                -17.7767680556136
+              ],
+              [
+                -63.19659649019739,
+                -17.776772018420374
+              ],
+              [
+                -63.196601461332534,
+                -17.776839341780956
+              ],
+              [
+                -63.196869939346854,
+                -17.776819549487584
+              ],
+              [
+                -63.196865178795235,
+                -17.776709502893
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.196865178795235,
+                -17.776709502893
+              ],
+              [
+                -63.19686725101943,
+                -17.776709239879622
+              ],
+              [
+                -63.19686516741743,
+                -17.776709239879622
+              ],
+              [
+                -63.196865178795235,
+                -17.776709502893
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-55",
+        "nombre": "Módulo 265 - Fac. Cs. Económicas",
+        "modulo": "265",
+        "descripcion_publicada": "Módulo 265  Fac. Cs. Económicas  -17.776735, -63.196675",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776735681822515,
+          -63.19667558555872
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 763.97,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 131.34
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1977789679857,
+              -17.77338227765364
+            ],
+            [
+              -63.19734333649484,
+              -17.773415924181606
+            ],
+            [
+              -63.1973889457639,
+              -17.774038109871896
+            ],
+            [
+              -63.19783410212088,
+              -17.774000649091604
+            ],
+            [
+              -63.19778104491209,
+              -17.773380298227806
+            ],
+            [
+              -63.1977789679857,
+              -17.77338227765364
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-56",
+        "nombre": "Módulo 270 - Coliseo Deportivo",
+        "modulo": "270",
+        "descripcion_publicada": "Módulo 270  Coliseo Deportivo  -17.776735, -63.196675",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77367891725949,
+          -63.197534038113076
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 3235.13,
+        "perimetro_m": 231.96
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.19754964621361,
+                -17.774799447502833
+              ],
+              [
+                -63.197576441076365,
+                -17.77504625570242
+              ],
+              [
+                -63.197647620653996,
+                -17.775039516746574
+              ],
+              [
+                -63.19759513036973,
+                -17.775104256210142
+              ],
+              [
+                -63.197693370444746,
+                -17.775175939034398
+              ],
+              [
+                -63.19773682783678,
+                -17.775138549338692
+              ],
+              [
+                -63.19773276404704,
+                -17.775116728569742
+              ],
+              [
+                -63.19776800106708,
+                -17.775112051720285
+              ],
+              [
+                -63.19773981362406,
+                -17.774789303537034
+              ],
+              [
+                -63.19762217633411,
+                -17.774795563404815
+              ],
+              [
+                -63.19773558330536,
+                -17.77479331255661
+              ],
+              [
+                -63.19754964621361,
+                -17.774799447502833
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.19762217633411,
+                -17.774795563404815
+              ],
+              [
+                -63.197549381389905,
+                -17.774797008204615
+              ],
+              [
+                -63.19754964356564,
+                -17.7747994231124
+              ],
+              [
+                -63.19762217633411,
+                -17.774795563404815
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.19754964356564,
+                -17.7747994231124
+              ],
+              [
+                -63.197548432905194,
+                -17.77479948753563
+              ],
+              [
+                -63.19754964621361,
+                -17.774799447502833
+              ],
+              [
+                -63.19754964356564,
+                -17.7747994231124
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-57",
+        "nombre": "Módulo 272 - Fac. Cs. de la Salud Humana",
+        "modulo": "272",
+        "descripcion_publicada": "Módulo 272  Fac. Cs. de la Salud Humana  -17.774959, -63.197663",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774959919564978,
+          -63.19766376865593
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 724.88,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 165.68
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.197599478079724,
+              -17.77624037883257
+            ],
+            [
+              -63.197130212299044,
+              -17.77627547283754
+            ],
+            [
+              -63.19716574936997,
+              -17.776834030648388
+            ],
+            [
+              -63.19764963143355,
+              -17.776813789090454
+            ],
+            [
+              -63.197601417375694,
+              -17.77624037883257
+            ],
+            [
+              -63.197599478079724,
+              -17.77624037883257
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-58",
+        "nombre": "Módulo 273 - Estacionamiento Vertical y Cancha Polifuncional",
+        "modulo": "273",
+        "descripcion_publicada": "Módulo 273  Estacionamiento Vertical y Cancha Polifuncional  -17.776546, -63.197374",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776546714426956,
+          -63.19737465523832
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 3186.03,
+        "perimetro_m": 227.08
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1977226486936,
+              -17.77736306141557
+            ],
+            [
+              -63.19772399493533,
+              -17.777463180906892
+            ],
+            [
+              -63.197493603938554,
+              -17.777475518224747
+            ],
+            [
+              -63.197496477104835,
+              -17.777382269335362
+            ],
+            [
+              -63.1977154444928,
+              -17.77736443351887
+            ],
+            [
+              -63.1977226486936,
+              -17.77736306141557
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-59",
+        "nombre": "Módulo 274 - Canal 11 Televisión Universitaria",
+        "modulo": "274",
+        "descripcion_publicada": "Módulo 274  Canal 11 Televisión Universitaria  -17.777415, -63.197610",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.777415,
+          -63.19761
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 257.88,
+        "perimetro_m": 69.96
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.197994226669195,
+              -17.774560309756808
+            ],
+            [
+              -63.19773334072701,
+              -17.77457929017261
+            ],
+            [
+              -63.19774026250434,
+              -17.77469960258756
+            ],
+            [
+              -63.19776708766655,
+              -17.77469814570398
+            ],
+            [
+              -63.19777321035771,
+              -17.774763670316304
+            ],
+            [
+              -63.19810420666373,
+              -17.77473746909547
+            ],
+            [
+              -63.19809763452646,
+              -17.77462379751941
+            ],
+            [
+              -63.19807010570368,
+              -17.774593156668146
+            ],
+            [
+              -63.19803856829081,
+              -17.77462963209186
+            ],
+            [
+              -63.1979986832567,
+              -17.774633278411628
+            ],
+            [
+              -63.19799499254137,
+              -17.77456103988473
+            ],
+            [
+              -63.197994226669195,
+              -17.774560309756808
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-60",
+        "nombre": "Módulo 280 - Fac. Cs. de la Salud Humana",
+        "modulo": "280",
+        "descripcion_publicada": "Módulo 280  Fac. Cs. de la Salud Humana  -17.774659, -63.197914",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774659,
+          -63.197914
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 693.69,
+        "perimetro_m": 121.11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19842658786072,
+              -17.774814340943635
+            ],
+            [
+              -63.198191778987365,
+              -17.77482543696395
+            ],
+            [
+              -63.19821060335299,
+              -17.7751468677572
+            ],
+            [
+              -63.19827449225119,
+              -17.775183770047576
+            ],
+            [
+              -63.19844311135664,
+              -17.775180080223876
+            ],
+            [
+              -63.198428542248806,
+              -17.774808792627496
+            ],
+            [
+              -63.19842658786072,
+              -17.774814340943635
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-61",
+        "nombre": "Módulo 281 - Fac. Cs. de Odontología",
+        "modulo": "281",
+        "descripcion_publicada": "Módulo 280  Fac. Cs. de Odontología  -17.774995, -63.198321",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774995474047046,
+          -63.19832141324879
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 982.53,
+        "perimetro_m": 128.13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.198167634670206,
+                -17.775162433877753
+              ],
+              [
+                -63.19789554779045,
+                -17.77518440574424
+              ],
+              [
+                -63.19789189762921,
+                -17.775160012621726
+              ],
+              [
+                -63.19782845435633,
+                -17.775165821075333
+              ],
+              [
+                -63.1978382004677,
+                -17.775294677463364
+              ],
+              [
+                -63.19786988957922,
+                -17.775330633201335
+              ],
+              [
+                -63.19790525877123,
+                -17.77528887687697
+              ],
+              [
+                -63.19792842482482,
+                -17.77528771671787
+              ],
+              [
+                -63.197934476050165,
+                -17.77536077913858
+              ],
+              [
+                -63.1981831451521,
+                -17.775339909894086
+              ],
+              [
+                -63.198167634670206,
+                -17.775162433877753
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.198167634670206,
+                -17.775162433877753
+              ],
+              [
+                -63.19816884616173,
+                -17.775162336046023
+              ],
+              [
+                -63.198167626120224,
+                -17.775162336046023
+              ],
+              [
+                -63.198167634670206,
+                -17.775162433877753
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-62",
+        "nombre": "Módulo 282 - Fac. Cs. de la Salud Humana",
+        "modulo": "282",
+        "descripcion_publicada": "Módulo 282  Fac. Cs. de la Salud Humana  -17.775251, -63.198011",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775251,
+          -63.198011
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 666.88,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 120.92
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.198452361966446,
+              -17.775935232242034
+            ],
+            [
+              -63.198458213295865,
+              -17.776020341689403
+            ],
+            [
+              -63.19841283254283,
+              -17.77602474061767
+            ],
+            [
+              -63.19840806397457,
+              -17.776073840074048
+            ],
+            [
+              -63.198335809599,
+              -17.77607677011312
+            ],
+            [
+              -63.19832969229438,
+              -17.776064316458218
+            ],
+            [
+              -63.19829887398191,
+              -17.776096544128364
+            ],
+            [
+              -63.19825282643863,
+              -17.776065049098307
+            ],
+            [
+              -63.19823668499444,
+              -17.776065049098307
+            ],
+            [
+              -63.198235018123015,
+              -17.77614046302385
+            ],
+            [
+              -63.19796614664345,
+              -17.776155451449753
+            ],
+            [
+              -63.19796846337552,
+              -17.77617812556261
+            ],
+            [
+              -63.197903957116964,
+              -17.77617812556261
+            ],
+            [
+              -63.19789767165649,
+              -17.77605367799839
+            ],
+            [
+              -63.197930698475915,
+              -17.776020692687553
+            ],
+            [
+              -63.197960699803275,
+              -17.776041219014687
+            ],
+            [
+              -63.19798530109948,
+              -17.77603975308142
+            ],
+            [
+              -63.19798296440264,
+              -17.775969346107857
+            ],
+            [
+              -63.19824532030427,
+              -17.775949529244073
+            ],
+            [
+              -63.19824611558714,
+              -17.775934845863773
+            ],
+            [
+              -63.19832769062495,
+              -17.775931174457355
+            ],
+            [
+              -63.19833062376814,
+              -17.77598989001592
+            ],
+            [
+              -63.19836908682356,
+              -17.77598768921979
+            ],
+            [
+              -63.19836845243668,
+              -17.775939251254528
+            ],
+            [
+              -63.19845311128998,
+              -17.775934111599867
+            ],
+            [
+              -63.198452361966446,
+              -17.775935232242034
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-63",
+        "nombre": "Módulo 283 - Fac. Cs. Juridicas, Politicas y Sociales",
+        "modulo": "283",
+        "descripcion_publicada": "Módulo 283  Fac. Cs. Juridicas, Politicas y Sociales  -17.77603872018851, -63.198190420533194",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77603872018851,
+          -63.198190420533194
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 999.21,
+        "perimetro_m": 184.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19842374959629,
+              -17.776243689279184
+            ],
+            [
+              -63.19843824597646,
+              -17.77642752358564
+            ],
+            [
+              -63.198013987311285,
+              -17.776452068586536
+            ],
+            [
+              -63.19801402000756,
+              -17.776463847528134
+            ],
+            [
+              -63.197935602204495,
+              -17.776472680603234
+            ],
+            [
+              -63.19794068677159,
+              -17.776449123580804
+            ],
+            [
+              -63.19786122262292,
+              -17.776455013483258
+            ],
+            [
+              -63.19785333011599,
+              -17.776278128702614
+            ],
+            [
+              -63.19842168142975,
+              -17.776239752408713
+            ],
+            [
+              -63.19842374959629,
+              -17.776243689279184
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-64",
+        "nombre": "Módulo 284 - Fac. Cs. Juridicas, Politicas y Sociales",
+        "modulo": "284",
+        "descripcion_publicada": "Módulo 284  Fac. Cs. Juridicas, Politicas y Sociales  -17.77603872018851, -63.198190420533194",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77636072329294,
+          -63.198166596075595
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1258.47,
+        "perimetro_m": 166.76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19837948990548,
+              -17.774520753264724
+            ],
+            [
+              -63.198188957173926,
+              -17.774532395712114
+            ],
+            [
+              -63.19819638021113,
+              -17.77468361809285
+            ],
+            [
+              -63.198146383380035,
+              -17.774726614408593
+            ],
+            [
+              -63.19820863830017,
+              -17.774780042197435
+            ],
+            [
+              -63.198261071854986,
+              -17.77472545260217
+            ],
+            [
+              -63.19839406621941,
+              -17.774717319553673
+            ],
+            [
+              -63.198383154556055,
+              -17.77451958894227
+            ],
+            [
+              -63.19837948990548,
+              -17.774520753264724
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-65",
+        "nombre": "Módulo 285 - Morgue Judicial - Anfiteatro, Quirofano",
+        "modulo": "285",
+        "descripcion_publicada": "Módulo 284  Morgue Judicial - Anfiteatro, Quirofano  -17.77603872018851, -63.198190420533194",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.7746126898205,
+          -63.19827324756605
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 499.76,
+        "perimetro_m": 97.65
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.198703078141264,
+              -17.77310364952858
+            ],
+            [
+              -63.19819344434734,
+              -17.773175886229126
+            ],
+            [
+              -63.19822387864798,
+              -17.77333414923254
+            ],
+            [
+              -63.198725770465074,
+              -17.773263196161906
+            ],
+            [
+              -63.19870308555339,
+              -17.77310131839991
+            ],
+            [
+              -63.198703078141264,
+              -17.77310364952858
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-66",
+        "nombre": "Módulo 290 - Escuela de Ingeniería",
+        "modulo": "290",
+        "descripcion_publicada": "Módulo 290  Escuela de Ingeniería  -17.773212572165875, -63.19847644276871",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.773212572165875,
+          -63.19847644276871
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 965.86,
+        "perimetro_m": 144.57
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19868542961426,
+              -17.774677481511034
+            ],
+            [
+              -63.19848559988152,
+              -17.774690333469266
+            ],
+            [
+              -63.198493027954655,
+              -17.774800696059927
+            ],
+            [
+              -63.19847592528937,
+              -17.774803746177824
+            ],
+            [
+              -63.19848016863399,
+              -17.774873868097302
+            ],
+            [
+              -63.19849512796638,
+              -17.774869804669606
+            ],
+            [
+              -63.19850426672387,
+              -17.775226488642886
+            ],
+            [
+              -63.19859207955328,
+              -17.775216856676963
+            ],
+            [
+              -63.19859804730693,
+              -17.775262536443847
+            ],
+            [
+              -63.19869418701978,
+              -17.7752511177558
+            ],
+            [
+              -63.198696228921534,
+              -17.775218760267748
+            ],
+            [
+              -63.198716265253296,
+              -17.775213049425886
+            ],
+            [
+              -63.19868885277218,
+              -17.774682936413498
+            ],
+            [
+              -63.19868542961426,
+              -17.774677481511034
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-67",
+        "nombre": "Módulo 291 - Fac. Bioquimica y Farmacia",
+        "modulo": "291",
+        "descripcion_publicada": "Módulo 291  Escuela de Ingeniería  -17.774943862959162, -63.19859076912414",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.774943862959162,
+          -63.19859076912414
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1354.45,
+        "perimetro_m": 174.23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19861615789591,
+              -17.775344302780923
+            ],
+            [
+              -63.19847857310626,
+              -17.77534944082383
+            ],
+            [
+              -63.19848663094318,
+              -17.77539567190952
+            ],
+            [
+              -63.19845291372464,
+              -17.775403375113868
+            ],
+            [
+              -63.1984876256667,
+              -17.775859423687947
+            ],
+            [
+              -63.1988442577492,
+              -17.775832576869888
+            ],
+            [
+              -63.198810313400415,
+              -17.77537769556929
+            ],
+            [
+              -63.1986268827722,
+              -17.775390536125755
+            ],
+            [
+              -63.19862155502804,
+              -17.775343018231908
+            ],
+            [
+              -63.19847857495077,
+              -17.775346871833747
+            ],
+            [
+              -63.19861615789591,
+              -17.775344302780923
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-68",
+        "nombre": "Módulo 292 - Comedor Univesitario",
+        "modulo": "292",
+        "descripcion_publicada": "Módulo 292  Comedor Univesitario  -17.775603460476688, -63.19864409299406",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775603460476688,
+          -63.19864409299406
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 2003.44,
+        "perimetro_m": 217.03
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.198664680634124,
+              -17.776121854740097
+            ],
+            [
+              -63.19869289119531,
+              -17.7764941997997
+            ],
+            [
+              -63.19853852833516,
+              -17.776503735453687
+            ],
+            [
+              -63.19851815850568,
+              -17.77612567816699
+            ],
+            [
+              -63.19867070152718,
+              -17.776119942990988
+            ],
+            [
+              -63.198664680634124,
+              -17.776121854740097
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-69",
+        "nombre": "Módulo 293 - Gimnasio Univesitario",
+        "modulo": "293",
+        "descripcion_publicada": "Módulo 293  Gimnasio Univesitario  -17.776309092859265, -63.198606578747444",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.776309092859265,
+          -63.198606578747444
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 665.87,
+        "perimetro_m": 116.48
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.198667615999284,
+              -17.77352483925779
+            ],
+            [
+              -63.19866700492608,
+              -17.77442410682167
+            ],
+            [
+              -63.19800101481778,
+              -17.774442301588834
+            ],
+            [
+              -63.19800998420773,
+              -17.773521795669055
+            ],
+            [
+              -63.198670812552905,
+              -17.773518752044097
+            ],
+            [
+              -63.198667615999284,
+              -17.77352483925779
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-70",
+        "nombre": "Módulo 295 - Estadio Univesitario",
+        "modulo": "295",
+        "descripcion_publicada": "Módulo 295  Estadio Univesitario  -17.77398095600313, -63.19835155012251",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.77398095600313,
+          -63.19835155012251
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 7090.33,
+        "perimetro_m": 342.89
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.190687894821174,
+              -17.77881255887166
+            ],
+            [
+              -63.19035127758981,
+              -17.778871303462655
+            ],
+            [
+              -63.19032311439515,
+              -17.77872699606328
+            ],
+            [
+              -63.19065839052201,
+              -17.778666974367273
+            ],
+            [
+              -63.190687894821174,
+              -17.77881255887166
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-7",
+        "nombre": "Pabellón 145",
+        "modulo": "",
+        "descripcion_publicada": "Pabellón 145  Oficina de inscripcion a Evaluacion Previa CUP/PSA  -17.778777, -63.1905",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.778777,
+          -63.1905
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 591.56,
+        "perimetro_m": 105.11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1907267868519,
+              -17.777098740781963
+            ],
+            [
+              -63.190632909536376,
+              -17.777285192727163
+            ],
+            [
+              -63.19040760397912,
+              -17.777179196097254
+            ],
+            [
+              -63.19050282239915,
+              -17.77699146697191
+            ],
+            [
+              -63.1907267868519,
+              -17.777098740781963
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-8",
+        "nombre": "DTIC",
+        "modulo": "",
+        "descripcion_publicada": "Dirección de Tecnología de la Información y Comunicación  Dirección de Tecnología de la Información y Comunicación, denominado CPD hasta el 2012  -17.777132, -63.190575",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.777132,
+          -63.190575
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 611.55,
+        "perimetro_m": 99.18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19211191532416,
+              -17.775120949053104
+            ],
+            [
+              -63.191874089134146,
+              -17.77521023159892
+            ],
+            [
+              -63.19200214939016,
+              -17.775519453725977
+            ],
+            [
+              -63.19225826990302,
+              -17.775417105615915
+            ],
+            [
+              -63.19211877569539,
+              -17.775114416182575
+            ],
+            [
+              -63.19211191532416,
+              -17.775120949053104
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-71",
+        "nombre": "Rectorado",
+        "modulo": "",
+        "descripcion_publicada": "Rectorado  Universidad Autónoma Gabriel René Moreno  -17.775401, -63.192011",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775401,
+          -63.192011
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1049.17,
+        "perimetro_m": 130.98
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.191681,
+              -17.77811
+            ],
+            [
+              -63.191657,
+              -17.778342
+            ],
+            [
+              -63.191353,
+              -17.778309
+            ],
+            [
+              -63.191383,
+              -17.778081
+            ],
+            [
+              -63.191681,
+              -17.778109
+            ],
+            [
+              -63.191681,
+              -17.77811
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-72",
+        "nombre": "Vicerrectorado",
+        "modulo": "",
+        "descripcion_publicada": "Vicerrectorado  Universidad Autónoma Gabriel René Moreno  -17.7782231, -63.191614",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.778223101818327,
+          -63.19161429954498
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 824.05,
+        "perimetro_m": 115.54
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.191945492760865,
+                -17.775738983913023
+              ],
+              [
+                -63.191932,
+                -17.775709
+              ],
+              [
+                -63.19183,
+                -17.77575
+              ],
+              [
+                -63.191852,
+                -17.775795
+              ],
+              [
+                -63.191804,
+                -17.775817
+              ],
+              [
+                -63.191825,
+                -17.775861
+              ],
+              [
+                -63.19178381932148,
+                -17.775881421583378
+              ],
+              [
+                -63.19183015110355,
+                -17.77599056002704
+              ],
+              [
+                -63.19188014065769,
+                -17.7759685001339
+              ],
+              [
+                -63.191954515360635,
+                -17.776004492590246
+              ],
+              [
+                -63.19197036570712,
+                -17.776043968177376
+              ],
+              [
+                -63.19209351070764,
+                -17.77598939898016
+              ],
+              [
+                -63.19207278333092,
+                -17.77595224547524
+              ],
+              [
+                -63.19211058031148,
+                -17.775929024530114
+              ],
+              [
+                -63.192095949222356,
+                -17.775891871012632
+              ],
+              [
+                -63.19214471951915,
+                -17.775872133202625
+              ],
+              [
+                -63.19209229145027,
+                -17.77575370629964
+              ],
+              [
+                -63.19208448699801,
+                -17.775757522658385
+              ],
+              [
+                -63.192086,
+                -17.775758
+              ],
+              [
+                -63.192047,
+                -17.775776
+              ],
+              [
+                -63.19195,
+                -17.775749
+              ],
+              [
+                -63.191949663474,
+                -17.77574825216445
+              ],
+              [
+                -63.191948419073825,
+                -17.775747901056064
+              ],
+              [
+                -63.191945492760865,
+                -17.775738983913023
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.19208448699801,
+                -17.775757522658385
+              ],
+              [
+                -63.19193622649941,
+                -17.775710747500924
+              ],
+              [
+                -63.191945492760865,
+                -17.775738983913023
+              ],
+              [
+                -63.191949663474,
+                -17.77574825216445
+              ],
+              [
+                -63.19204717892558,
+                -17.77577576621779
+              ],
+              [
+                -63.19208448699801,
+                -17.775757522658385
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-73",
+        "nombre": "Guarderia",
+        "modulo": "",
+        "descripcion_publicada": "Guarderia  Universidad Autónoma Gabriel René Moreno  -17.775401, -63.192011",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775871,
+          -63.191967
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 908.53,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 171.03
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19160026810982,
+              -17.775547853298406
+            ],
+            [
+              -63.19126012769132,
+              -17.775396881947003
+            ],
+            [
+              -63.191162121130745,
+              -17.77560549687132
+            ],
+            [
+              -63.19150514409506,
+              -17.775761957905615
+            ],
+            [
+              -63.19160315065559,
+              -17.77555334316304
+            ],
+            [
+              -63.19160026810982,
+              -17.775547853298406
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-74",
+        "nombre": "Guarderia Gabrielito",
+        "modulo": "",
+        "descripcion_publicada": "Guarderia Gabrielito  Universidad Autónoma Gabriel René Moreno  -17.775621, -63.191453",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.775621966460292,
+          -63.19145325826855
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 1028.2,
+        "perimetro_m": 131.36
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19189,
+              -17.778163
+            ],
+            [
+              -63.191676,
+              -17.778147
+            ],
+            [
+              -63.191661,
+              -17.778345
+            ],
+            [
+              -63.191866,
+              -17.778363
+            ],
+            [
+              -63.191889,
+              -17.778167
+            ],
+            [
+              -63.19189,
+              -17.778163
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-75",
+        "nombre": "Aula Magna",
+        "modulo": "",
+        "descripcion_publicada": "Aula Magna  Universidad Autónoma Gabriel René Moreno  -17.778226, -63.191610",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.778226,
+          -63.19161
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 492.56,
+        "perimetro_m": 88.85
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -63.19029906336884,
+                -17.77796358936163
+              ],
+              [
+                -63.19029419401957,
+                -17.777977051106376
+              ],
+              [
+                -63.19027577752951,
+                -17.777972666844562
+              ],
+              [
+                -63.190284985774554,
+                -17.77794489985574
+              ],
+              [
+                -63.19022820159699,
+                -17.777929554938567
+              ],
+              [
+                -63.19020748304584,
+                -17.77800481809018
+              ],
+              [
+                -63.19022513218218,
+                -17.77801212519121
+              ],
+              [
+                -63.190215923937174,
+                -17.778041353589344
+              ],
+              [
+                -63.19022973630442,
+                -17.778047199269153
+              ],
+              [
+                -63.190189066555824,
+                -17.77816557423067
+              ],
+              [
+                -63.19026426722339,
+                -17.778188956930663
+              ],
+              [
+                -63.190271173407254,
+                -17.778174342743768
+              ],
+              [
+                -63.190319516693506,
+                -17.778187495512114
+              ],
+              [
+                -63.19033102699965,
+                -17.778164843521324
+              ],
+              [
+                -63.19035251290502,
+                -17.778169958487723
+              ],
+              [
+                -63.19036095379582,
+                -17.778154613589948
+              ],
+              [
+                -63.19039241529994,
+                -17.778164843521324
+              ],
+              [
+                -63.19039701942218,
+                -17.778153882880517
+              ],
+              [
+                -63.19043461975596,
+                -17.778164843521324
+              ],
+              [
+                -63.19044459535522,
+                -17.778145845075855
+              ],
+              [
+                -63.190469918028654,
+                -17.77814949862305
+              ],
+              [
+                -63.19048066098109,
+                -17.77810346392127
+              ],
+              [
+                -63.19045303624603,
+                -17.778096156824034
+              ],
+              [
+                -63.1904591750762,
+                -17.77806838985437
+              ],
+              [
+                -63.190429248280026,
+                -17.778056698496883
+              ],
+              [
+                -63.19044075858616,
+                -17.77801285590121
+              ],
+              [
+                -63.19041006443629,
+                -17.778002625960156
+              ],
+              [
+                -63.1904284809263,
+                -17.777944169145485
+              ],
+              [
+                -63.19042243360822,
+                -17.777942445500546
+              ],
+              [
+                -63.19029496137328,
+                -17.777976320396263
+              ],
+              [
+                -63.19029906336884,
+                -17.77796358936163
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.19042243360822,
+                -17.777942445500546
+              ],
+              [
+                -63.19042694621888,
+                -17.77794124630438
+              ],
+              [
+                -63.19031798198609,
+                -17.777911287178554
+              ],
+              [
+                -63.19031752722092,
+                -17.777912544416886
+              ],
+              [
+                -63.19042243360822,
+                -17.777942445500546
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -63.19031752722092,
+                -17.777912544416886
+              ],
+              [
+                -63.190315679924964,
+                -17.77791201788888
+              ],
+              [
+                -63.19029906336884,
+                -17.77796358936163
+              ],
+              [
+                -63.19031752722092,
+                -17.777912544416886
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "properties": {
+        "codigo": "UAGRM-LOCAL-76",
+        "nombre": "Post-Grado - Fac. de Tecnología",
+        "modulo": "",
+        "descripcion_publicada": "Post-Grado - Fac. de Tecnología  Universidad Autónoma Gabriel René Moreno  -17.778058, -63.190327",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fuente_datos": "https://www.uagrm.edu.bo/js/localizacion.js",
+        "estado": "cartografia_institucional",
+        "centro_publicado": [
+          -17.778058787892476,
+          -63.190327292779855
+        ],
+        "atribucion": "Fuente: UAGRM · Localización Geográfica (consulta 02/12/2026)",
+        "geometria_valida": true,
+        "metodo_medicion": "Elipsoide WGS84; QgsDistanceArea",
+        "fecha_medicion": "2026-12-02",
+        "area_m2": 593.71,
+        "longitud_m": null,
+        "geometria_original_valida": false,
+        "reparacion_geometrica": "QGIS/GEOS MakeValid; original conservado en investigacion_uagrm",
+        "perimetro_m": 161.74
+      }
+    }
+  ]
+}

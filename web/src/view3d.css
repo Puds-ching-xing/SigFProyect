@@ -1,0 +1,88 @@
+*{box-sizing:border-box}html,body,#view3d,#map3d{height:100%;margin:0}body{font:15px/1.45 "Segoe UI",sans-serif;color:#173a46}#view3d{position:relative}#map3d{width:100%}.view3d-header{position:absolute;z-index:2;top:12px;left:12px;right:12px;display:flex;align-items:center;gap:16px;background:#fffef9ed;border-radius:11px;padding:10px 14px;box-shadow:0 3px 16px #1234}.view3d-header a{color:#15577a;font-weight:600}.view3d-header div{flex:1}.view3d-header strong,.view3d-header small{display:block}.view3d-header button,#info3d button{min-height:44px;border:1px solid #9cb9c4;border-radius:7px;background:white;color:#17445b;cursor:pointer;padding:8px 12px}#info3d{position:absolute;z-index:2;top:84px;left:12px;width:min(330px,calc(100% - 24px));max-height:calc(100% - 130px);overflow:auto;background:#fffef9f2;border-radius:11px;padding:18px;box-shadow:0 3px 16px #1234}#info3d h1{font:600 23px/1.2 Georgia,serif;margin:0 0 10px}#info3d h2{font-size:15px;margin:15px 0 6px}#info3d button{margin:4px}#info3d a{display:inline-block;margin:12px 0;color:#15577a}#status3d{position:absolute;z-index:2;bottom:16px;left:12px;background:#fffef9ed;padding:8px 12px;border-radius:8px;font-size:12px}@media(max-width:600px){.view3d-header{gap:8px;font-size:13px}.view3d-header small{display:none}#info3d{top:auto;bottom:52px;max-height:40%;padding:12px}.view3d-header button{font-size:12px}}
+
+/* La interfaz 3D comparte la identidad azul y roja del atlas. */
+body{color:#173354}
+.view3d-header{background:#103b75f2;color:white;box-shadow:0 7px 24px #071b3970}
+.view3d-header a{color:white;text-decoration:none;border:1px solid #91b3dc;border-radius:7px;padding:10px 12px}
+.view3d-header a:hover,.view3d-header button:hover{background:#ffffff26}
+.view3d-header small{color:#c9dcf4}
+.view3d-header button{background:#ffffff18;color:white;border-color:#91b3dc}
+#info3d{background:#fffffff5;border:1px solid #dce5f0;box-shadow:0 7px 24px #071b3950}
+#info3d h1,#info3d h2{color:#103b75}
+#info3d button{background:#edf4fc;color:#103b75;border-color:#c6d8ec}
+#info3d button:hover{background:#dceafa}
+#info3d a{color:#1559a2}
+#status3d{background:#103b75ed;color:white}
+button:focus-visible,a:focus-visible{outline:3px solid #cc263b;outline-offset:3px}
+
+/* Controles cartográficos: información a la izquierda, capas a la derecha. */
+.view3d-header{top:14px;left:16px;right:16px;padding:10px 12px;background:#102e59f2;border-radius:12px}
+.view3d-header strong{font-size:16px;letter-spacing:-.02em}
+.view3d-header small{font-size:11px}
+.view3d-header a,.view3d-header button{min-height:38px;padding:8px 11px;font-size:12px}
+#info3d{top:88px;left:16px;width:306px;max-height:calc(100% - 145px);padding:18px 19px;background:#fffffff2;border:0;border-radius:12px;box-shadow:0 10px 28px #061b3760}
+#info3d h1{font:750 22px/1.15 "Segoe UI",sans-serif;letter-spacing:-.025em;margin:0 0 8px}
+#info3d h2{font-size:13px;color:#bf2840;margin:14px 0 6px}
+#info3d p{font-size:13px;line-height:1.5;margin:8px 0;color:#40526c}
+#info3d .map-hint{padding-top:11px;border-top:1px solid #dbe4ef;font-size:11px;color:#68788d}
+#info3d button{min-height:38px;margin:5px 5px 0 0;padding:8px 11px;font-size:12px;font-weight:650}
+#info3d button:active,.view3d-header button:active,.view3d-header a:active{transform:scale(.97)}
+#info3d button:disabled{opacity:.55;cursor:wait}
+#info3d .route-steps{padding-left:20px;font-size:12px;line-height:1.55}
+.layers3d{position:absolute;z-index:3;top:88px;right:16px;width:246px;background:#fffffff2;border-radius:12px;box-shadow:0 10px 28px #061b3760;color:#193656;overflow:hidden}
+.layers3d summary{cursor:pointer;min-height:44px;padding:12px 16px;font-size:13px;font-weight:750;list-style:none}
+.layers3d summary::-webkit-details-marker{display:none}
+.layers3d summary:after{content:"⌄";float:right;font-size:16px;line-height:1;transition:transform .18s cubic-bezier(.23,1,.32,1)}
+.layers3d[open] summary:after{transform:rotate(180deg)}
+.layer-list3d{padding:3px 13px 7px;border-top:1px solid #dce5ef}
+.layer-row3d{display:flex;align-items:center;gap:9px;min-height:36px;cursor:pointer;font-size:12px;font-weight:600}
+.layer-row3d input{width:16px;height:16px;accent-color:#143e76;cursor:pointer}
+.layer-swatch3d{width:12px;height:12px;border:1px solid #19365640;border-radius:3px;flex:none}
+.layer-row3d span:nth-of-type(2){flex:1}
+.layer-row3d small{color:#61718a;font-variant-numeric:tabular-nums}
+.layers3d>small{display:block;padding:7px 16px 14px;color:#5d6d83;font-size:10px;line-height:1.45}
+#status3d{left:16px;bottom:14px;background:#102e59ed;font-size:11px;box-shadow:0 4px 16px #061b3750}
+.mobile-hint{display:none}
+.faculty-pin3d{position:relative;display:grid;place-items:center;width:32px;height:38px;padding:0 0 7px;background:transparent;border:0;cursor:pointer;filter:drop-shadow(0 3px 4px #071b3970)}
+.faculty-pin3d:before{content:"";position:absolute;inset:0 2px 5px;background:#133f7a;border:2px solid white;border-radius:50% 50% 50% 4px;transform:rotate(-45deg)}
+.faculty-pin-core3d{position:relative;z-index:1;display:grid;place-items:center;width:24px;height:24px;overflow:hidden;border-radius:50%;background:white;color:#133f7a;font:800 7px/1 Arial,sans-serif;text-align:center}
+.faculty-pin-core3d img{width:100%;height:100%;object-fit:contain;background:white}
+.faculty-pin3d:hover .faculty-pin-core3d,.faculty-pin3d:focus-visible .faculty-pin-core3d{background:#e8f2ff}
+.faculty-pin3d:active .faculty-pin-core3d{transform:scale(.95)}
+.hide-faculty-pins .faculty-pin3d{display:none}
+.building-preview3d{margin:0 0 14px;background:#e7edf3;border-radius:10px;overflow:hidden}
+.building-preview3d img{display:block;width:100%;height:148px;object-fit:cover;color:transparent}
+.building-preview3d figcaption{padding:7px 10px;color:#475b72;background:#f4f7fa;font-size:10px;line-height:1.35}
+.photo-pending3d{padding:14px;background:#f2f5f8;border-radius:8px;color:#485c72;font-size:12px}
+button:focus-visible,a:focus-visible,summary:focus-visible,.layer-row3d input:focus-visible{outline:3px solid #bf2840;outline-offset:3px}
+@media(max-width:700px){
+ .view3d-header{top:8px;left:8px;right:8px;gap:7px;padding:7px}
+ .view3d-header strong{font-size:12px}
+ .view3d-header a,.view3d-header button{font-size:10px;min-height:34px;padding:6px}
+ #info3d{top:auto;bottom:48px;left:8px;width:min(306px,calc(100% - 16px));max-height:32%;padding:13px 15px}
+ #info3d h1{font-size:18px}
+ #info3d p{font-size:11px}
+ .desktop-hint{display:none}.mobile-hint{display:inline}
+ .layers3d{top:65px;right:8px;width:215px;max-height:calc(100% - 125px);overflow:auto}
+ #status3d{left:8px;bottom:8px;max-width:calc(100% - 16px)}
+}
+@media(prefers-reduced-motion:reduce){.layers3d summary:after{transition:none}}
+
+/* La fotografía ocupa el ancho de la ficha; los controles dejan libre el mapa. */
+@media(min-width:701px){
+ .view3d-header{right:auto;width:min(354px,calc(100% - 32px));gap:9px;padding:7px 9px;background:#102e59d9;box-shadow:0 4px 14px #061b3750}
+ .view3d-header strong{font-size:13px}
+ .view3d-header small{display:none}
+ .view3d-header a,.view3d-header button{min-height:32px;padding:5px 7px;font-size:10px}
+ #info3d{top:66px;width:330px;padding:17px 19px}
+ .layers3d{top:16px}
+}
+.building-preview3d{margin:12px -19px 16px;border-radius:0;background:#e7edf3}
+.building-preview3d img{height:clamp(210px,32vh,310px);object-fit:cover}
+.building-preview3d figcaption{padding:7px 19px;font-size:10px;background:#f4f7fa}
+#status3d[hidden]{display:none}
+@media(max-width:700px){
+ .view3d-header{background:#102e59d9;box-shadow:0 3px 12px #061b3750}
+ .building-preview3d{margin-left:-15px;margin-right:-15px}
+ .building-preview3d img{height:170px}
+}
