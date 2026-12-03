@@ -91,35 +91,52 @@ document.querySelector('#table-toggle')!.addEventListener('click',()=>{const pan
 function colorFor(office:Office){const state=String(office.properties.estado_ubicacion);return state==='simulado'?'#8a52ad':state.startsWith('verificado')?'#187658':'#ad7c13'}
 function showNotice(text:string){const notice=document.querySelector<HTMLElement>('#notice')!;notice.textContent=text;notice.hidden=false}
 function populateLocalities(){const element=document.querySelector<HTMLSelectElement>('#locality')!;const previous=element.value;element.replaceChildren(new Option('Todas las localidades',''));for(const locality of [...new Set(offices.map(o=>String(o.properties.localidad||'Por confirmar')))].sort())element.append(new Option(locality,locality));element.value=previous}
+function infrastructureIcon(type:string){
+ const paths:Record<string,string>={
+  acceso_facultad:'<path d="M7 21V4h10v17M10 21V8h7M13.5 14h.01"/>',
+  biblioteca:'<path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H11v17H7.5A3.5 3.5 0 0 0 4 22zM20 5.5A3.5 3.5 0 0 0 16.5 2H13v17h3.5A3.5 3.5 0 0 1 20 22z"/>',
+  modulo_servicios:'<path d="M4 21V7l8-4 8 4v14M8 10h2m4 0h2M8 14h2m4 0h2M10 21v-3h4v3"/>'
+ };
+ if(type==='bano')return L.divIcon({className:'infra-icon',html:'<span class="infra-icon__surface infra-icon__surface--bano"><span class="infra-icon__emoji" aria-hidden="true">🚻</span></span>',iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-15]});
+ const key=paths[type]?type:'biblioteca';
+ return L.divIcon({className:'infra-icon',html:`<span class="infra-icon__surface infra-icon__surface--${key}"><svg aria-hidden="true" viewBox="0 0 24 24">${paths[key]}</svg></span>`,iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-15]});
+}
+function infrastructureStyle(name:string){
+ if(name==='jardines')return {color:'#39723a',weight:1.5,fillColor:'#6cae55',fillOpacity:.46};
+ if(name==='modulos')return {color:'#216aa5',weight:1.5,fillOpacity:.13};
+ if(name==='sedes')return {color:'#3c895d',weight:2,fillOpacity:0,dashArray:'5,5'};
+ return {color:'#6b8595',weight:1.5,fillOpacity:.13};
+}
 document.querySelector('#print')!.addEventListener('click',()=>window.print());
 document.querySelector('#extent')!.addEventListener('click',()=>{const coords=visible.filter(o=>o.geometry).map(o=>{const [lng,lat]=o.geometry!.coordinates;return L.latLng(lat,lng)});if(coords.length)map.fitBounds(L.latLngBounds(coords),{padding:[30,30],maxZoom:16});else showNotice('Los registros filtrados todavía no tienen coordenadas.')});
 Promise.all([loadOffices(),loadConfig()]).then(([data,settings])=>{offices=data;config=settings;populateLocalities();render()}).catch(()=>{document.querySelector('#status')!.textContent='No se pudo conectar con la API. Comprueba que el backend esté iniciado y vuelve a cargar.'});
 
 loadLayers().then(layers=>{
  const group=document.querySelector('#infrastructure')!;group.replaceChildren();const legend=document.createElement('legend');legend.textContent='Infraestructura y módulos';group.append(legend);
- const labels:Record<string,string>={modulos:'Módulos oficiales UAGRM',sedes:'Límites de sedes UAGRM',edificios:'Edificios cartografiados OSM',entradas:'Entradas al campus',senderos:'Caminos OSM (verde: peatonal, naranja: escaleras, rojo: servicio)'};
+ const labels:Record<string,string>={modulos:'Módulos oficiales UAGRM',sedes:'Límites de sedes UAGRM',edificios:'Edificios cartografiados OSM',entradas:'Entradas al campus',senderos:'Caminos OSM (verde: peatonal, naranja: escaleras, rojo: servicio)',jardines:'Jardines y jardineras (OSM + equipo)',servicios:'🚻 Baños y servicios (OSM + equipo)',accesos_facultades:'Accesos facultativos por verificar'};
  for(const data of layers){
   const tooltips:L.Tooltip[]=[];
   if(data.name==='modulos')moduleFeatures=data.features;
-  const layer=L.geoJSON(data,{style:feature=>data.name==='senderos'?pathStyle(String(feature?.properties?.tipo)):{color:data.name==='modulos'?'#216aa5':data.name==='sedes'?'#3c895d':'#6b8595',weight:data.name==='sedes'?2:1.5,fillOpacity:data.name==='sedes'?0:.13,dashArray:data.name==='sedes'?'5,5':undefined},pointToLayer:(_f,latlng)=>L.circleMarker(latlng,{radius:4,color:'#187658'}),onEachFeature:(feature,shape)=>{
+  const layer=L.geoJSON(data,{style:feature=>data.name==='senderos'?pathStyle(String(feature?.properties?.tipo)):infrastructureStyle(data.name),pointToLayer:(feature,latlng)=>['servicios','accesos_facultades'].includes(data.name)?L.marker(latlng,{icon:infrastructureIcon(String(feature.properties?.tipo))}):L.circleMarker(latlng,{radius:4,color:'#187658'}),onEachFeature:(feature,shape)=>{
    const props=feature.properties||{};
    if(data.name==='modulos'&&props.modulo){const text=document.createElement('span');text.textContent=String(props.modulo);shape.bindTooltip(text,{permanent:true,direction:'center',className:'module-label'});const tip=shape.getTooltip();if(tip)tooltips.push(tip)}else shape.bindTooltip(String(props.nombre||data.name));
-   shape.on('click',()=>{const popup=document.createElement('div');const title=document.createElement('b');title.textContent=String(props.nombre||data.name);popup.append(title);const description=document.createElement('p');description.textContent=data.name==='modulos'?'Polígono publicado por UAGRM. Identifica el módulo; las puertas de oficinas requieren confirmación.':'Geometría publicada; consultar fuente y actualidad.';popup.append(description);const measurements=document.createElement('p');const area=props.area_m2;const length=props.longitud_m;measurements.textContent=typeof area==='number'?`Superficie del polígono: ${area.toLocaleString('es-BO')} m² · perímetro: ${Number(props.perimetro_m).toLocaleString('es-BO')} m`:typeof length==='number'?`Longitud: ${length.toLocaleString('es-BO')} m`:'Medición pendiente o geometría por revisar';popup.append(measurements);if(props.reparacion_geometrica){const repair=document.createElement('small');repair.textContent='Geometría corregida topológicamente; original conservado.';popup.append(repair)}for(const office of offices.filter(o=>props.modulo&&String(o.properties.modulo_referencia)===String(props.modulo))){const button=document.createElement('button');button.className='popup-office';button.textContent=`${office.properties.facultad} — ${office.properties.tipo}`;button.onclick=()=>{select(office);map.closePopup()};popup.append(button)}try{const url=new URL(String(props.fuente));if(url.protocol==='https:'){const link=document.createElement('a');link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Ver fuente';popup.append(link)}}catch{}shape.bindPopup(popup).openPopup()});
+   shape.on('click',()=>{const popup=document.createElement('div');const title=document.createElement('b');title.textContent=String(props.nombre||data.name);popup.append(title);const details=[props.piso&&`Piso: ${props.piso}`,props.uso&&`Uso: ${props.uso}`,props.alcance&&String(props.alcance),props.observaciones&&String(props.observaciones)].filter(Boolean);if(details.length){const reported=document.createElement('p');reported.textContent=details.join(' · ');popup.append(reported)}const description=document.createElement('p');description.textContent=data.name==='modulos'?'Polígono publicado por UAGRM. Identifica el módulo; las puertas de oficinas requieren confirmación.':String(props.precision||'Geometría publicada; consultar fuente y actualidad.');popup.append(description);const measurements=document.createElement('p');const area=props.area_m2;const length=props.longitud_m;measurements.textContent=typeof area==='number'?`Superficie del polígono: ${area.toLocaleString('es-BO')} m² · perímetro: ${Number(props.perimetro_m).toLocaleString('es-BO')} m`:typeof length==='number'?`Longitud: ${length.toLocaleString('es-BO')} m`:data.name==='jardines'&&typeof props.perimetro_m==='number'?`Perímetro aproximado: ${Number(props.perimetro_m).toLocaleString('es-BO')} m`:String(props.estado||'Medición pendiente o geometría por revisar').replaceAll('_',' ');popup.append(measurements);if(props.reparacion_geometrica){const repair=document.createElement('small');repair.textContent='Geometría corregida topológicamente; original conservado.';popup.append(repair)}for(const office of offices.filter(o=>props.modulo&&String(o.properties.modulo_referencia)===String(props.modulo))){const button=document.createElement('button');button.className='popup-office';button.textContent=`${office.properties.facultad} — ${office.properties.tipo}`;button.onclick=()=>{select(office);map.closePopup()};popup.append(button)}try{const url=new URL(String(props.fuente));if(url.protocol==='https:'){const link=document.createElement('a');link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Ver ubicación aportada';popup.append(link)}}catch{}shape.bindPopup(popup).openPopup()});
   }});
-  const label=document.createElement('label');const check=document.createElement('input');check.type='checkbox';check.disabled=data.features.length===0;check.checked=['modulos','sedes','senderos'].includes(data.name);if(check.checked)layer.addTo(map);check.addEventListener('change',()=>{if(check.checked)layer.addTo(map);else map.removeLayer(layer)});label.append(check,` ${labels[data.name]||data.name} (${data.features.length})`);group.append(label);
+  const label=document.createElement('label');const check=document.createElement('input');check.type='checkbox';check.disabled=data.features.length===0;check.checked=['modulos','sedes','senderos','jardines','servicios'].includes(data.name);if(check.checked)layer.addTo(map);check.addEventListener('change',()=>{if(check.checked)layer.addTo(map);else map.removeLayer(layer)});label.append(check,` ${labels[data.name]||data.name} (${data.features.length})`);group.append(label);
   if(data.name==='modulos'){const updateLabels=()=>tooltips.forEach(t=>{const el=t.getElement();if(el)el.style.display=map.getZoom()>=17?'':'none'});map.on('zoomend',updateLabels);layer.on('add',updateLabels);updateLabels()}
  }
  const checkFire=document.createElement('input');checkFire.type='checkbox';
- const fireLabel=document.createElement('label');fireLabel.append(checkFire,' Extintores por verificar');group.append(fireLabel);
+ const fireLabel=document.createElement('label');fireLabel.append(checkFire,' Extintores (referencias y reportados)');group.append(fireLabel);
  fetch('/extintores.geojson').then(r=>r.json()).then(data=>{
    const icon=L.icon({iconUrl:'/extintor.svg',iconSize:[20,20]});
    const markers=L.geoJSON(data,{pointToLayer:(f,ll)=>{
      const content=document.createElement('div');
-     content.textContent=f.properties.edificio+' · Presencia y ubicación del extintor pendientes de verificar.';
+     const title=document.createElement('b');title.textContent=String(f.properties.nombre||f.properties.edificio);const note=document.createElement('p');note.textContent=String(f.properties.observaciones||f.properties.precision||'Presencia y ubicación pendientes de verificar.');content.append(title,note);
      return L.marker(ll,{icon}).bindPopup(content);
    }});
+   fireLabel.append(` (${data.features.length})`);
    checkFire.onchange=()=>checkFire.checked?markers.addTo(map):map.removeLayer(markers);
    if(checkFire.checked)markers.addTo(map);
  }).catch(()=>{checkFire.disabled=true;fireLabel.append(' (sin datos)')});
- const note=document.createElement('small');note.textContent='UAGRM: polígonos institucionales. OSM: © colaboradores OpenStreetMap (ODbL).';group.append(note);
+ const note=document.createElement('small');note.textContent='UAGRM: módulos y referencias facultativas. OSM: áreas verdes, baños y servicios (ODbL). Accesos y extintores requieren verificación de campo.';group.append(note);
 }).catch(()=>{document.querySelector('#infrastructure')!.textContent='No se pudieron cargar las capas. Recarga la página.'});

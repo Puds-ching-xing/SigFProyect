@@ -1,0 +1,1564 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692672",
+        "nombre": "Área verde cartografiada 1",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692672",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 192.47
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1982692,
+              -17.7729864
+            ],
+            [
+              -63.1982094,
+              -17.7729941
+            ],
+            [
+              -63.1975933,
+              -17.7730764
+            ],
+            [
+              -63.1974175,
+              -17.7731014
+            ],
+            [
+              -63.1974121,
+              -17.7730591
+            ],
+            [
+              -63.1976067,
+              -17.7730367
+            ],
+            [
+              -63.1976392,
+              -17.7730559
+            ],
+            [
+              -63.1980231,
+              -17.7730025
+            ],
+            [
+              -63.1980482,
+              -17.7729807
+            ],
+            [
+              -63.1982641,
+              -17.7729503
+            ],
+            [
+              -63.1982692,
+              -17.7729864
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692674",
+        "nombre": "Área verde cartografiada 2",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692674",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 72.48
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1939742,
+              -17.7772901
+            ],
+            [
+              -63.1939854,
+              -17.7772685
+            ],
+            [
+              -63.1939649,
+              -17.777258
+            ],
+            [
+              -63.1939748,
+              -17.7772388
+            ],
+            [
+              -63.1939558,
+              -17.777229
+            ],
+            [
+              -63.1939658,
+              -17.7772097
+            ],
+            [
+              -63.1939427,
+              -17.7771978
+            ],
+            [
+              -63.1939537,
+              -17.7771765
+            ],
+            [
+              -63.1939327,
+              -17.7771657
+            ],
+            [
+              -63.1939416,
+              -17.7771483
+            ],
+            [
+              -63.1939209,
+              -17.7771376
+            ],
+            [
+              -63.1939048,
+              -17.777142
+            ],
+            [
+              -63.1938976,
+              -17.7771619
+            ],
+            [
+              -63.1939187,
+              -17.7771727
+            ],
+            [
+              -63.1939097,
+              -17.7771901
+            ],
+            [
+              -63.1939328,
+              -17.777202
+            ],
+            [
+              -63.1939218,
+              -17.7772232
+            ],
+            [
+              -63.1939408,
+              -17.777233
+            ],
+            [
+              -63.1939308,
+              -17.7772523
+            ],
+            [
+              -63.1939513,
+              -17.7772629
+            ],
+            [
+              -63.1939414,
+              -17.777282
+            ],
+            [
+              -63.1939624,
+              -17.7772929
+            ],
+            [
+              -63.1939512,
+              -17.7773145
+            ],
+            [
+              -63.1939711,
+              -17.7773247
+            ],
+            [
+              -63.1939602,
+              -17.7773458
+            ],
+            [
+              -63.1939781,
+              -17.7773549
+            ],
+            [
+              -63.1939954,
+              -17.7773493
+            ],
+            [
+              -63.1940042,
+              -17.7773323
+            ],
+            [
+              -63.1939843,
+              -17.777322
+            ],
+            [
+              -63.1939952,
+              -17.7773009
+            ],
+            [
+              -63.1939742,
+              -17.7772901
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692675",
+        "nombre": "Área verde cartografiada 3",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692675",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 81.27
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1938306,
+              -17.7773365
+            ],
+            [
+              -63.1938417,
+              -17.7773149
+            ],
+            [
+              -63.1938213,
+              -17.7773043
+            ],
+            [
+              -63.1938311,
+              -17.7772852
+            ],
+            [
+              -63.1938122,
+              -17.7772754
+            ],
+            [
+              -63.1938221,
+              -17.7772561
+            ],
+            [
+              -63.1937991,
+              -17.7772442
+            ],
+            [
+              -63.1938101,
+              -17.7772229
+            ],
+            [
+              -63.193789,
+              -17.7772121
+            ],
+            [
+              -63.193798,
+              -17.7771947
+            ],
+            [
+              -63.1937772,
+              -17.777184
+            ],
+            [
+              -63.1937859,
+              -17.7771671
+            ],
+            [
+              -63.193769,
+              -17.7771584
+            ],
+            [
+              -63.1937492,
+              -17.7771633
+            ],
+            [
+              -63.1937419,
+              -17.7771806
+            ],
+            [
+              -63.1937627,
+              -17.7771914
+            ],
+            [
+              -63.193754,
+              -17.7772082
+            ],
+            [
+              -63.193775,
+              -17.7772191
+            ],
+            [
+              -63.1937661,
+              -17.7772364
+            ],
+            [
+              -63.1937891,
+              -17.7772483
+            ],
+            [
+              -63.1937781,
+              -17.7772696
+            ],
+            [
+              -63.1937971,
+              -17.7772794
+            ],
+            [
+              -63.1937871,
+              -17.7772987
+            ],
+            [
+              -63.1938076,
+              -17.7773093
+            ],
+            [
+              -63.1937977,
+              -17.7773284
+            ],
+            [
+              -63.1938187,
+              -17.7773393
+            ],
+            [
+              -63.1938075,
+              -17.7773609
+            ],
+            [
+              -63.1938274,
+              -17.7773711
+            ],
+            [
+              -63.1938166,
+              -17.7773922
+            ],
+            [
+              -63.1938345,
+              -17.7774013
+            ],
+            [
+              -63.1938518,
+              -17.7773957
+            ],
+            [
+              -63.1938605,
+              -17.7773787
+            ],
+            [
+              -63.1938406,
+              -17.7773684
+            ],
+            [
+              -63.1938515,
+              -17.7773473
+            ],
+            [
+              -63.1938306,
+              -17.7773365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692676",
+        "nombre": "Área verde cartografiada 4",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692676",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 251.25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1957679,
+              -17.7733021
+            ],
+            [
+              -63.1957494,
+              -17.7732785
+            ],
+            [
+              -63.1951912,
+              -17.7733412
+            ],
+            [
+              -63.1946382,
+              -17.7734033
+            ],
+            [
+              -63.1946023,
+              -17.7734349
+            ],
+            [
+              -63.195169,
+              -17.7733728
+            ],
+            [
+              -63.1951947,
+              -17.7733674
+            ],
+            [
+              -63.1952172,
+              -17.773364
+            ],
+            [
+              -63.1957679,
+              -17.7733021
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692678",
+        "nombre": "Área verde cartografiada 5",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692678",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 60.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1979858,
+              -17.7758296
+            ],
+            [
+              -63.1979876,
+              -17.775852
+            ],
+            [
+              -63.1982488,
+              -17.7758317
+            ],
+            [
+              -63.1982471,
+              -17.7758093
+            ],
+            [
+              -63.1979858,
+              -17.7758296
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692679",
+        "nombre": "Área verde cartografiada 6",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692679",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 60.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.197967,
+              -17.7755545
+            ],
+            [
+              -63.1979687,
+              -17.7755769
+            ],
+            [
+              -63.19823,
+              -17.7755566
+            ],
+            [
+              -63.1982282,
+              -17.7755342
+            ],
+            [
+              -63.197967,
+              -17.7755545
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692680",
+        "nombre": "Área verde cartografiada 7",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692680",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 60.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1979794,
+              -17.7756963
+            ],
+            [
+              -63.1979812,
+              -17.7757187
+            ],
+            [
+              -63.1982424,
+              -17.7756984
+            ],
+            [
+              -63.1982407,
+              -17.775676
+            ],
+            [
+              -63.1979794,
+              -17.7756963
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692682",
+        "nombre": "Área verde cartografiada 8",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692682",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 154.12
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1938295,
+              -17.7775161
+            ],
+            [
+              -63.1938205,
+              -17.7774936
+            ],
+            [
+              -63.1941372,
+              -17.7773903
+            ],
+            [
+              -63.1940346,
+              -17.7770857
+            ],
+            [
+              -63.1940527,
+              -17.7770622
+            ],
+            [
+              -63.1941648,
+              -17.7774002
+            ],
+            [
+              -63.1938295,
+              -17.7775161
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692683",
+        "nombre": "Área verde cartografiada 9",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692683",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 235.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1969221,
+              -17.7731545
+            ],
+            [
+              -63.1969218,
+              -17.7731356
+            ],
+            [
+              -63.1968994,
+              -17.7731303
+            ],
+            [
+              -63.1958587,
+              -17.7732625
+            ],
+            [
+              -63.1958389,
+              -17.7732939
+            ],
+            [
+              -63.1969056,
+              -17.7731646
+            ],
+            [
+              -63.1969221,
+              -17.7731545
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250692684",
+        "nombre": "Área verde cartografiada 10",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250692684",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 150.79
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1989795,
+              -17.772929
+            ],
+            [
+              -63.1989675,
+              -17.7729092
+            ],
+            [
+              -63.198947,
+              -17.7728996
+            ],
+            [
+              -63.1983791,
+              -17.7729727
+            ],
+            [
+              -63.1983353,
+              -17.7729783
+            ],
+            [
+              -63.1983305,
+              -17.7729402
+            ],
+            [
+              -63.1989597,
+              -17.7728607
+            ],
+            [
+              -63.1989735,
+              -17.7728629
+            ],
+            [
+              -63.1989799,
+              -17.7728746
+            ],
+            [
+              -63.1989795,
+              -17.772929
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250729614",
+        "nombre": "Área verde cartografiada 11",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250729614",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 46.86
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1950287,
+              -17.774502
+            ],
+            [
+              -63.1950274,
+              -17.7745259
+            ],
+            [
+              -63.1950179,
+              -17.7745482
+            ],
+            [
+              -63.195001,
+              -17.7745659
+            ],
+            [
+              -63.1949787,
+              -17.7745767
+            ],
+            [
+              -63.1949541,
+              -17.774579
+            ],
+            [
+              -63.1949303,
+              -17.7745725
+            ],
+            [
+              -63.1949104,
+              -17.7745581
+            ],
+            [
+              -63.1948969,
+              -17.7745379
+            ],
+            [
+              -63.1948913,
+              -17.7745147
+            ],
+            [
+              -63.1948937,
+              -17.7744917
+            ],
+            [
+              -63.1949037,
+              -17.7744705
+            ],
+            [
+              -63.1949204,
+              -17.7744538
+            ],
+            [
+              -63.194942,
+              -17.7744436
+            ],
+            [
+              -63.1949659,
+              -17.7744414
+            ],
+            [
+              -63.194989,
+              -17.7744474
+            ],
+            [
+              -63.1950085,
+              -17.7744609
+            ],
+            [
+              -63.1950222,
+              -17.7744798
+            ],
+            [
+              -63.1950287,
+              -17.774502
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250729616",
+        "nombre": "Área verde cartografiada 12",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250729616",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 97.96
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1953728,
+              -17.7749021
+            ],
+            [
+              -63.1954014,
+              -17.7752919
+            ],
+            [
+              -63.1954538,
+              -17.775288
+            ],
+            [
+              -63.1954253,
+              -17.7748989
+            ],
+            [
+              -63.1953728,
+              -17.7749021
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250729617",
+        "nombre": "Área verde cartografiada 13",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250729617",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 98.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1957199,
+              -17.7748719
+            ],
+            [
+              -63.1957485,
+              -17.7752623
+            ],
+            [
+              -63.1958009,
+              -17.7752585
+            ],
+            [
+              -63.1957724,
+              -17.7748687
+            ],
+            [
+              -63.1957199,
+              -17.7748719
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250729618",
+        "nombre": "Área verde cartografiada 14",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250729618",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 33.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1931386,
+              -17.7751873
+            ],
+            [
+              -63.1930904,
+              -17.7751799
+            ],
+            [
+              -63.1930699,
+              -17.7751047
+            ],
+            [
+              -63.1931071,
+              -17.7750678
+            ],
+            [
+              -63.1931386,
+              -17.7751873
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250729619",
+        "nombre": "Área verde cartografiada 15",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250729619",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 116.73
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1933768,
+              -17.7745646
+            ],
+            [
+              -63.1933776,
+              -17.7745805
+            ],
+            [
+              -63.1939112,
+              -17.7745507
+            ],
+            [
+              -63.1939103,
+              -17.7745348
+            ],
+            [
+              -63.1933768,
+              -17.7745646
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250729620",
+        "nombre": "Área verde cartografiada 16",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250729620",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 169.72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1948203,
+              -17.7744757
+            ],
+            [
+              -63.1940353,
+              -17.7745268
+            ],
+            [
+              -63.1940362,
+              -17.7745407
+            ],
+            [
+              -63.1948212,
+              -17.7744895
+            ],
+            [
+              -63.1948203,
+              -17.7744757
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-250729621",
+        "nombre": "Área verde cartografiada 17",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/250729621",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 125.42
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1956455,
+              -17.7748759
+            ],
+            [
+              -63.1955303,
+              -17.774886
+            ],
+            [
+              -63.1955642,
+              -17.7753543
+            ],
+            [
+              -63.195633,
+              -17.7753488
+            ],
+            [
+              -63.1956127,
+              -17.7750289
+            ],
+            [
+              -63.1956513,
+              -17.7749579
+            ],
+            [
+              -63.1956455,
+              -17.7748759
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-315893188",
+        "nombre": "Área verde cartografiada 18",
+        "tipo": "parque",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/315893188",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 225.04
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1952518,
+              -17.7768733
+            ],
+            [
+              -63.1946945,
+              -17.777051
+            ],
+            [
+              -63.1947384,
+              -17.7772281
+            ],
+            [
+              -63.1947012,
+              -17.7773124
+            ],
+            [
+              -63.1947933,
+              -17.7774977
+            ],
+            [
+              -63.1952587,
+              -17.7773562
+            ],
+            [
+              -63.195311,
+              -17.7770933
+            ],
+            [
+              -63.1953315,
+              -17.7769483
+            ],
+            [
+              -63.1952518,
+              -17.7768733
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-315893208",
+        "nombre": "Área verde cartografiada 19",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/315893208",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 58.49
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1919921,
+              -17.7781769
+            ],
+            [
+              -63.1919646,
+              -17.7781751
+            ],
+            [
+              -63.1919458,
+              -17.7781756
+            ],
+            [
+              -63.1919387,
+              -17.7781855
+            ],
+            [
+              -63.1919361,
+              -17.7782157
+            ],
+            [
+              -63.1919356,
+              -17.7782426
+            ],
+            [
+              -63.1919472,
+              -17.7782626
+            ],
+            [
+              -63.1919738,
+              -17.7782725
+            ],
+            [
+              -63.1920281,
+              -17.7782836
+            ],
+            [
+              -63.1921058,
+              -17.7782978
+            ],
+            [
+              -63.192125,
+              -17.7782857
+            ],
+            [
+              -63.1921248,
+              -17.7782688
+            ],
+            [
+              -63.1921336,
+              -17.7782224
+            ],
+            [
+              -63.1921182,
+              -17.7782013
+            ],
+            [
+              -63.19209,
+              -17.7781981
+            ],
+            [
+              -63.1920344,
+              -17.7781841
+            ],
+            [
+              -63.1919921,
+              -17.7781769
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-1210870503",
+        "nombre": "Área verde cartografiada 20",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/1210870503",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 58.45
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1919567,
+              -17.7780405
+            ],
+            [
+              -63.1919522,
+              -17.7780471
+            ],
+            [
+              -63.1919325,
+              -17.7781497
+            ],
+            [
+              -63.1920909,
+              -17.7781808
+            ],
+            [
+              -63.1921118,
+              -17.778102
+            ],
+            [
+              -63.1921138,
+              -17.7780888
+            ],
+            [
+              -63.1921102,
+              -17.7780766
+            ],
+            [
+              -63.1920904,
+              -17.7780672
+            ],
+            [
+              -63.1920448,
+              -17.7780624
+            ],
+            [
+              -63.1920012,
+              -17.7780544
+            ],
+            [
+              -63.1919794,
+              -17.7780452
+            ],
+            [
+              -63.1919676,
+              -17.7780407
+            ],
+            [
+              -63.1919567,
+              -17.7780405
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-1210870504",
+        "nombre": "Área verde cartografiada 21",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/1210870504",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 81.89
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.19226,
+              -17.7781667
+            ],
+            [
+              -63.1922432,
+              -17.7782201
+            ],
+            [
+              -63.192233,
+              -17.778221
+            ],
+            [
+              -63.1922196,
+              -17.7782277
+            ],
+            [
+              -63.1922166,
+              -17.778243
+            ],
+            [
+              -63.192228,
+              -17.7782544
+            ],
+            [
+              -63.1922208,
+              -17.7782901
+            ],
+            [
+              -63.1924643,
+              -17.778337
+            ],
+            [
+              -63.1924897,
+              -17.7782099
+            ],
+            [
+              -63.19226,
+              -17.7781667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-VERDE-1210870505",
+        "nombre": "Área verde cartografiada 22",
+        "tipo": "area_verde",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/1210870505",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Contorno público de OpenStreetMap; uso y límites sujetos a verificación de campo.",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "perimetro_m": 41.31
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.1921971,
+              -17.7781483
+            ],
+            [
+              -63.1921786,
+              -17.7781586
+            ],
+            [
+              -63.1921566,
+              -17.7781795
+            ],
+            [
+              -63.1921503,
+              -17.7781996
+            ],
+            [
+              -63.1921549,
+              -17.7782185
+            ],
+            [
+              -63.1921566,
+              -17.7782358
+            ],
+            [
+              -63.1921503,
+              -17.7782543
+            ],
+            [
+              -63.1921533,
+              -17.7782704
+            ],
+            [
+              -63.1921631,
+              -17.7782816
+            ],
+            [
+              -63.1921811,
+              -17.7782849
+            ],
+            [
+              -63.192196,
+              -17.7782811
+            ],
+            [
+              -63.1922023,
+              -17.7782656
+            ],
+            [
+              -63.1922023,
+              -17.7782458
+            ],
+            [
+              -63.1921925,
+              -17.7782334
+            ],
+            [
+              -63.1921997,
+              -17.7782157
+            ],
+            [
+              -63.1922145,
+              -17.7782112
+            ],
+            [
+              -63.1922238,
+              -17.7782032
+            ],
+            [
+              -63.1922339,
+              -17.7781883
+            ],
+            [
+              -63.1922352,
+              -17.7781742
+            ],
+            [
+              -63.1922259,
+              -17.7781521
+            ],
+            [
+              -63.1922111,
+              -17.7781485
+            ],
+            [
+              -63.1921971,
+              -17.7781483
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-JARDINERA-FICCT",
+        "nombre": "Jardineras laterales de FICCT",
+        "tipo": "jardinera_referencia",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/mQfQGndi9oEMXs8y7",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia aportado por el equipo; el contorno completo de la jardinera requiere levantamiento en campo.",
+        "facultad": "Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones",
+        "alcance": "Toda la lateral de la facultad señalada por el equipo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194985,
+          -17.776514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-JARDINERA-FCEE",
+        "nombre": "Jardinera circular de Ciencias Económicas",
+        "tipo": "jardinera_referencia",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/J6q4menaSHNKqkyJ8",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Centro de referencia aportado por el equipo; el contorno circular exacto requiere levantamiento en campo.",
+        "facultad": "Facultad de Ciencias Económicas y Empresariales",
+        "alcance": "Todo el círculo visible alrededor del punto."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.196622,
+          -17.776445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-JARDINERA-ROTONDA",
+        "nombre": "Jardineras de la rotonda de los monumentos",
+        "tipo": "jardinera_referencia",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/FaH7Mj5XZJAHrCLx5",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Centro de referencia aportado por el equipo; los contornos individuales requieren levantamiento en campo.",
+        "alcance": "Jardineras de la rotonda de los monumentos."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.197315,
+          -17.775775
+        ]
+      }
+    }
+  ]
+}

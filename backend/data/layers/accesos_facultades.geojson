@@ -1,0 +1,419 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral del Chaco",
+        "modulo_referencia": "",
+        "localidad": "Camiri",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=2791342976703077679",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-01",
+        "nombre": "Acceso de referencia · Facultad Integral del Chaco",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.5278959,
+          -20.0333623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral del Norte",
+        "modulo_referencia": "",
+        "localidad": "Montero",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=711788705902714835",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-02",
+        "nombre": "Acceso de referencia · Facultad Integral del Norte",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.26842869999999,
+          -17.3385489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas",
+        "modulo_referencia": "214",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-03",
+        "nombre": "Acceso de referencia · Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194065526232066,
+          -17.77660322668936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias del Hábitat, Diseño y Arte",
+        "modulo_referencia": "",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=5485185573927939826",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-04",
+        "nombre": "Acceso de referencia · Facultad de Ciencias del Hábitat, Diseño y Arte",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19204139999999,
+          -17.770087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Humanidades",
+        "modulo_referencia": "262",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-05",
+        "nombre": "Acceso de referencia · Facultad de Humanidades",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.196821,
+          -17.774433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias de la Salud Humana",
+        "modulo_referencia": "272",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-06",
+        "nombre": "Acceso de referencia · Facultad de Ciencias de la Salud Humana",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19766376865593,
+          -17.774959919564978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales",
+        "modulo_referencia": "185",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=12746404360497353496",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-07",
+        "nombre": "Acceso de referencia · Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1929688,
+          -17.7792048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Económicas y Empresariales",
+        "modulo_referencia": "244",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-08",
+        "nombre": "Acceso de referencia · Facultad de Ciencias Económicas y Empresariales",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19542123512494,
+          -17.775537147705165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Veterinarias",
+        "modulo_referencia": "228",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-09",
+        "nombre": "Acceso de referencia · Facultad de Ciencias Veterinarias",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19486320068769,
+          -17.776809676895937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Agrícolas",
+        "modulo_referencia": "609",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=17205953870453188745",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-10",
+        "nombre": "Acceso de referencia · Facultad de Ciencias Agrícolas",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1480451,
+          -17.698852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Exactas y Tecnología",
+        "modulo_referencia": "244",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-11",
+        "nombre": "Acceso de referencia · Facultad de Ciencias Exactas y Tecnología",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19542123512494,
+          -17.775537147705165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Politécnica",
+        "modulo_referencia": "212",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-12",
+        "nombre": "Acceso de referencia · Facultad Politécnica",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19418281316758,
+          -17.775457061319557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral de Ichilo",
+        "modulo_referencia": "",
+        "localidad": "Yapacaní",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=3672416441696334888",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-13",
+        "nombre": "Acceso de referencia · Facultad Integral de Ichilo",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.8786521,
+          -17.3966701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral Chiquitana",
+        "modulo_referencia": "",
+        "localidad": "San Ignacio de Velasco",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=6322927892808519920",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-14",
+        "nombre": "Acceso de referencia · Facultad Integral Chiquitana",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.967485,
+          -16.3844909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Farmacéuticas y Bioquímicas",
+        "modulo_referencia": "291",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-15",
+        "nombre": "Acceso de referencia · Facultad de Ciencias Farmacéuticas y Bioquímicas",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19859076912414,
+          -17.774943862959162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones",
+        "modulo_referencia": "236",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-16",
+        "nombre": "Acceso de referencia · Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19505989551545,
+          -17.776340160314223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral de los Valles Cruceños",
+        "modulo_referencia": "",
+        "localidad": "Vallegrande",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=2373283457678819285",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-17",
+        "nombre": "Acceso de referencia · Facultad Integral de los Valles Cruceños",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.10088329999999,
+          -18.4862556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral del Noreste",
+        "modulo_referencia": "",
+        "localidad": "San Julián",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=13899496403251905439",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "ACCESO-FAC-18",
+        "nombre": "Acceso de referencia · Facultad Integral del Noreste",
+        "tipo": "acceso_facultad",
+        "observaciones": "La puerta exacta debe levantarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.6207514,
+          -16.9105397
+        ]
+      }
+    }
+  ]
+}

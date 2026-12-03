@@ -1,0 +1,204 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-SERVICIO-4062511755",
+        "nombre": "Biblioteca Tecnología",
+        "tipo": "biblioteca",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/node/4062511755",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Ubicación pública de OpenStreetMap; accesibilidad y funcionamiento deben confirmarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1951147,
+          -17.7751613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-SERVICIO-4138749213",
+        "nombre": "Sala de Lectura",
+        "tipo": "biblioteca",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/node/4138749213",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Ubicación pública de OpenStreetMap; accesibilidad y funcionamiento deben confirmarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1951244,
+          -17.7765628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-SERVICIO-315893209",
+        "nombre": "Baños Campus",
+        "tipo": "bano",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/315893209",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Ubicación pública de OpenStreetMap; accesibilidad y funcionamiento deben confirmarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.192706,
+          -17.7780752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-SERVICIO-315975110",
+        "nombre": "Baños del campus",
+        "tipo": "bano",
+        "estado": "cartografia_osm",
+        "fuente": "https://www.openstreetmap.org/way/315975110",
+        "atribucion": "© colaboradores de OpenStreetMap, ODbL",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Ubicación pública de OpenStreetMap; accesibilidad y funcionamiento deben confirmarse en campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1918828,
+          -17.7774973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-BANO-FCET-P2",
+        "nombre": "Baños FCET · Piso 2",
+        "tipo": "bano",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/xbvJFBs5AjAVAfHVA",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Coordenada puntual aportada por el equipo; distribución interior y condiciones sujetas a comprobación en campo.",
+        "facultad": "Facultad de Ciencias Exactas y Tecnología",
+        "piso": "Piso 2",
+        "icono": "🚻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1948838,
+          -17.7756292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-BANO-FCEE",
+        "nombre": "Baños Ciencias Económicas · cada piso",
+        "tipo": "bano",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/haSKWW2vdBj9jnFx5",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Coordenada puntual aportada por el equipo; distribución interior y condiciones sujetas a comprobación en campo.",
+        "facultad": "Facultad de Ciencias Económicas y Empresariales",
+        "piso": "Cada piso",
+        "icono": "🚻",
+        "observaciones": "Misma posición vertical en cada piso; cantidad de pisos pendiente de confirmar."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.196362,
+          -17.776512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-BANO-SALUD",
+        "nombre": "Baños Ciencias de la Salud Humana",
+        "tipo": "bano",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/eW7SH4cwj6iSe5iw7",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Coordenada puntual aportada por el equipo; distribución interior y condiciones sujetas a comprobación en campo.",
+        "facultad": "Facultad de Ciencias de la Salud Humana",
+        "piso": "Por confirmar",
+        "icono": "🚻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1976455,
+          -17.7749299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-MODULO-SERVICIOS-1",
+        "nombre": "Módulo de Servicios 1",
+        "tipo": "modulo_servicios",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/rYSQz11y4kQr45wX9",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Coordenada puntual aportada por el equipo; distribución interior y condiciones sujetas a comprobación en campo.",
+        "modulo_referencia": "245",
+        "observaciones": "Punto correspondiente al Módulo de Servicios 1 publicado en Google Maps."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1958044,
+          -17.7762744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-BANO-FICCT",
+        "nombre": "🚻 Baños FICCT · planta baja y cuatro pisos",
+        "tipo": "bano",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/L26pyjxsfJxzswfU9",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Coordenada puntual aportada por el equipo; distribución interior y condiciones sujetas a comprobación en campo.",
+        "facultad": "Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones",
+        "modulo_referencia": "236",
+        "piso": "Planta baja, pisos 1, 2, 3 y 4",
+        "uso": "Administrativo en planta baja; general en pisos 1, 2, 3 y 4",
+        "icono": "🚻",
+        "observaciones": "Misma posición vertical en planta baja y los cuatro pisos superiores.",
+        "pisos": "Planta baja (uso administrativo); piso 1 (uso general); piso 2 (uso general); piso 3 (uso general); piso 4 (uso general)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.195106,
+          -17.776616
+        ]
+      }
+    }
+  ]
+}

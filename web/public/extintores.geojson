@@ -3,146 +3,453 @@
   "features": [
     {
       "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral del Chaco",
+        "modulo_referencia": "",
+        "localidad": "Camiri",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=2791342976703077679",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-01",
+        "nombre": "Extintor por verificar · Facultad Integral del Chaco",
+        "tipo": "extintor",
+        "edificio": "Facultad Integral del Chaco · sede publicada",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19418281316758,
-          -17.775457061319557
+          -63.5278959,
+          -20.0333623
         ]
-      },
-      "properties": {
-        "edificio": "Módulo 212",
-        "codigo_edificio": "UAGRM-LOCAL-3",
-        "modulo": "212",
-        "estado": "pendiente_de_verificacion",
-        "piso": "",
-        "observaciones": ""
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral del Norte",
+        "modulo_referencia": "",
+        "localidad": "Montero",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=711788705902714835",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-02",
+        "nombre": "Extintor por verificar · Facultad Integral del Norte",
+        "tipo": "extintor",
+        "edificio": "Facultad Integral del Norte · sede publicada",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.26842869999999,
+          -17.3385489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas",
+        "modulo_referencia": "214",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-03",
+        "nombre": "Extintor por verificar · Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas · 214",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -63.194065526232066,
           -17.77660322668936
         ]
-      },
-      "properties": {
-        "edificio": "Módulo 214 - Facultad Contaduria Pública",
-        "codigo_edificio": "UAGRM-LOCAL-14",
-        "modulo": "214",
-        "estado": "pendiente_de_verificacion",
-        "piso": "",
-        "observaciones": ""
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias del Hábitat, Diseño y Arte",
+        "modulo_referencia": "",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=5485185573927939826",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-04",
+        "nombre": "Extintor por verificar · Facultad de Ciencias del Hábitat, Diseño y Arte",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias del Hábitat, Diseño y Arte · sede publicada",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19486320068769,
-          -17.776809676895937
+          -63.19204139999999,
+          -17.770087
         ]
-      },
-      "properties": {
-        "edificio": "Módulo 228 - Edif. Central Facultad de Veterinaria",
-        "codigo_edificio": "UAGRM-LOCAL-23",
-        "modulo": "228",
-        "estado": "pendiente_de_verificacion",
-        "piso": "",
-        "observaciones": ""
       }
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -63.19505989551545,
-          -17.776340160314223
-        ]
-      },
       "properties": {
-        "edificio": "Módulo 236 - Fac. Informática",
-        "codigo_edificio": "UAGRM-LOCAL-5",
-        "modulo": "236",
+        "facultad": "Facultad de Humanidades",
+        "modulo_referencia": "262",
+        "localidad": "Santa Cruz de la Sierra",
         "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-05",
+        "nombre": "Extintor por verificar · Facultad de Humanidades",
+        "tipo": "extintor",
+        "edificio": "Facultad de Humanidades · 262",
         "piso": "",
-        "observaciones": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -63.19542123512494,
-          -17.775537147705165
-        ]
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
       },
-      "properties": {
-        "edificio": "Módulo 244 - Oficinas Tecnología-Económicas",
-        "codigo_edificio": "UAGRM-LOCAL-35",
-        "modulo": "244",
-        "estado": "pendiente_de_verificacion",
-        "piso": "",
-        "observaciones": ""
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
           -63.196821,
           -17.774433
         ]
-      },
-      "properties": {
-        "edificio": "Módulo 262 - Fac. Humanidades",
-        "codigo_edificio": "UAGRM-LOCAL-52",
-        "modulo": "262",
-        "estado": "pendiente_de_verificacion",
-        "piso": "",
-        "observaciones": ""
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias de la Salud Humana",
+        "modulo_referencia": "272",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-06",
+        "nombre": "Extintor por verificar · Facultad de Ciencias de la Salud Humana",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias de la Salud Humana · 272",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -63.19766376865593,
           -17.774959919564978
         ]
-      },
-      "properties": {
-        "edificio": "Módulo 272 - Fac. Cs. de la Salud Humana",
-        "codigo_edificio": "UAGRM-LOCAL-57",
-        "modulo": "272",
-        "estado": "pendiente_de_verificacion",
-        "piso": "",
-        "observaciones": ""
       }
     },
     {
       "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales",
+        "modulo_referencia": "185",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=12746404360497353496",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-07",
+        "nombre": "Extintor por verificar · Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales · 185",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1929688,
+          -17.7792048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Económicas y Empresariales",
+        "modulo_referencia": "244",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-08",
+        "nombre": "Extintor por verificar · Facultad de Ciencias Económicas y Empresariales",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias Económicas y Empresariales · 244",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19542123512494,
+          -17.775537147705165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Veterinarias",
+        "modulo_referencia": "228",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-09",
+        "nombre": "Extintor por verificar · Facultad de Ciencias Veterinarias",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias Veterinarias · 228",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19486320068769,
+          -17.776809676895937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Agrícolas",
+        "modulo_referencia": "609",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=17205953870453188745",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-10",
+        "nombre": "Extintor por verificar · Facultad de Ciencias Agrícolas",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias Agrícolas · 609",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1480451,
+          -17.698852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Exactas y Tecnología",
+        "modulo_referencia": "244",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-11",
+        "nombre": "Extintor por verificar · Facultad de Ciencias Exactas y Tecnología",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias Exactas y Tecnología · 244",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19542123512494,
+          -17.775537147705165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Politécnica",
+        "modulo_referencia": "212",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-12",
+        "nombre": "Extintor por verificar · Facultad Politécnica",
+        "tipo": "extintor",
+        "edificio": "Facultad Politécnica · 212",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19418281316758,
+          -17.775457061319557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral de Ichilo",
+        "modulo_referencia": "",
+        "localidad": "Yapacaní",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=3672416441696334888",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-13",
+        "nombre": "Extintor por verificar · Facultad Integral de Ichilo",
+        "tipo": "extintor",
+        "edificio": "Facultad Integral de Ichilo · sede publicada",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.8786521,
+          -17.3966701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral Chiquitana",
+        "modulo_referencia": "",
+        "localidad": "San Ignacio de Velasco",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=6322927892808519920",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-14",
+        "nombre": "Extintor por verificar · Facultad Integral Chiquitana",
+        "tipo": "extintor",
+        "edificio": "Facultad Integral Chiquitana · sede publicada",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.967485,
+          -16.3844909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad de Ciencias Farmacéuticas y Bioquímicas",
+        "modulo_referencia": "291",
+        "localidad": "Santa Cruz de la Sierra",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-15",
+        "nombre": "Extintor por verificar · Facultad de Ciencias Farmacéuticas y Bioquímicas",
+        "tipo": "extintor",
+        "edificio": "Facultad de Ciencias Farmacéuticas y Bioquímicas · 291",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -63.19859076912414,
           -17.774943862959162
         ]
-      },
+      }
+    },
+    {
+      "type": "Feature",
       "properties": {
-        "edificio": "Módulo 291 - Fac. Bioquimica y Farmacia",
-        "codigo_edificio": "UAGRM-LOCAL-67",
-        "modulo": "291",
+        "facultad": "Facultad Integral de los Valles Cruceños",
+        "modulo_referencia": "",
+        "localidad": "Vallegrande",
         "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=2373283457678819285",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-17",
+        "nombre": "Extintor por verificar · Facultad Integral de los Valles Cruceños",
+        "tipo": "extintor",
+        "edificio": "Facultad Integral de los Valles Cruceños · sede publicada",
         "piso": "",
-        "observaciones": ""
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.10088329999999,
+          -18.4862556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "facultad": "Facultad Integral del Noreste",
+        "modulo_referencia": "",
+        "localidad": "San Julián",
+        "estado": "pendiente_de_verificacion",
+        "fuente": "https://www.google.com/maps?cid=13899496403251905439",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "codigo": "EXT-FAC-18",
+        "nombre": "Extintor por verificar · Facultad Integral del Noreste",
+        "tipo": "extintor",
+        "edificio": "Facultad Integral del Noreste · sede publicada",
+        "piso": "",
+        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.6207514,
+          -16.9105397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-EXT-FICCT",
+        "nombre": "Extintores FICCT · planta baja y cuatro pisos",
+        "tipo": "extintor",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/7AGqyycUuqHZS23S8",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-02",
+        "precision": "Coordenada puntual aportada por el equipo; distribución interior y condiciones sujetas a comprobación en campo.",
+        "facultad": "Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones",
+        "modulo_referencia": "236",
+        "edificio": "Módulo 236 · FICCT",
+        "piso": "Planta baja, pisos 1, 2, 3 y 4",
+        "observaciones": "Misma posición vertical en planta baja y los cuatro pisos superiores; estado operativo pendiente de inspección.",
+        "pisos": "Planta baja; piso 1; piso 2; piso 3; piso 4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19506,
+          -17.776285
+        ]
       }
     }
   ]
