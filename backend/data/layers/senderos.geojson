@@ -12460,6 +12460,974 @@
         "fecha_medicion": "2026-12-02",
         "longitud_m": 50.57
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W165844387",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/165844387",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 24.06
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1898971,
+            -17.7777177
+          ],
+          [
+            -63.1900302,
+            -17.777764
+          ],
+          [
+            -63.1900911,
+            -17.7777752
+          ],
+          [
+            -63.1901146,
+            -17.7777751
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W250692691",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/250692691",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 11.03
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1983681,
+            -17.7728741
+          ],
+          [
+            -63.19837,
+            -17.7728932
+          ],
+          [
+            -63.1983791,
+            -17.7729727
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W250692700",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/250692700",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 1056.23
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1990242,
+            -17.7728153
+          ],
+          [
+            -63.1989955,
+            -17.7728153
+          ],
+          [
+            -63.1989446,
+            -17.7728075
+          ],
+          [
+            -63.1984059,
+            -17.77287
+          ],
+          [
+            -63.1983681,
+            -17.7728741
+          ],
+          [
+            -63.1982882,
+            -17.7728873
+          ],
+          [
+            -63.1981017,
+            -17.7729125
+          ],
+          [
+            -63.1979604,
+            -17.7729291
+          ],
+          [
+            -63.1976664,
+            -17.7729663
+          ],
+          [
+            -63.1975723,
+            -17.7729764
+          ],
+          [
+            -63.1974166,
+            -17.7729937
+          ],
+          [
+            -63.197362,
+            -17.7730025
+          ],
+          [
+            -63.1972719,
+            -17.7730285
+          ],
+          [
+            -63.1972415,
+            -17.7730499
+          ],
+          [
+            -63.1972154,
+            -17.7730902
+          ],
+          [
+            -63.19718,
+            -17.7730893
+          ],
+          [
+            -63.1971276,
+            -17.7730942
+          ],
+          [
+            -63.1970316,
+            -17.7731042
+          ],
+          [
+            -63.1970033,
+            -17.7731063
+          ],
+          [
+            -63.1969492,
+            -17.7730709
+          ],
+          [
+            -63.1968871,
+            -17.7730688
+          ],
+          [
+            -63.1958118,
+            -17.7732011
+          ],
+          [
+            -63.1957714,
+            -17.7732055
+          ],
+          [
+            -63.1951839,
+            -17.7732896
+          ],
+          [
+            -63.1944889,
+            -17.7733746
+          ],
+          [
+            -63.194341,
+            -17.773392
+          ],
+          [
+            -63.1941569,
+            -17.7734148
+          ],
+          [
+            -63.1926702,
+            -17.7736106
+          ],
+          [
+            -63.1926125,
+            -17.7736169
+          ],
+          [
+            -63.1925094,
+            -17.7736362
+          ],
+          [
+            -63.1924642,
+            -17.773648
+          ],
+          [
+            -63.1922613,
+            -17.7736878
+          ],
+          [
+            -63.1921576,
+            -17.7737268
+          ],
+          [
+            -63.1920882,
+            -17.7737677
+          ],
+          [
+            -63.1920681,
+            -17.7737963
+          ],
+          [
+            -63.1920492,
+            -17.773821
+          ],
+          [
+            -63.1920492,
+            -17.7738495
+          ],
+          [
+            -63.1920616,
+            -17.7738838
+          ],
+          [
+            -63.1922238,
+            -17.7741654
+          ],
+          [
+            -63.1923811,
+            -17.7744386
+          ],
+          [
+            -63.1925398,
+            -17.7747749
+          ],
+          [
+            -63.1926748,
+            -17.7751286
+          ],
+          [
+            -63.1927318,
+            -17.7753147
+          ],
+          [
+            -63.1930349,
+            -17.7762829
+          ],
+          [
+            -63.1930429,
+            -17.7763119
+          ],
+          [
+            -63.1930533,
+            -17.7763404
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W250729637",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/250729637",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 15.4
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1945008,
+            -17.7734466
+          ],
+          [
+            -63.1944921,
+            -17.7733933
+          ],
+          [
+            -63.1944889,
+            -17.7733746
+          ],
+          [
+            -63.1944849,
+            -17.7733091
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W250866250",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/250866250",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 5.74
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1930349,
+            -17.7762829
+          ],
+          [
+            -63.1930728,
+            -17.776246
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W250866255",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/250866255",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 14.71
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1925585,
+            -17.7737451
+          ],
+          [
+            -63.1924642,
+            -17.773648
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W250866256",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/250866256",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 10.63
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1957851,
+            -17.7733002
+          ],
+          [
+            -63.1957747,
+            -17.7732318
+          ],
+          [
+            -63.1957714,
+            -17.7732055
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W250866259",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/250866259",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 9.1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1926702,
+            -17.7736106
+          ],
+          [
+            -63.1926728,
+            -17.7736924
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W326431904",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/326431904",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 1478.84
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1926255,
+            -17.7764608
+          ],
+          [
+            -63.1927452,
+            -17.7768832
+          ],
+          [
+            -63.1927566,
+            -17.7769197
+          ],
+          [
+            -63.1930941,
+            -17.7780821
+          ],
+          [
+            -63.1932204,
+            -17.7785131
+          ],
+          [
+            -63.1933122,
+            -17.7788256
+          ],
+          [
+            -63.193387,
+            -17.7790798
+          ],
+          [
+            -63.1933936,
+            -17.7791132
+          ],
+          [
+            -63.1933958,
+            -17.7791876
+          ],
+          [
+            -63.1933845,
+            -17.77924
+          ],
+          [
+            -63.1933658,
+            -17.7792723
+          ],
+          [
+            -63.193341,
+            -17.7793005
+          ],
+          [
+            -63.191516,
+            -17.7796719
+          ],
+          [
+            -63.1914828,
+            -17.7796776
+          ],
+          [
+            -63.1914356,
+            -17.7796871
+          ],
+          [
+            -63.1904512,
+            -17.779865
+          ],
+          [
+            -63.1901028,
+            -17.7778549
+          ],
+          [
+            -63.1900981,
+            -17.7778226
+          ],
+          [
+            -63.1900911,
+            -17.7777752
+          ],
+          [
+            -63.1900654,
+            -17.7776137
+          ],
+          [
+            -63.1905043,
+            -17.7766852
+          ],
+          [
+            -63.1905167,
+            -17.7766174
+          ],
+          [
+            -63.1900849,
+            -17.7758545
+          ],
+          [
+            -63.1903344,
+            -17.7755107
+          ],
+          [
+            -63.1906987,
+            -17.775165
+          ],
+          [
+            -63.1912349,
+            -17.7748689
+          ],
+          [
+            -63.191357,
+            -17.7748015
+          ],
+          [
+            -63.1918797,
+            -17.7745059
+          ],
+          [
+            -63.1919346,
+            -17.7745393
+          ],
+          [
+            -63.1920233,
+            -17.7746919
+          ],
+          [
+            -63.1921698,
+            -17.7749965
+          ],
+          [
+            -63.1923217,
+            -17.7754956
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W576077695",
+        "nombre": "Escaleras",
+        "tipo": "steps",
+        "fuente": "https://www.openstreetmap.org/way/576077695",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 13.25
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1930614,
+            -17.77635
+          ],
+          [
+            -63.1930976,
+            -17.7763392
+          ],
+          [
+            -63.1930868,
+            -17.7763008
+          ],
+          [
+            -63.1930429,
+            -17.7763119
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W612362656",
+        "nombre": "Escaleras",
+        "tipo": "steps",
+        "fuente": "https://www.openstreetmap.org/way/612362656",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 20.77
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1935309,
+            -17.77797
+          ],
+          [
+            -63.193541,
+            -17.777998
+          ],
+          [
+            -63.1935593,
+            -17.7779932
+          ],
+          [
+            -63.1935497,
+            -17.7779657
+          ],
+          [
+            -63.1935343,
+            -17.7779701
+          ],
+          [
+            -63.1935424,
+            -17.7779953
+          ],
+          [
+            -63.1935545,
+            -17.7779916
+          ],
+          [
+            -63.1935472,
+            -17.7779703
+          ],
+          [
+            -63.1935383,
+            -17.7779731
+          ],
+          [
+            -63.1935441,
+            -17.7779914
+          ],
+          [
+            -63.1935501,
+            -17.7779898
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W1193824837",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/1193824837",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 9.62
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1930735,
+            -17.7780878
+          ],
+          [
+            -63.1930746,
+            -17.7780875
+          ],
+          [
+            -63.1930777,
+            -17.7780866
+          ],
+          [
+            -63.1930941,
+            -17.7780821
+          ],
+          [
+            -63.1931607,
+            -17.7780636
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W1196122818",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/1196122818",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 8.28
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1905167,
+            -17.7766174
+          ],
+          [
+            -63.1904406,
+            -17.7766344
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W1210826013",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/1210826013",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 4.24
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.196097,
+            -17.778867
+          ],
+          [
+            -63.1960996,
+            -17.7788851
+          ],
+          [
+            -63.1961034,
+            -17.7789046
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W1210870463",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/1210870463",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 2.66
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1927566,
+            -17.7769197
+          ],
+          [
+            -63.1927327,
+            -17.7769272
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W1210870465",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/1210870465",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 1.69
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1932072,
+            -17.7785216
+          ],
+          [
+            -63.1932204,
+            -17.7785131
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W1210870515",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/1210870515",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 2.65
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1901028,
+            -17.7778549
+          ],
+          [
+            -63.1901276,
+            -17.7778519
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W1211108540",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/1211108540",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 3.63
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1961034,
+            -17.7789046
+          ],
+          [
+            -63.1961096,
+            -17.7789367
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "OSM-W1429893659",
+        "nombre": "Sendero peatonal",
+        "tipo": "footway",
+        "fuente": "https://www.openstreetmap.org/way/1429893659",
+        "estado": "cartografia_osm",
+        "atribucion": "© OpenStreetMap contributors · ODbL",
+        "geometria_valida": true,
+        "metodo_medicion": "Haversine; radio medio terrestre",
+        "fecha_medicion": "2026-12-02",
+        "longitud_m": 191.55
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -63.1953723,
+            -17.777619
+          ],
+          [
+            -63.1952932,
+            -17.7776809
+          ],
+          [
+            -63.1952678,
+            -17.7777486
+          ],
+          [
+            -63.1952678,
+            -17.7778393
+          ],
+          [
+            -63.195255,
+            -17.7778853
+          ],
+          [
+            -63.1952067,
+            -17.7779829
+          ],
+          [
+            -63.1951907,
+            -17.7780615
+          ],
+          [
+            -63.1952074,
+            -17.7782013
+          ],
+          [
+            -63.1952148,
+            -17.7782486
+          ],
+          [
+            -63.1952094,
+            -17.7782837
+          ],
+          [
+            -63.195131,
+            -17.7783897
+          ],
+          [
+            -63.1949251,
+            -17.7785627
+          ],
+          [
+            -63.1947622,
+            -17.7788405
+          ],
+          [
+            -63.1947112,
+            -17.7789605
+          ],
+          [
+            -63.1946884,
+            -17.7790337
+          ],
+          [
+            -63.1946969,
+            -17.7791212
+          ]
+        ]
+      }
     }
   ]
 }

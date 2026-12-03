@@ -1,0 +1,149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19418281316758,
+          -17.775457061319557
+        ]
+      },
+      "properties": {
+        "edificio": "Módulo 212",
+        "codigo_edificio": "UAGRM-LOCAL-3",
+        "modulo": "212",
+        "estado": "pendiente_de_verificacion",
+        "piso": "",
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194065526232066,
+          -17.77660322668936
+        ]
+      },
+      "properties": {
+        "edificio": "Módulo 214 - Facultad Contaduria Pública",
+        "codigo_edificio": "UAGRM-LOCAL-14",
+        "modulo": "214",
+        "estado": "pendiente_de_verificacion",
+        "piso": "",
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19486320068769,
+          -17.776809676895937
+        ]
+      },
+      "properties": {
+        "edificio": "Módulo 228 - Edif. Central Facultad de Veterinaria",
+        "codigo_edificio": "UAGRM-LOCAL-23",
+        "modulo": "228",
+        "estado": "pendiente_de_verificacion",
+        "piso": "",
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19505989551545,
+          -17.776340160314223
+        ]
+      },
+      "properties": {
+        "edificio": "Módulo 236 - Fac. Informática",
+        "codigo_edificio": "UAGRM-LOCAL-5",
+        "modulo": "236",
+        "estado": "pendiente_de_verificacion",
+        "piso": "",
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19542123512494,
+          -17.775537147705165
+        ]
+      },
+      "properties": {
+        "edificio": "Módulo 244 - Oficinas Tecnología-Económicas",
+        "codigo_edificio": "UAGRM-LOCAL-35",
+        "modulo": "244",
+        "estado": "pendiente_de_verificacion",
+        "piso": "",
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.196821,
+          -17.774433
+        ]
+      },
+      "properties": {
+        "edificio": "Módulo 262 - Fac. Humanidades",
+        "codigo_edificio": "UAGRM-LOCAL-52",
+        "modulo": "262",
+        "estado": "pendiente_de_verificacion",
+        "piso": "",
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19766376865593,
+          -17.774959919564978
+        ]
+      },
+      "properties": {
+        "edificio": "Módulo 272 - Fac. Cs. de la Salud Humana",
+        "codigo_edificio": "UAGRM-LOCAL-57",
+        "modulo": "272",
+        "estado": "pendiente_de_verificacion",
+        "piso": "",
+        "observaciones": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19859076912414,
+          -17.774943862959162
+        ]
+      },
+      "properties": {
+        "edificio": "Módulo 291 - Fac. Bioquimica y Farmacia",
+        "codigo_edificio": "UAGRM-LOCAL-67",
+        "modulo": "291",
+        "estado": "pendiente_de_verificacion",
+        "piso": "",
+        "observaciones": ""
+      }
+    }
+  ]
+}

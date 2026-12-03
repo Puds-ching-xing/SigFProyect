@@ -1,3 +1,4 @@
+import {pathStyle} from './path-style';
 import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
@@ -265,13 +266,19 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     }});
   }
   if(paths){
-    const footpaths=paths.features.filter(feature=>['footway','pedestrian','steps','path'].includes(String(feature.properties?.tipo)));
-    map.addSource('sig-paths',{type:'geojson',data:{type:'FeatureCollection',features:footpaths}});
-    map.addLayer({id:'sig-path-glow-outer',type:'line',source:'sig-paths',paint:{'line-color':'#a9b0b8','line-width':['interpolate',['linear'],['zoom'],15,9,18,17],'line-blur':9,'line-opacity':0.48}});
-    map.addLayer({id:'sig-path-glow-inner',type:'line',source:'sig-paths',paint:{'line-color':'#d0d4d9','line-width':['interpolate',['linear'],['zoom'],15,5,18,10],'line-blur':4,'line-opacity':0.7}});
-    map.addLayer({id:'sig-path-halo',type:'line',source:'sig-paths',paint:{'line-color':'#353b44','line-width':['interpolate',['linear'],['zoom'],15,3,18,7],'line-opacity':0.96}});
-    map.addLayer({id:'sig-path-lines',type:'line',source:'sig-paths',paint:{'line-color':'#bfc4ca','line-width':['interpolate',['linear'],['zoom'],15,1.6,18,4],'line-opacity':1}});
-    layerControl('Senderos peatonales',footpaths.length,'#929aa3',['sig-path-glow-outer','sig-path-glow-inner','sig-path-halo','sig-path-lines']);
+    map.addSource('sig-paths',{type:'geojson',data:{type:'FeatureCollection',features:paths.features}});
+    for (const group of [
+      {id:'service',label:'Vías de servicio',types:['service']},
+      {id:'footway',label:'Senderos peatonales',types:['footway','path','pedestrian']},
+      {id:'steps',label:'Escaleras',types:['steps']}
+    ]) {
+      const style=pathStyle(group.id);
+      const id='sig-path-'+group.id;
+      map.addLayer({id,type:'line',source:'sig-paths',filter:['in',['get','tipo'],['literal',group.types]],
+        paint:{'line-color':style.color,'line-width':['interpolate',['linear'],['zoom'],14,1,18,style.weight+1],
+          ...(style.dashArray?{'line-dasharray':style.dashArray.split(' ').map(Number).map(n=>n/style.weight)}:{})}});
+      layerControl(group.label,paths.features.filter(f=>group.types.includes(String(f.properties?.tipo))).length,style.color,[id]);
+    }
   }
   map.addSource('sig-spaces',{type:'geojson',data:spaces});
   map.addLayer({id:'sig-sports',type:'fill',source:'sig-spaces',filter:['==',['get','tipo'],'cancha'],paint:{'fill-color':'#37a963','fill-opacity':0.9,'fill-outline-color':'#e4f7d7'}});
@@ -317,6 +324,18 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
   map.addLayer({id:'sig-faculty-labels',type:'symbol',source:'sig-faculties',minzoom:14,layout:{'text-field':['get','nombre'],'text-size':13,'text-font':['Open Sans Bold'],'text-max-width':12,'text-anchor':'bottom','text-offset':[0,-3.6],'text-allow-overlap':false},paint:{'text-color':'#ffffff','text-halo-color':'#143353','text-halo-width':2.3}});
   layerControl('Edificios 3D',features.length,'#c3aa91',['sig-buildings-3d','sig-building-roofs',...(module244.length?['sig-institutional-building-3d','sig-institutional-roof']:[])]);
   layerControl('Facultades y oficinas',facultyPoints.size,'#3778c3',['sig-module-target','sig-module-outline','sig-faculty-points','sig-faculty-pins','sig-faculty-labels']);
+  const fireIcon=new Image(32,32);fireIcon.src='/extintor.svg';await fireIcon.decode();
+  map.addImage('extintor',fireIcon);
+  const firePoints=await fetch('/extintores.geojson').then(response=>response.json());
+  map.addSource('extintores',{type:'geojson',data:firePoints});
+  map.addLayer({id:'extintores',type:'symbol',source:'extintores',layout:{'icon-image':'extintor','icon-size':0.65,'icon-allow-overlap':true,'visibility':'none'}});
+  layerControl('Extintores por verificar',firePoints.features.length,'#a02a13',['extintores']);
+  const fireCheck=layerList.lastElementChild?.querySelector('input');
+  if(fireCheck)fireCheck.checked=false;
+  map.on('click','extintores',event=>{
+    const f=event.features?.[0];
+    if(f)new maplibregl.Popup().setLngLat(event.lngLat).setText(String(f.properties.edificio)+' · Presencia y ubicación del extintor pendientes de verificar.').addTo(map);
+  });
   function showFaculty(faculty:string,matching:Office[],module?:string){
     info.replaceChildren(text('h1',faculty));
     if(module)info.append(text('p',`Módulo ${module} · ubicación de referencia`));

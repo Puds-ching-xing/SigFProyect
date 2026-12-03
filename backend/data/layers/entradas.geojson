@@ -432,6 +432,42 @@
         "estado": "cartografia_osm",
         "atribucion": "© OpenStreetMap contributors · ODbL"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19344668206234,
+          -17.777620201832754
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-ACCESO-1",
+        "nombre": "Entrada al campus",
+        "tipo": "entrada",
+        "fuente": "Coordenadas aportadas por Jordi",
+        "estado": "reportada",
+        "atribucion": "Proyecto SIG UAGRM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19303887961564,
+          -17.776283077247346
+        ]
+      },
+      "properties": {
+        "codigo": "UAGRM-ACCESO-2",
+        "nombre": "Entrada al campus",
+        "tipo": "entrada",
+        "fuente": "Coordenadas aportadas por Jordi",
+        "estado": "reportada",
+        "atribucion": "Proyecto SIG UAGRM"
+      }
     }
   ]
 }

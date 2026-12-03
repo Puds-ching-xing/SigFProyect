@@ -1,3 +1,4 @@
+import {pathStyle} from './path-style';
 import {addExplorerControls} from './explorer-controls';
 import {navigationPanel} from './navigation';
 import {openEditor} from './editor';
@@ -96,17 +97,29 @@ Promise.all([loadOffices(),loadConfig()]).then(([data,settings])=>{offices=data;
 
 loadLayers().then(layers=>{
  const group=document.querySelector('#infrastructure')!;group.replaceChildren();const legend=document.createElement('legend');legend.textContent='Infraestructura y módulos';group.append(legend);
- const labels:Record<string,string>={modulos:'Módulos oficiales UAGRM',sedes:'Límites de sedes UAGRM',edificios:'Edificios cartografiados OSM',entradas:'Entradas OSM',senderos:'Senderos OSM'};
+ const labels:Record<string,string>={modulos:'Módulos oficiales UAGRM',sedes:'Límites de sedes UAGRM',edificios:'Edificios cartografiados OSM',entradas:'Entradas al campus',senderos:'Caminos OSM (verde: peatonal, naranja: escaleras, rojo: servicio)'};
  for(const data of layers){
   const tooltips:L.Tooltip[]=[];
   if(data.name==='modulos')moduleFeatures=data.features;
-  const layer=L.geoJSON(data,{style:{color:data.name==='modulos'?'#216aa5':data.name==='sedes'?'#3c895d':'#6b8595',weight:data.name==='sedes'?2:1.5,fillOpacity:data.name==='sedes'?0:.13,dashArray:data.name==='sedes'?'5,5':undefined},pointToLayer:(_f,latlng)=>L.circleMarker(latlng,{radius:4,color:'#187658'}),onEachFeature:(feature,shape)=>{
+  const layer=L.geoJSON(data,{style:feature=>data.name==='senderos'?pathStyle(String(feature?.properties?.tipo)):{color:data.name==='modulos'?'#216aa5':data.name==='sedes'?'#3c895d':'#6b8595',weight:data.name==='sedes'?2:1.5,fillOpacity:data.name==='sedes'?0:.13,dashArray:data.name==='sedes'?'5,5':undefined},pointToLayer:(_f,latlng)=>L.circleMarker(latlng,{radius:4,color:'#187658'}),onEachFeature:(feature,shape)=>{
    const props=feature.properties||{};
    if(data.name==='modulos'&&props.modulo){const text=document.createElement('span');text.textContent=String(props.modulo);shape.bindTooltip(text,{permanent:true,direction:'center',className:'module-label'});const tip=shape.getTooltip();if(tip)tooltips.push(tip)}else shape.bindTooltip(String(props.nombre||data.name));
    shape.on('click',()=>{const popup=document.createElement('div');const title=document.createElement('b');title.textContent=String(props.nombre||data.name);popup.append(title);const description=document.createElement('p');description.textContent=data.name==='modulos'?'Polígono publicado por UAGRM. Identifica el módulo; las puertas de oficinas requieren confirmación.':'Geometría publicada; consultar fuente y actualidad.';popup.append(description);const measurements=document.createElement('p');const area=props.area_m2;const length=props.longitud_m;measurements.textContent=typeof area==='number'?`Superficie del polígono: ${area.toLocaleString('es-BO')} m² · perímetro: ${Number(props.perimetro_m).toLocaleString('es-BO')} m`:typeof length==='number'?`Longitud: ${length.toLocaleString('es-BO')} m`:'Medición pendiente o geometría por revisar';popup.append(measurements);if(props.reparacion_geometrica){const repair=document.createElement('small');repair.textContent='Geometría corregida topológicamente; original conservado.';popup.append(repair)}for(const office of offices.filter(o=>props.modulo&&String(o.properties.modulo_referencia)===String(props.modulo))){const button=document.createElement('button');button.className='popup-office';button.textContent=`${office.properties.facultad} — ${office.properties.tipo}`;button.onclick=()=>{select(office);map.closePopup()};popup.append(button)}try{const url=new URL(String(props.fuente));if(url.protocol==='https:'){const link=document.createElement('a');link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Ver fuente';popup.append(link)}}catch{}shape.bindPopup(popup).openPopup()});
   }});
-  const label=document.createElement('label');const check=document.createElement('input');check.type='checkbox';check.disabled=data.features.length===0;check.checked=['modulos','sedes'].includes(data.name);if(check.checked)layer.addTo(map);check.addEventListener('change',()=>{if(check.checked)layer.addTo(map);else map.removeLayer(layer)});label.append(check,` ${labels[data.name]||data.name} (${data.features.length})`);group.append(label);
+  const label=document.createElement('label');const check=document.createElement('input');check.type='checkbox';check.disabled=data.features.length===0;check.checked=['modulos','sedes','senderos'].includes(data.name);if(check.checked)layer.addTo(map);check.addEventListener('change',()=>{if(check.checked)layer.addTo(map);else map.removeLayer(layer)});label.append(check,` ${labels[data.name]||data.name} (${data.features.length})`);group.append(label);
   if(data.name==='modulos'){const updateLabels=()=>tooltips.forEach(t=>{const el=t.getElement();if(el)el.style.display=map.getZoom()>=17?'':'none'});map.on('zoomend',updateLabels);layer.on('add',updateLabels);updateLabels()}
  }
+ const checkFire=document.createElement('input');checkFire.type='checkbox';
+ const fireLabel=document.createElement('label');fireLabel.append(checkFire,' Extintores por verificar');group.append(fireLabel);
+ fetch('/extintores.geojson').then(r=>r.json()).then(data=>{
+   const icon=L.icon({iconUrl:'/extintor.svg',iconSize:[20,20]});
+   const markers=L.geoJSON(data,{pointToLayer:(f,ll)=>{
+     const content=document.createElement('div');
+     content.textContent=f.properties.edificio+' · Presencia y ubicación del extintor pendientes de verificar.';
+     return L.marker(ll,{icon}).bindPopup(content);
+   }});
+   checkFire.onchange=()=>checkFire.checked?markers.addTo(map):map.removeLayer(markers);
+   if(checkFire.checked)markers.addTo(map);
+ }).catch(()=>{checkFire.disabled=true;fireLabel.append(' (sin datos)')});
  const note=document.createElement('small');note.textContent='UAGRM: polígonos institucionales. OSM: © colaboradores OpenStreetMap (ODbL).';group.append(note);
 }).catch(()=>{document.querySelector('#infrastructure')!.textContent='No se pudieron cargar las capas. Recarga la página.'});
