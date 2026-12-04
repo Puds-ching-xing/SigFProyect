@@ -2,6 +2,8 @@
 
 Proyecto web para explorar facultades, decanaturas y vicedecanaturas en un mapa 2D y una vista 3D. Incluye API local, datos GeoJSON y rutas peatonales. Las ubicaciones de oficinas son referencias de facultad o módulo; no representan puertas verificadas.
 
+La construcción de la maqueta interior de FICCT a partir de los croquis del equipo se explica en [Cómo se convierte un dibujo en la maqueta 3D](docs/maqueta-ficct-desde-dibujos.md).
+
 ## Ejecutar en local
 
 Requisitos: **Node.js 22 o superior**, npm y conexión a Internet para los mapas base. En Windows, abrir PowerShell en la carpeta clonada:

@@ -1,6 +1,6 @@
 import L from 'leaflet';
 import type {Office} from './api';
-import {walkingRoute} from './routing';
+import {walkingRouteToOffice,officeRouteDestination,isFicct} from './office-routing';
 
 let activeRouteLayer:L.LayerGroup|undefined;
 export function navigationPanel(office:Office,map:L.Map):HTMLElement {
@@ -9,8 +9,8 @@ export function navigationPanel(office:Office,map:L.Map):HTMLElement {
  const heading=document.createElement('h3');heading.textContent='Cómo llegar a pie';panel.append(heading);
  const note=document.createElement('p');note.textContent=office.properties.nivel_geografico==='oficina_exacta'?'Destino: ubicación registrada de la oficina.':'Destino: referencia del módulo o facultad; aún no representa la puerta exacta.';panel.append(note);
  if(!office.geometry){panel.append('Primero hay que registrar la ubicación del destino.');return panel}
- const [lng,lat]=office.geometry.coordinates;
- const destination:[number,number]=[lat,lng];
+ const destination=officeRouteDestination(office)!;
+ if(isFicct(office))note.textContent='Destino: acceso frontal de FICCT indicado por el usuario; el último tramo es de referencia, pendiente de verificar en sitio.';
  const locationButton=document.createElement('button');locationButton.type='button';locationButton.textContent='Ruta desde mi ubicación';locationButton.className='location-button';
  const chooseButton=document.createElement('button');chooseButton.type='button';chooseButton.textContent='Elegir inicio en el mapa';
  const clearButton=document.createElement('button');clearButton.type='button';clearButton.textContent='Quitar ruta';clearButton.hidden=true;
@@ -23,7 +23,7 @@ export function navigationPanel(office:Office,map:L.Map):HTMLElement {
  const show=async(origin:[number,number],accuracy?:number)=>{
   const current=++requestId;status.textContent='Calculando ruta peatonal…';locationButton.disabled=true;chooseButton.disabled=true;
   try{
-   const route=await walkingRoute(origin,destination);
+   const route=await walkingRouteToOffice(origin,office);
    if(current!==requestId||!panel.isConnected)return;
    routeLayer?.remove();
    routeLayer=L.layerGroup([

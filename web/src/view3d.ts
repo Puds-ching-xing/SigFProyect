@@ -4,7 +4,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import './view3d.css';
 import {loadLayers,loadOffices,type Office} from './api';
-import {walkingRoute} from './routing';
+import {walkingRouteToOffice,isFicct} from './office-routing';
 
 maplibregl.setWorkerUrl(workerUrl);
 const center:[number,number]=[-63.1958,-17.7757];
@@ -179,13 +179,33 @@ function officeButton(office:Office):HTMLButtonElement {
       map.flyTo({center:[lng,lat],zoom:18,pitch:60});
       const routeButton=document.createElement('button');routeButton.textContent='Ruta desde mi ubicación';
       const chooseButton=document.createElement('button');chooseButton.textContent='Elegir inicio en mapa';
-      const routeStatus=text('p','La ruta termina en la referencia de la facultad, no en la puerta exacta.');
+      const routeNote=isFicct(office)?'Llegada al frente de FICCT. El último tramo al acceso es una referencia indicada, pendiente de verificar en sitio.':'La ruta termina en la referencia de la facultad, no en la puerta exacta.';
+      const routeStatus=text('p',routeNote);
       const steps=document.createElement('ol');steps.className='route-steps';
       info.append(routeButton,chooseButton,routeStatus,steps);
+      if(String(p.facultad)==='Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones'){
+        const indoorButton=document.createElement('button');indoorButton.textContent='Me encuentro en la facultad';
+        info.insertBefore(indoorButton,routeStatus);
+        indoorButton.onclick=async()=>{
+          clearRoute();indoorButton.disabled=true;
+          try{
+            const {openIndoorTour}=await import('./indoor');
+            if(!info.contains(indoorButton))return;
+            await new Promise<void>(resolve=>{
+              const finish=()=>{window.clearTimeout(timeout);map.off('moveend',finish);resolve()};
+              const timeout=window.setTimeout(finish,1000);
+              map.once('moveend',finish);
+              map.flyTo({center:[lng,lat],zoom:19,pitch:65,duration:800});
+            });
+            if(info.contains(indoorButton))openIndoorTour(button.textContent!);
+          }catch{routeStatus.textContent='No se pudo abrir el recorrido interior. Intentá de nuevo.'}
+          finally{indoorButton.disabled=false}
+        };
+      }
       const draw=async(origin:[number,number])=>{
         const current=++routeRequest;routeStatus.textContent='Calculando ruta peatonal…';routeButton.disabled=true;chooseButton.disabled=true;
         try{
-          const route=await walkingRoute(origin,[lat,lng]);
+          const route=await walkingRouteToOffice(origin,office);
           if(current!==routeRequest||!info.contains(routeStatus))return;
           clearRoute();
           map.addSource('sig-walking-route',{type:'geojson',data:{type:'Feature',properties:{},geometry:{type:'LineString',coordinates:route.points.map(([y,x])=>[x,y])}}});
@@ -193,7 +213,7 @@ function officeButton(office:Office):HTMLButtonElement {
           map.addLayer({id:'sig-walking-route',type:'line',source:'sig-walking-route',paint:{'line-color':'#2853db','line-width':6}});
           const bounds=new maplibregl.LngLatBounds();route.points.forEach(([y,x])=>bounds.extend([x,y]));
           map.fitBounds(bounds,{padding:100,maxZoom:17,duration:900});
-          routeStatus.textContent=`${route.distanceKm.toLocaleString('es-BO',{maximumFractionDigits:2})} km · ${route.durationMinutes} min a pie · destino aproximado.`;
+          routeStatus.textContent=`${route.distanceKm.toLocaleString('es-BO',{maximumFractionDigits:2})} km · ${route.durationMinutes} min a pie · ${isFicct(office)?'acceso frontal de referencia.':'destino aproximado.'}`;
           steps.replaceChildren();for(const instruction of route.instructions)steps.append(text('li',instruction));
         }catch(error){routeStatus.textContent=(error as Error).message}
         finally{routeButton.disabled=false;chooseButton.disabled=false}
