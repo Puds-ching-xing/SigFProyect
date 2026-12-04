@@ -236,6 +236,9 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
   const modules=layers.find(layer=>layer.name==='modulos');
   const paths=layers.find(layer=>layer.name==='senderos');
   const entrances=layers.find(layer=>layer.name==='entradas');
+  const facultyEntrances=layers.find(layer=>layer.name==='accesos_facultades');
+  const gardens=layers.find(layer=>layer.name==='jardines');
+  const services=layers.find(layer=>layer.name==='servicios');
   const sites=layers.find(layer=>layer.name==='sedes');
   if(!buildings||!modules)throw Error('Faltan capas de edificios o módulos');
   const officesByModule=new Map<string,Office[]>();
@@ -313,6 +316,14 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
   map.addLayer({id:'sig-lake-surprise',type:'symbol',source:'sig-lake-surprise',minzoom:17.3,layout:{'icon-image':'sig-crocodile','icon-size':['interpolate',['linear'],['zoom'],17.3,0.14,19,0.24,21,0.36],'icon-allow-overlap':true,'icon-ignore-placement':true}});
   layerControl('Canchas',spaces.features.filter((f:GeoJSON.Feature)=>f.properties?.tipo==='cancha').length,'#37a963',['sig-sports','sig-court-lines']);
   layerControl('Agua',spaces.features.filter((f:GeoJSON.Feature)=>f.properties?.tipo==='agua').length,'#46bdd6',['sig-water','sig-lake-surprise']);
+  if(gardens){
+    map.addSource('sig-gardens',{type:'geojson',data:gardens});
+    map.addLayer({id:'sig-gardens-fill',type:'fill',source:'sig-gardens',paint:{'fill-color':'#6cae55','fill-opacity':0.62,'fill-outline-color':'#d9f1c8'}});
+    map.addLayer({id:'sig-gardens-outline',type:'line',source:'sig-gardens',paint:{'line-color':'#326b34','line-width':1.2}});
+    map.addLayer({id:'sig-garden-points',type:'circle',source:'sig-gardens',filter:['==',['geometry-type'],'Point'],paint:{'circle-radius':7,'circle-color':'#e6f5d9','circle-stroke-color':'#39723a','circle-stroke-width':2.5}});
+    layerControl('Jardines y jardineras',gardens.features.length,'#6cae55',['sig-gardens-fill','sig-gardens-outline','sig-garden-points']);
+    for(const id of ['sig-gardens-fill','sig-garden-points'])map.on('click',id,event=>{const feature=event.features?.[0];if(feature)new maplibregl.Popup().setLngLat(event.lngLat).setHTML(`<b>${String(feature.properties?.nombre||'Área verde')}</b><p>${String(feature.properties?.alcance||feature.properties?.precision||'Uso y límites sujetos a verificación de campo.')}</p>`).addTo(map)});
+  }
   if(sites){
     map.addSource('sig-sites',{type:'geojson',data:sites});
     map.addLayer({id:'sig-site-glow-outer',type:'line',source:'sig-sites',paint:{'line-color':'#f6c960','line-width':17,'line-blur':11,'line-opacity':0.55}});
@@ -324,6 +335,23 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     map.addSource('sig-entrances',{type:'geojson',data:entrances});
     map.addLayer({id:'sig-entrance-points',type:'circle',source:'sig-entrances',paint:{'circle-radius':5,'circle-color':'#ffffff','circle-stroke-color':'#bf2840','circle-stroke-width':2.5}});
     layerControl('Entradas',entrances.features.length,'#bf2840',['sig-entrance-points']);
+  }
+  if(facultyEntrances){
+    map.addSource('sig-faculty-entrances',{type:'geojson',data:facultyEntrances});
+    map.addLayer({id:'sig-faculty-entrance-points',type:'circle',source:'sig-faculty-entrances',layout:{visibility:'none'},paint:{'circle-radius':6,'circle-color':'#fff4e5','circle-stroke-color':'#9a4c12','circle-stroke-width':2.5}});
+    layerControl('Accesos facultativos por verificar',facultyEntrances.features.length,'#9a4c12',['sig-faculty-entrance-points']);
+    const accessCheck=layerList.lastElementChild?.querySelector('input');if(accessCheck)accessCheck.checked=false;
+    map.on('click','sig-faculty-entrance-points',event=>{const feature=event.features?.[0];if(feature)new maplibregl.Popup().setLngLat(event.lngLat).setHTML(`<b>${String(feature.properties?.nombre||'Acceso de referencia')}</b><p>La puerta exacta debe levantarse en campo.</p>`).addTo(map)});
+  }
+  if(services){
+    map.addSource('sig-services',{type:'geojson',data:services});
+    map.addLayer({id:'sig-toilets',type:'circle',source:'sig-services',filter:['==',['get','tipo'],'bano'],paint:{'circle-radius':7,'circle-color':'#eee9ff','circle-stroke-color':'#5636a5','circle-stroke-width':2.5}});
+    map.addLayer({id:'sig-libraries',type:'circle',source:'sig-services',filter:['==',['get','tipo'],'biblioteca'],paint:{'circle-radius':7,'circle-color':'#e1f3ef','circle-stroke-color':'#176d61','circle-stroke-width':2.5}});
+    map.addLayer({id:'sig-service-modules',type:'circle',source:'sig-services',filter:['==',['get','tipo'],'modulo_servicios'],paint:{'circle-radius':7,'circle-color':'#e8eef8','circle-stroke-color':'#244f87','circle-stroke-width':2.5}});
+    layerControl('🚻 Baños',services.features.filter(feature=>feature.properties?.tipo==='bano').length,'#7252bd',['sig-toilets']);
+    layerControl('Bibliotecas y lectura',services.features.filter(feature=>feature.properties?.tipo==='biblioteca').length,'#2b8a78',['sig-libraries']);
+    layerControl('Módulos de servicios',services.features.filter(feature=>feature.properties?.tipo==='modulo_servicios').length,'#244f87',['sig-service-modules']);
+    for(const id of ['sig-toilets','sig-libraries','sig-service-modules'])map.on('click',id,event=>{const feature=event.features?.[0];if(feature)new maplibregl.Popup().setLngLat(event.lngLat).setHTML(`<b>${String(feature.properties?.nombre||'Servicio')}</b><p>${feature.properties?.piso?`Piso: ${String(feature.properties.piso)}. `:''}${String(feature.properties?.observaciones||feature.properties?.precision||'Funcionamiento y accesibilidad deben confirmarse en campo.')}</p>`).addTo(map)});
   }
   const highlighted=modules.features.filter(feature=>officesByModule.has(String(feature.properties?.modulo)));
   map.addSource('sig-modules',{type:'geojson',data:{type:'FeatureCollection',features:highlighted}});
@@ -354,7 +382,7 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
   if(fireCheck)fireCheck.checked=false;
   map.on('click','extintores',event=>{
     const f=event.features?.[0];
-    if(f)new maplibregl.Popup().setLngLat(event.lngLat).setText(String(f.properties.edificio)+' · Presencia y ubicación del extintor pendientes de verificar.').addTo(map);
+    if(f)new maplibregl.Popup().setLngLat(event.lngLat).setText(String(f.properties.nombre||f.properties.edificio)+(f.properties.piso?` · ${String(f.properties.piso)}`:'')+' · '+String(f.properties.observaciones||'Presencia, cantidad, piso y posición exacta pendientes de verificación.')).addTo(map);
   });
   function showFaculty(faculty:string,matching:Office[],module?:string){
     info.replaceChildren(text('h1',faculty));

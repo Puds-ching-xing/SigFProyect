@@ -44,12 +44,14 @@ Si el equipo necesita crear o configurar estas dos claves, seguir [la guía de M
 | `web/public/` | Fotos optimizadas y GeoJSON adicional para el visor. |
 | `backend/` | API Express, datos de oficinas y capas cartográficas. |
 | `backend/data/oficinas.geojson` | Inventario inicial de 36 oficinas. |
-| `backend/data/layers/` | Capas de sedes, módulos, edificios, entradas y senderos. |
+| `backend/data/layers/` | Capas de sedes, módulos, edificios, senderos, jardines, servicios y accesos. |
 | `gis/shapefiles/` | Exportación Shapefile de las siete capas para QGIS o ArcMap. |
 | `docs/` | Fuentes, límites de precisión e instrucciones técnicas. |
 | `AGENTS.md` | Guía de arranque para asistentes de IA. |
 
 El horario **08:00–16:00** es una referencia del proyecto **por confirmar**, no un horario oficial verificado. Las fachadas y alturas del 3D son ilustrativas. Algunas fotos son referencias aportadas y dos fueron editadas con IA; ver `docs/medios-facultades.md`.
+
+Las capas complementarias muestran 22 áreas verdes, dos baños y dos bibliotecas cartografiadas públicamente en OpenStreetMap. El equipo añadió referencias puntuales para tres jardineras, cuatro ubicaciones de baños, el Módulo de Servicios 1 y los extintores de FICCT. Los puntos FICCT indican planta baja más cuatro pisos en una sola ficha porque comparten posición vertical. Los restantes accesos y extintores siguen como referencias de sede o módulo pendientes de verificación. Ver `docs/infraestructura-complementaria.md`.
 
 ## Capas para QGIS o ArcMap
 
