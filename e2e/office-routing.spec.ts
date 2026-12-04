@@ -32,3 +32,24 @@ test('FICCT llega por el sendero frontal sin modificar el inventario',async({pag
  expect(result.regular.points.at(-1)).toEqual(result.regularDestination);
  expect(result.farError).toContain('no alcanzó el sendero');
 });
+
+test('Contables usa módulo 213 y el acceso con giros desde la vía norte',async({page})=>{
+ await page.route('**/route-preview',route=>route.fulfill({contentType:'text/html',body:'<html><body></body></html>'}));
+ await page.route('**/src/routing.ts*',route=>route.fulfill({contentType:'application/javascript',body:`export async function walkingRoute(origin,destination){return {points:[origin,destination],distanceKm:1,durationMinutes:12,instructions:[]}}`}));
+ await page.goto('/route-preview');
+ const result=await page.evaluate(async()=>{
+  // @ts-expect-error Módulo TypeScript servido por Vite.
+  const {walkingRouteToOffice,officeRouteDestination}=await import('/src/office-routing.ts');
+  const office={properties:{facultad:'Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas',modulo_referencia:'213',tipo:'DECANATURA'},geometry:{type:'Point',coordinates:[-63.19408357143403,-17.776299772837916]}};
+  const before=JSON.stringify(office);
+  const dean=await walkingRouteToOffice([-17.7765,-63.195],office);
+  const vice=await walkingRouteToOffice([-17.7765,-63.195],{...office,properties:{...office.properties,tipo:'VICEDECANATURA'}});
+  return {dean,vice,destination:officeRouteDestination(office),unchanged:before===JSON.stringify(office)};
+ });
+ expect(result.unchanged).toBe(true);expect(result.vice.points).toEqual(result.dean.points);
+ expect(result.dean.points[1]).toEqual([-17.7760079,-63.1941212]);
+ expect(result.dean.points.at(-1)).toEqual(result.destination);
+ expect(result.destination).toEqual([-17.776414,-63.19415]);
+ expect(result.dean.points.length).toBeGreaterThan(5);
+ expect(result.dean.distanceKm).toBeGreaterThan(1);expect(result.dean.instructions.at(-1)).toContain('módulo 213');
+});

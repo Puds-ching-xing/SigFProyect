@@ -168,6 +168,37 @@ export function buildFicct(scene:THREE.Scene,vice:boolean){
   }
   floorLabels.push(label(group,['PB · Entrada','Piso 1','Piso 2','Piso 3 · Oficinas','Piso 4 · Auditorio'][f],-20,y+1,6,'#173b62',6));
  }
+ // Personaje aportado por el usuario: figura con transparencia, orientada a la cámara.
+ const characterTexture=new THREE.TextureLoader().load('/easter-eggs/clave-character.png');
+ characterTexture.colorSpace=THREE.SRGBColorSpace;
+ const character=new THREE.Sprite(new THREE.SpriteMaterial({map:characterTexture,transparent:true,alphaTest:.05,depthWrite:false}));
+ character.name='ficct-clave-character';character.userData.keepVisible=true;character.center.set(.5,0);
+ character.position.set(18.9,-.34,.5);character.scale.set(1.7,2.55,1);floors[0].add(character);
+ const characterShadow=new THREE.Mesh(new THREE.CircleGeometry(.62,32),new THREE.MeshBasicMaterial({color:0x293849,transparent:true,opacity:.14,depthWrite:false}));
+ characterShadow.rotation.x=-Math.PI/2;characterShadow.scale.set(1,.5,1);characterShadow.position.set(18.9,-.335,.5);floors[0].add(characterShadow);
+ const dialogueCanvas=document.createElement('canvas');dialogueCanvas.width=768;dialogueCanvas.height=240;
+ const dialogueContext=dialogueCanvas.getContext('2d')!;
+ const dialogueTexture=new THREE.CanvasTexture(dialogueCanvas);dialogueTexture.colorSpace=THREE.SRGBColorSpace;
+ const characterDialogue=new THREE.Sprite(new THREE.SpriteMaterial({map:dialogueTexture,transparent:true,depthTest:false,depthWrite:false}));
+ characterDialogue.name='ficct-clave-dialogue';characterDialogue.userData.keepVisible=true;
+ characterDialogue.center.set(.5,0);characterDialogue.position.set(18.9,2.35,.5);characterDialogue.scale.set(6,1.875,1);characterDialogue.renderOrder=6;floors[0].add(characterDialogue);
+ const phrases=['10 razones por las que CLAVE debió ganar','CLAVE era clave'];
+ let currentPhrase=-1;
+ function updateCharacterDialogue(elapsedMs:number):string|null{
+  const next=Math.floor(Math.max(0,elapsedMs)/10000)%phrases.length;
+  if(next===currentPhrase)return null;
+  currentPhrase=next;
+  dialogueContext.clearRect(0,0,768,240);
+  dialogueContext.fillStyle='#fffffff5';dialogueContext.strokeStyle='#63248b';dialogueContext.lineWidth=5;
+  dialogueContext.beginPath();dialogueContext.roundRect(8,8,752,197,28);dialogueContext.fill();dialogueContext.stroke();
+  dialogueContext.beginPath();dialogueContext.moveTo(355,204);dialogueContext.lineTo(384,236);dialogueContext.lineTo(414,204);dialogueContext.fill();
+  dialogueContext.fillStyle='#501878';dialogueContext.textAlign='center';dialogueContext.textBaseline='middle';dialogueContext.font='bold 42px Segoe UI';
+  const lines=next===0?['10 razones por las que','CLAVE debió ganar']:['CLAVE era clave'];
+  lines.forEach((line,i)=>dialogueContext.fillText(line,384,lines.length===1?105:78+i*60,700));
+  characterDialogue.userData.text=phrases[next];dialogueTexture.needsUpdate=true;
+  return phrases[next];
+ }
+ updateCharacterDialogue(0);
  const roof=new THREE.Group();scene.add(roof);box(roof,36,.24,14,0,17,0,0xbc7775);
  const end=new THREE.Vector3(-14.5,3*FLOOR_HEIGHT+.4,vice?3.8:-3.8);
  box(floors[3],3,.06,2,-14.5,3*FLOOR_HEIGHT+.03,end.z,0xf4cf61);
@@ -186,5 +217,5 @@ export function buildFicct(scene:THREE.Scene,vice:boolean){
  points.push(new THREE.Vector3(-5.5,end.y,-.85),new THREE.Vector3(-5.5,end.y,0),new THREE.Vector3(-14.5,end.y,0),end);stopIndices.push(points.length-1);
  const distances=[0];for(let i=1;i<points.length;i++)distances.push(distances[i-1]+points[i].distanceTo(points[i-1]));
  const stops=stopIndices.map(i=>distances[i]/distances.at(-1)!);
- return {floors,floorLabels,stairGroups,upperWalls,outside,roof,points,stops,end,destination};
+ return {floors,floorLabels,stairGroups,upperWalls,outside,roof,points,stops,end,destination,characterDialogue,updateCharacterDialogue};
 }

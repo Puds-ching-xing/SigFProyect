@@ -1,6 +1,6 @@
 import L from 'leaflet';
 import type {Office} from './api';
-import {walkingRouteToOffice,officeRouteDestination,isFicct} from './office-routing';
+import {walkingRouteToOffice,officeRouteDestination,isFicct,isContables} from './office-routing';
 
 let activeRouteLayer:L.LayerGroup|undefined;
 export function navigationPanel(office:Office,map:L.Map):HTMLElement {
@@ -11,6 +11,7 @@ export function navigationPanel(office:Office,map:L.Map):HTMLElement {
  if(!office.geometry){panel.append('Primero hay que registrar la ubicación del destino.');return panel}
  const destination=officeRouteDestination(office)!;
  if(isFicct(office))note.textContent='Destino: acceso frontal de FICCT indicado por el usuario; el último tramo es de referencia, pendiente de verificar en sitio.';
+ if(isContables(office))note.textContent='Destino: Ciencias Contables, módulo 213. Entrada desde la vía al norte y giros según el dibujo aportado; tramo final aproximado.';
  const locationButton=document.createElement('button');locationButton.type='button';locationButton.textContent='Ruta desde mi ubicación';locationButton.className='location-button';
  const chooseButton=document.createElement('button');chooseButton.type='button';chooseButton.textContent='Elegir inicio en el mapa';
  const clearButton=document.createElement('button');clearButton.type='button';clearButton.textContent='Quitar ruta';clearButton.hidden=true;

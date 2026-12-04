@@ -1,10 +1,11 @@
+import {indoorFacultyForName} from './indoor-registry';
 import {pathStyle} from './path-style';
 import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import './view3d.css';
 import {loadLayers,loadOffices,type Office} from './api';
-import {walkingRouteToOffice,isFicct} from './office-routing';
+import {walkingRouteToOffice,isFicct,isContables} from './office-routing';
 
 maplibregl.setWorkerUrl(workerUrl);
 const center:[number,number]=[-63.1958,-17.7757];
@@ -71,7 +72,7 @@ const facultyPhotos:Record<string,{url:string;source?:string;description:string}
   'Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones':{url:'/faculty-photos/ficct.webp',description:'Edificio asignado a FICCT · imagen aportada'},
   'Facultad de Ciencias Agrícolas':{url:'/faculty-photos/agricolas.webp',description:'Facultad de Ciencias Agrícolas · imagen aportada'},
   'Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas':{url:'/faculty-photos/contables.webp',description:'Módulo 213 · imagen aportada como referencia de Ciencias Contables'},
-  'Facultad de Ciencias Exactas y Tecnología':{url:'/faculty-photos/exactas-referencia.webp',description:'Imagen aportada como referencia; el acceso visible dice «Politécnica», pendiente de confirmar para Ciencias Exactas'},
+  'Facultad de Ciencias Exactas y Tecnología':{url:'/indoor-references/fcet/fcet_original_01.webp',description:'Acceso de Tecnología / FCET · fotografía aportada por el equipo'},
   'Facultad de Ciencias Farmacéuticas y Bioquímicas':{url:'/faculty-photos/bioquimica.webp',description:'Edificio asignado a Ciencias Farmacéuticas y Bioquímicas · imagen aportada'},
   'Facultad Integral de los Valles Cruceños':{url:'/faculty-photos/valles-editada-ia.webp',description:'Imagen editada con IA a partir de la foto aportada; arquitectura reconstruida, no es registro exacto'},
   'Facultad Integral del Chaco':{url:'/faculty-photos/chaco-referencia.webp',description:'Imagen aportada como referencia del Chaco; el edificio visible indica unidad de posgrado'},
@@ -179,11 +180,12 @@ function officeButton(office:Office):HTMLButtonElement {
       map.flyTo({center:[lng,lat],zoom:18,pitch:60});
       const routeButton=document.createElement('button');routeButton.textContent='Ruta desde mi ubicación';
       const chooseButton=document.createElement('button');chooseButton.textContent='Elegir inicio en mapa';
-      const routeNote=isFicct(office)?'Llegada al frente de FICCT. El último tramo al acceso es una referencia indicada, pendiente de verificar en sitio.':'La ruta termina en la referencia de la facultad, no en la puerta exacta.';
+      const routeNote=isContables(office)?'Entrada de Ciencias Contables desde la vía al norte del módulo 213, con giros según el dibujo aportado. Tramo final aproximado.':isFicct(office)?'Llegada al frente de FICCT. El último tramo al acceso es una referencia indicada, pendiente de verificar en sitio.':'La ruta termina en la referencia de la facultad, no en la puerta exacta.';
       const routeStatus=text('p',routeNote);
       const steps=document.createElement('ol');steps.className='route-steps';
       info.append(routeButton,chooseButton,routeStatus,steps);
-      if(String(p.facultad)==='Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones'){
+      const indoorFaculty=indoorFacultyForName(String(p.facultad));
+      if(indoorFaculty){
         const indoorButton=document.createElement('button');indoorButton.textContent='Me encuentro en la facultad';
         info.insertBefore(indoorButton,routeStatus);
         indoorButton.onclick=async()=>{
@@ -197,7 +199,7 @@ function officeButton(office:Office):HTMLButtonElement {
               map.once('moveend',finish);
               map.flyTo({center:[lng,lat],zoom:19,pitch:65,duration:800});
             });
-            if(info.contains(indoorButton))openIndoorTour(button.textContent!);
+            if(info.contains(indoorButton))openIndoorTour(button.textContent!,indoorFaculty);
           }catch{routeStatus.textContent='No se pudo abrir el recorrido interior. Intentá de nuevo.'}
           finally{indoorButton.disabled=false}
         };
@@ -232,6 +234,7 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
 .then(async ([,layers,offices,spaces])=>{
   layerList.replaceChildren();
   addFacadePatterns();
+  map.addImage('building-gray',{width:1,height:1,data:new Uint8Array([160,166,170,255])});
   const buildings=layers.find(layer=>layer.name==='edificios');
   const modules=layers.find(layer=>layer.name==='modulos');
   const paths=layers.find(layer=>layer.name==='senderos');
@@ -251,13 +254,15 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     const buildingName=String(p.name||p.nombre||'').toLowerCase();
     const measured=Number(p.height);
     const levels=Number(p['building:levels']);
-    const height=Number.isFinite(measured)&&measured>0?measured:Number.isFinite(levels)&&levels>0?levels*3:9;
+    const contablesBuilding=String(p.modulo)==='213';
+    const height=contablesBuilding?6.6:Number.isFinite(measured)&&measured>0?measured:Number.isFinite(levels)&&levels>0?levels*3:9;
     const roof=String(p['roof:colour']||p['roof:color']||'').trim();
     const id=String(p.osm_id||p.codigo||'0');
+    const grayBuilding=id==='576077708';
     const photoInspired=buildingName.includes('computación y telecomunicaciones')?5:buildingName.includes('veterinaria')?5:buildingName.includes('ciencias exactas')?6:buildingName.includes('humanidades')?7:buildingName.includes('contaduría')?7:buildingName.includes('salud humana')?5:buildingName.includes('jurídicas')?5:-1;
-    const index=photoInspired>=0?photoInspired:[...id].reduce((sum,char)=>sum+char.charCodeAt(0),0)%facadeColors.length;
-    const color=/^#[0-9a-f]{6}$/i.test(roof)?roof:buildingName.includes('computación y telecomunicaciones')?'#bd8580':buildingName.includes('ciencias exactas')?'#bd8267':facadeColors[index];
-    return {...feature,properties:{...p,altura_visual_m:height,color_visual:color,patron_visual:'facade-'+index}};
+    const index=contablesBuilding?7:photoInspired>=0?photoInspired:[...id].reduce((sum,char)=>sum+char.charCodeAt(0),0)%facadeColors.length;
+    const color=grayBuilding?'#a0a6aa':/^#[0-9a-f]{6}$/i.test(roof)?roof:buildingName.includes('computación y telecomunicaciones')?'#bd8580':buildingName.includes('ciencias exactas')?'#bd8267':facadeColors[index];
+    return {...feature,properties:{...p,altura_visual_m:height,color_visual:color,patron_visual:grayBuilding?'building-gray':'facade-'+index}};
   });
   map.addSource('sig-buildings',{type:'geojson',data:{type:'FeatureCollection',features}});
   map.addLayer({id:'sig-buildings-3d',type:'fill-extrusion',source:'sig-buildings',paint:{
@@ -385,6 +390,17 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     if(f)new maplibregl.Popup().setLngLat(event.lngLat).setText(String(f.properties.nombre||f.properties.edificio)+(f.properties.piso?` · ${String(f.properties.piso)}`:'')+' · '+String(f.properties.observaciones||'Presencia, cantidad, piso y posición exacta pendientes de verificación.')).addTo(map);
   });
   function showFaculty(faculty:string,matching:Office[],module?:string){
+    const faculties=[...new Set(matching.map(office=>String(office.properties.facultad)))];
+    if(faculties.length>1){
+      info.replaceChildren(text('h1',`Módulo ${module||''} · facultades`));
+      info.append(text('p','Este módulo tiene referencias de varias facultades. Elegí la oficina correspondiente.'));
+      for(const name of faculties){
+        const group=matching.filter(office=>String(office.properties.facultad)===name);
+        info.append(text('h2',name),buildingPreview(group[0]));
+        for(const office of group)info.append(officeButton(office));
+      }
+      return;
+    }
     info.replaceChildren(text('h1',faculty));
     if(module)info.append(text('p',`Módulo ${module} · ubicación de referencia`));
     if(matching[0])info.append(buildingPreview(matching[0]));

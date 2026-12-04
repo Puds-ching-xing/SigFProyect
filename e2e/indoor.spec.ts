@@ -51,3 +51,22 @@ test('Decanatura y vicedecanatura tienen destinos distintos en el piso 3',async(
  await expect(page.getByRole('heading',{name:'Vicedecanatura · FICCT'})).toBeVisible();
  await expect(page.locator('.indoor-steps button').last()).toContainText('izquierda: vicedecanatura');
 });
+
+test('CLAVE alterna sus dos frases cada diez segundos',async({page})=>{
+ await page.route('**/indoor-preview',route=>route.fulfill({contentType:'text/html',body:'<html><body></body></html>'}));
+ await page.goto('/indoor-preview');
+ const result=await page.evaluate(async()=>{
+  // @ts-expect-error Módulo local resuelto por Vite.
+  const {buildFicct}=await import('/src/ficct-model.ts');
+  const model=buildFicct({add:()=>{}},false);
+  const initial=model.characterDialogue.userData.text;
+  const unchanged=model.updateCharacterDialogue(9999);
+  const second=model.updateCharacterDialogue(10000);
+  const stillSecond=model.updateCharacterDialogue(19999);
+  const repeated=model.updateCharacterDialogue(20000);
+  return {initial,unchanged,second,stillSecond,repeated,floor:model.characterDialogue.parent===model.floors[0]};
+ });
+ expect(result.initial).toBe('10 razones por las que CLAVE debió ganar');
+ expect(result.unchanged).toBe(null);expect(result.second).toBe('CLAVE era clave');
+ expect(result.stillSecond).toBe(null);expect(result.repeated).toBe(result.initial);expect(result.floor).toBe(true);
+});
