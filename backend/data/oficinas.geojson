@@ -388,8 +388,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19766376865593,
-          -17.774959919564978
+          -63.1977522,
+          -17.774948
         ]
       },
       "properties": {
@@ -399,26 +399,33 @@
         "responsable_publicado": "Raúl Pedraza Leaños",
         "direccion_referencia": "Av. Germán Busch entre segundo y tercer anillo; Ciudad Universitaria",
         "modulo_referencia": "272",
-        "piso": "",
+        "piso": "Planta baja",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3556204",
         "correo_referencia": "f_salud@uagrm.edu.bo",
-        "latitud": -17.774959919564978,
-        "longitud": -63.19766376865593,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.774948,
+        "longitud": -63.1977522,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fcsh",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774959919564978,-63.19766376865593",
+        "fuente_coordenada": "https://maps.google.com?q=-17.7749480,-63.1977522",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774948,-63.1977522",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "Ubicación y planta baja aportadas por el equipo el 3 de diciembre de 2026; las fotografías muestran la señalización de Decanato.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 272 - Fac. Cs. de la Salud Humana",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Puerta señalizada como Decanato en planta baja.",
+        "foto_url": "/office-photos/salud-decanatura-1.jpeg",
+        "foto_urls": [
+          "/office-photos/salud-decanatura-1.jpeg",
+          "/office-photos/salud-decanatura-2.jpeg"
+        ],
+        "foto_descripcion": "Decanato de Ciencias de la Salud Humana · fotografías aportadas por el equipo."
       }
     },
     {
@@ -426,8 +433,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19766376865593,
-          -17.774959919564978
+          -63.1977696,
+          -17.775024
         ]
       },
       "properties": {
@@ -437,26 +444,33 @@
         "responsable_publicado": "Karina Ajuacho Quispe",
         "direccion_referencia": "Av. Germán Busch entre segundo y tercer anillo; Ciudad Universitaria",
         "modulo_referencia": "272",
-        "piso": "",
+        "piso": "Planta baja",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3556204",
         "correo_referencia": "f_salud@uagrm.edu.bo",
-        "latitud": -17.774959919564978,
-        "longitud": -63.19766376865593,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.775024,
+        "longitud": -63.1977696,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fcsh",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774959919564978,-63.19766376865593",
+        "fuente_coordenada": "https://maps.google.com?q=-17.7750240,-63.1977696",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775024,-63.1977696",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "Ubicación y planta baja aportadas por el equipo el 3 de diciembre de 2026; las fotografías muestran la señalización de Vicedecanato.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 272 - Fac. Cs. de la Salud Humana",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Puerta señalizada como Vicedecanato en planta baja.",
+        "foto_url": "/office-photos/salud-vicedecanatura-1.jpeg",
+        "foto_urls": [
+          "/office-photos/salud-vicedecanatura-1.jpeg",
+          "/office-photos/salud-vicedecanatura-2.jpeg"
+        ],
+        "foto_descripcion": "Vicedecanato de Ciencias de la Salud Humana · fotografías aportadas por el equipo."
       }
     },
     {
@@ -617,8 +631,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19486320068769,
-          -17.776809676895937
+          -63.1947823,
+          -17.7769389
         ]
       },
       "properties": {
@@ -628,26 +642,32 @@
         "responsable_publicado": "José Luis Vaca Roque",
         "direccion_referencia": "Av. Busch; Ciudad Universitaria",
         "modulo_referencia": "228",
-        "piso": "",
+        "piso": "Planta baja",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3537676; +591 3 3542014",
         "correo_referencia": "f_veterizoo@uagrm.edu.bo",
-        "latitud": -17.776809676895937,
-        "longitud": -63.19486320068769,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.7769389,
+        "longitud": -63.1947823,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fcv",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776809676895937,-63.19486320068769",
+        "fuente_coordenada": "https://maps.app.goo.gl/UYEBdGBx6Yp9MSjVA?g_st=ic",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.7769389,-63.1947823",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "Ubicación, planta baja y fotografía aportadas por el equipo el 3 de diciembre de 2026.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 228 - Edif. Central Facultad de Veterinaria",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Acceso señalizado como Decanato en planta baja.",
+        "foto_url": "/office-photos/veterinaria-decanatura.jpeg",
+        "foto_urls": [
+          "/office-photos/veterinaria-decanatura.jpeg"
+        ],
+        "foto_descripcion": "Decanato de Ciencias Veterinarias · fotografía aportada por el equipo."
       }
     },
     {
@@ -655,8 +675,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19486320068769,
-          -17.776809676895937
+          -63.1946629,
+          -17.7769907
         ]
       },
       "properties": {
@@ -666,26 +686,32 @@
         "responsable_publicado": "Ana María Cuellar Guzmán",
         "direccion_referencia": "Av. Busch; Ciudad Universitaria",
         "modulo_referencia": "228",
-        "piso": "",
+        "piso": "Planta baja",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3537676; +591 3 3542014",
         "correo_referencia": "f_veterizoo@uagrm.edu.bo",
-        "latitud": -17.776809676895937,
-        "longitud": -63.19486320068769,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.7769907,
+        "longitud": -63.1946629,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fcv",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776809676895937,-63.19486320068769",
+        "fuente_coordenada": "https://maps.app.goo.gl/iykNxU3JBE2XWoNg7?g_st=ic",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.7769907,-63.1946629",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "Ubicación, planta baja y fotografía aportadas por el equipo el 3 de diciembre de 2026.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 228 - Edif. Central Facultad de Veterinaria",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Puerta 228 señalizada como Vicedecanato en planta baja.",
+        "foto_url": "/office-photos/veterinaria-vicedecanatura.jpeg",
+        "foto_urls": [
+          "/office-photos/veterinaria-vicedecanatura.jpeg"
+        ],
+        "foto_descripcion": "Vicedecanato de Ciencias Veterinarias · fotografía aportada por el equipo."
       }
     },
     {
@@ -771,8 +797,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19542123512494,
-          -17.775537147705165
+          -63.195723,
+          -17.775505
         ]
       },
       "properties": {
@@ -782,26 +808,34 @@
         "responsable_publicado": "Napoleón Aguilera Sánchez",
         "direccion_referencia": "Av. Busch entre segundo y tercer anillo; Ciudad Universitaria",
         "modulo_referencia": "244",
-        "piso": "1 (referencia de contacto FCET; verificar oficina)",
+        "piso": "Piso 2",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3550498; +591 3 3515958; +591 3 3555668",
         "correo_referencia": "",
-        "latitud": -17.775537147705165,
-        "longitud": -63.19542123512494,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.775505,
+        "longitud": -63.195723,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fcet",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775537147705165,-63.19542123512494",
+        "fuente_coordenada": "",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775505,-63.195723",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "U-Digital identifica 244 como oficinas de Tecnología–Económicas; la página FCET indica 244 primer piso. El 225 identifica otro edificio de Tecnología.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "El registro aportado sitúa Decanato y Vicedecanato de FCET en el segundo piso; la fotografía confirma la puerta del Decanato.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 244 - Oficinas Tecnología-Económicas",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "U-Digital identifica 244 como oficinas de Tecnología–Económicas; la página FCET indica 244 primer piso. El 225 identifica otro edificio de Tecnología.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Área señalizada como Decanato FCET en el segundo piso.",
+        "fuente_registro": "Registro_ubicaciones.docx · aportado por el equipo el 3 de diciembre de 2026",
+        "foto_url": "/office-photos/fcet-decanatura-1.jpg",
+        "foto_urls": [
+          "/office-photos/fcet-decanatura-1.jpg",
+          "/office-photos/fcet-decanatura-2.jpg"
+        ],
+        "foto_descripcion": "Decanato FCET en el segundo piso · fotografías incluidas en el registro aportado."
       }
     },
     {
@@ -809,8 +843,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19542123512494,
-          -17.775537147705165
+          -63.195723,
+          -17.775505
         ]
       },
       "properties": {
@@ -820,26 +854,28 @@
         "responsable_publicado": "José Ernesto Paniagua Saucedo",
         "direccion_referencia": "Av. Busch entre segundo y tercer anillo; Ciudad Universitaria",
         "modulo_referencia": "244",
-        "piso": "",
+        "piso": "Piso 2",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3550498; +591 3 3515958; +591 3 3555668",
         "correo_referencia": "",
-        "latitud": -17.775537147705165,
-        "longitud": -63.19542123512494,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.775505,
+        "longitud": -63.195723,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "El equipo reporta el segundo piso y la misma referencia interior del Decanato; la puerta independiente de Vicedecanatura no aparece fotografiada.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fcet",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775537147705165,-63.19542123512494",
+        "fuente_coordenada": "",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775505,-63.195723",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "U-Digital identifica 244 como oficinas de Tecnología–Económicas; la página FCET indica 244 primer piso. El 225 identifica otro edificio de Tecnología.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "El registro aportado sitúa Decanato y Vicedecanato en el segundo piso, pero solo identifica fotográficamente la puerta del Decanato.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 244 - Oficinas Tecnología-Económicas",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "referencia_interior_reportada",
         "nota_ubicacion": "U-Digital identifica 244 como oficinas de Tecnología–Económicas; la página FCET indica 244 primer piso. El 225 identifica otro edificio de Tecnología.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Segundo piso, en el área del Decanato FCET; puerta independiente pendiente de confirmar.",
+        "fuente_registro": "Registro_ubicaciones.docx · aportado por el equipo el 3 de diciembre de 2026"
       }
     },
     {
@@ -847,8 +883,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19418281316758,
-          -17.775457061319557
+          -63.193935,
+          -17.775539
         ]
       },
       "properties": {
@@ -858,27 +894,34 @@
         "responsable_publicado": "Hitler Justiniano Yañez",
         "direccion_referencia": "Pendiente de confirmar",
         "modulo_referencia": "212",
-        "piso": "",
+        "piso": "Planta baja",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "",
         "correo_referencia": "",
-        "latitud": -17.775457061319557,
-        "longitud": -63.19418281316758,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.775539,
+        "longitud": -63.193935,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fp",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775457061319557,-63.19418281316758",
+        "fuente_coordenada": "",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775539,-63.193935",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Un informe de visita de 2015 ubica la Decanatura en planta baja del módulo 212. Falta confirmar el piso actual.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "El registro fotográfico aportado muestra Decanato en planta baja del módulo 212.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 212",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "Un informe de visita de 2015 ubica la Decanatura en planta baja del módulo 212. Falta confirmar el piso actual.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina",
-        "fuente_oficina": "https://fpuagrm.wordpress.com/wp-content/uploads/2016/08/2015informevisitabolivia_oea_uaem.pdf#page=10"
+        "fuente_oficina": "https://fpuagrm.wordpress.com/wp-content/uploads/2016/08/2015informevisitabolivia_oea_uaem.pdf#page=10",
+        "referencia": "Puerta señalizada como Decanato en el módulo 212.",
+        "fuente_registro": "Registro_ubicaciones.docx · aportado por el equipo el 3 de diciembre de 2026",
+        "foto_url": "/office-photos/politecnica-decanatura.png",
+        "foto_urls": [
+          "/office-photos/politecnica-decanatura.png"
+        ],
+        "foto_descripcion": "Decanato de la Facultad Politécnica · fotografía incluida en el registro aportado."
       }
     },
     {
@@ -886,8 +929,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19418281316758,
-          -17.775457061319557
+          -63.194144,
+          -17.775578
         ]
       },
       "properties": {
@@ -897,26 +940,33 @@
         "responsable_publicado": "Tomás Alberto Salazar Pérez",
         "direccion_referencia": "Pendiente de confirmar",
         "modulo_referencia": "212",
-        "piso": "",
+        "piso": "Planta baja",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "",
         "correo_referencia": "",
-        "latitud": -17.775457061319557,
-        "longitud": -63.19418281316758,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.775578,
+        "longitud": -63.194144,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fp",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775457061319557,-63.19418281316758",
+        "fuente_coordenada": "",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.775578,-63.194144",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "U-Digital identifica 202 y 212 Politécnica; documentación del decanato menciona 212.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "El registro fotográfico aportado muestra Vice Decanato en planta baja del módulo 212.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 212",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "U-Digital identifica 202 y 212 Politécnica; documentación del decanato menciona 212.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Puerta señalizada como Vice Decanato en el módulo 212.",
+        "fuente_registro": "Registro_ubicaciones.docx · aportado por el equipo el 3 de diciembre de 2026",
+        "foto_url": "/office-photos/politecnica-vicedecanatura.png",
+        "foto_urls": [
+          "/office-photos/politecnica-vicedecanatura.png"
+        ],
+        "foto_descripcion": "Vicedecanato de la Facultad Politécnica · fotografía incluida en el registro aportado."
       }
     },
     {
@@ -1087,7 +1137,7 @@
         "responsable_publicado": "Guadalupe Gallardo Eguez",
         "direccion_referencia": "Calle Raúl Bascopé y Av. Busch",
         "modulo_referencia": "291",
-        "piso": "",
+        "piso": "Planta baja",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3363127",
         "correo_referencia": "f_farmabio@uagrm.edu.bo",
@@ -1099,14 +1149,20 @@
         "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
         "maps": "https://www.google.com/maps/search/?api=1&query=-17.774943862959162,-63.19859076912414",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Corregido: U-Digital identifica 291 Bioquímica y Farmacia en Ciudad Universitaria; el mapa incrustado de la facultad apuntaba a Posgrado en Campus.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "El equipo confirmó la planta baja y aportó una fotografía institucional de referencia; se conserva la coordenada del módulo 291 hasta localizar la puerta.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 291 - Fac. Bioquimica y Farmacia",
         "nivel_geografico": "modulo_institucional",
         "nota_ubicacion": "Corregido: U-Digital identifica 291 Bioquímica y Farmacia en Ciudad Universitaria; el mapa incrustado de la facultad apuntaba a Posgrado en Campus.",
         "fecha_georreferenciacion": "2026-12-02",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Planta baja; no se proporcionó coordenada puntual de la puerta.",
+        "foto_url": "/office-photos/bioquimica-decanatura-referencia.jpeg",
+        "foto_urls": [
+          "/office-photos/bioquimica-decanatura-referencia.jpeg"
+        ],
+        "foto_descripcion": "Referencia institucional de Ciencias Farmacéuticas y Bioquímicas; la fotografía no muestra un letrero de Decanato."
       }
     },
     {
@@ -1114,8 +1170,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19859076912414,
-          -17.774943862959162
+          -63.1976596,
+          -17.7746718
         ]
       },
       "properties": {
@@ -1125,26 +1181,32 @@
         "responsable_publicado": "Helbert Alex Molleda Salazar",
         "direccion_referencia": "Calle Raúl Bascopé y Av. Busch",
         "modulo_referencia": "291",
-        "piso": "",
+        "piso": "Planta baja",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3363127",
         "correo_referencia": "f_farmabio@uagrm.edu.bo",
-        "latitud": -17.774943862959162,
-        "longitud": -63.19859076912414,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.7746718,
+        "longitud": -63.1976596,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fcfb",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774943862959162,-63.19859076912414",
+        "fuente_coordenada": "https://maps.google.com?q=-17.7746718,-63.1976596",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.7746718,-63.1976596",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Corregido: U-Digital identifica 291 Bioquímica y Farmacia en Ciudad Universitaria; el mapa incrustado de la facultad apuntaba a Posgrado en Campus.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "Ubicación, planta baja y fotografía aportadas por el equipo el 3 de diciembre de 2026.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 291 - Fac. Bioquimica y Farmacia",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "Corregido: U-Digital identifica 291 Bioquímica y Farmacia en Ciudad Universitaria; el mapa incrustado de la facultad apuntaba a Posgrado en Campus.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Sector señalizado como Vicedecanato en planta baja.",
+        "foto_url": "/office-photos/bioquimica-vicedecanatura.jpeg",
+        "foto_urls": [
+          "/office-photos/bioquimica-vicedecanatura.jpeg"
+        ],
+        "foto_descripcion": "Vicedecanato de Ciencias Farmacéuticas y Bioquímicas · fotografía aportada por el equipo."
       }
     },
     {
@@ -1152,8 +1214,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19505989551545,
-          -17.776340160314223
+          -63.195144,
+          -17.7762573
         ]
       },
       "properties": {
@@ -1163,26 +1225,32 @@
         "responsable_publicado": "Miguel Jesús Peinado Pereira",
         "direccion_referencia": "Av. Busch; Ciudad Universitaria",
         "modulo_referencia": "236",
-        "piso": "",
+        "piso": "Piso 3",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3553636",
         "correo_referencia": "f_icct@uagrm.edu.bo",
-        "latitud": -17.776340160314223,
-        "longitud": -63.19505989551545,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.7762573,
+        "longitud": -63.195144,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/ficct",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776340160314223,-63.19505989551545",
+        "fuente_coordenada": "https://maps.app.goo.gl/yHGzVFdYnPFrNz597?g_st=iw",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.7762573,-63.195144",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "Ubicación, tercer piso y fotografía aportadas por el equipo el 3 de diciembre de 2026; coincide con la maqueta interior incorporada.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 236 - Fac. Informática",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Ala izquierda del piso 3, puerta señalizada como Decanato.",
+        "foto_url": "/office-photos/ficct-decanatura.jpeg",
+        "foto_urls": [
+          "/office-photos/ficct-decanatura.jpeg"
+        ],
+        "foto_descripcion": "Decanato FICCT en el tercer piso · fotografía aportada por el equipo."
       }
     },
     {
@@ -1190,8 +1258,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19505989551545,
-          -17.776340160314223
+          -63.1951504,
+          -17.7763189
         ]
       },
       "properties": {
@@ -1201,26 +1269,32 @@
         "responsable_publicado": "Mauricio Christian Caballero Rua",
         "direccion_referencia": "Av. Busch; Ciudad Universitaria",
         "modulo_referencia": "236",
-        "piso": "",
+        "piso": "Piso 3",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "+591 3 3553636",
         "correo_referencia": "f_icct@uagrm.edu.bo",
-        "latitud": -17.776340160314223,
-        "longitud": -63.19505989551545,
-        "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "latitud": -17.7763189,
+        "longitud": -63.1951504,
+        "estado_ubicacion": "reportado_por_equipo",
+        "precision": "Coordenada puntual, piso y fotografía aportados por el equipo; conviene confirmar señalización y acceso en campo.",
         "fuente": "https://www.uagrm.edu.bo/facultades/ficct",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776340160314223,-63.19505989551545",
+        "fuente_coordenada": "https://maps.app.goo.gl/oM7b4ArKub9Xm6U68?g_st=iw",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.7763189,-63.1951504",
         "localidad": "Santa Cruz de la Sierra",
-        "nota_fuente": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_consulta": "2026-12-02",
+        "nota_fuente": "Ubicación, tercer piso y fotografía aportadas por el equipo el 3 de diciembre de 2026; coincide con la maqueta interior incorporada.",
+        "fecha_consulta": "2026-12-03",
         "etiqueta_mapa": "Módulo 236 - Fac. Informática",
-        "nivel_geografico": "modulo_institucional",
+        "nivel_geografico": "puerta_oficina_reportada",
         "nota_ubicacion": "Módulo confirmado en cartografía institucional; decanatura y vicedecanatura comparten referencia hasta identificar sus puertas.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "fecha_georreferenciacion": "2026-12-03",
         "categoria_ambiente": "Administrativo",
-        "tipo_ambiente": "Oficina"
+        "tipo_ambiente": "Oficina",
+        "referencia": "Ala izquierda del piso 3, puerta señalizada como Vice-Decanato.",
+        "foto_url": "/office-photos/ficct-vicedecanatura.jpeg",
+        "foto_urls": [
+          "/office-photos/ficct-vicedecanatura.jpeg"
+        ],
+        "foto_descripcion": "Vicedecanato FICCT en el tercer piso · fotografía aportada por el equipo."
       }
     },
     {

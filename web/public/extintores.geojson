@@ -279,25 +279,27 @@
     {
       "type": "Feature",
       "properties": {
+        "codigo": "EXT-FAC-12",
+        "nombre": "Señalización de extintor · Facultad Politécnica",
+        "tipo": "extintor",
         "facultad": "Facultad Politécnica",
         "modulo_referencia": "212",
         "localidad": "Santa Cruz de la Sierra",
-        "estado": "pendiente_de_verificacion",
-        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "fecha_consulta": "2026-12-02",
-        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
-        "codigo": "EXT-FAC-12",
-        "nombre": "Extintor por verificar · Facultad Politécnica",
-        "tipo": "extintor",
-        "edificio": "Facultad Politécnica · 212",
-        "piso": "",
-        "observaciones": "Presencia, cantidad, piso y posición exacta requieren inspección de campo."
+        "piso": "Planta baja",
+        "estado": "reportado_por_equipo",
+        "fuente": "Registro_ubicaciones.docx",
+        "fecha_consulta": "2026-12-03",
+        "precision": "La fotografía muestra la señalización; el extintor portátil no aparece claramente en el encuadre.",
+        "observaciones": "No se confirma visualmente el equipo portátil.",
+        "foto_urls": [
+          "/location-photos/politecnica-extintor-senal.png"
+        ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19418281316758,
-          -17.775457061319557
+          -63.194266,
+          -17.775559
         ]
       }
     },
@@ -449,6 +451,60 @@
         "coordinates": [
           -63.19506,
           -17.776285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "SISTEMA-INCENDIOS-POLI-1",
+        "nombre": "Gabinete del sistema contra incendios · Politécnica",
+        "tipo": "sistema_contra_incendios",
+        "facultad": "Facultad Politécnica",
+        "modulo_referencia": "212",
+        "localidad": "Santa Cruz de la Sierra",
+        "piso": "Planta baja",
+        "estado": "reportado_por_equipo",
+        "fuente": "Registro_ubicaciones.docx",
+        "fecha_consulta": "2026-12-03",
+        "precision": "La fotografía muestra gabinete y tubería; no un extintor portátil.",
+        "observaciones": "Registrar como sistema contra incendios, no como extintor portátil.",
+        "foto_urls": [
+          "/location-photos/politecnica-sistema-incendios-1.png"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194433,
+          -17.775319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "SISTEMA-INCENDIOS-POLI-2",
+        "nombre": "Conexión del sistema contra incendios · Politécnica",
+        "tipo": "sistema_contra_incendios",
+        "facultad": "Facultad Politécnica",
+        "modulo_referencia": "212",
+        "localidad": "Santa Cruz de la Sierra",
+        "piso": "Planta baja",
+        "estado": "reportado_por_equipo",
+        "fuente": "Registro_ubicaciones.docx",
+        "fecha_consulta": "2026-12-03",
+        "precision": "La fotografía muestra la conexión y el gabinete abierto; no un extintor portátil.",
+        "observaciones": "Registrar como conexión del sistema contra incendios.",
+        "foto_urls": [
+          "/location-photos/politecnica-sistema-incendios-2.png"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194262,
+          -17.775578
         ]
       }
     }

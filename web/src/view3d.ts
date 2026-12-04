@@ -98,7 +98,7 @@ function facultyInitials(name:string){
 function buildingPreview(office:Office){
   const photo=facultyPhotos[String(office.properties.facultad)];
   const url=String(office.properties.foto_url||photo?.url||'');
-  if(!/^(https:\/\/|\/faculty-photos\/)/.test(url)){const missing=text('p','Foto real del edificio pendiente de verificar.');missing.className='photo-pending3d';return missing}
+  if(!/^(https:\/\/|\/(?:faculty|office)-photos\/)/.test(url)){const missing=text('p','Foto real del edificio pendiente de verificar.');missing.className='photo-pending3d';return missing}
   const figure=document.createElement('figure');figure.className='building-preview3d';
   const image=document.createElement('img');image.src=url;image.alt=photo?.description||`Fotografía de referencia de ${office.properties.facultad}`;image.loading='lazy';image.referrerPolicy='no-referrer';
   const caption=document.createElement('figcaption');caption.textContent=photo?.description||'Fotografía de referencia de la facultad.';

@@ -8,7 +8,9 @@ La ruta exterior de FICCT se aproxima por el acceso al norte del módulo 236, de
 
 El recorrido rojo sube hasta el piso 3 y cambia de destino según la oficina elegida; cada oficina tiene su punto amarillo en un lugar diferente. Se puede explorar cada nivel por separado, verlo desde arriba, abrir el corte y reproducir el recorrido. Las proporciones y alturas son aproximadas: los dibujos no contienen medidas ni constituyen un plano profesional. No se modifica el inventario cartográfico ni se presenta la maqueta como plano de evacuación.
 
-Las fichas muestran fotografías de publicaciones y diez imágenes aportadas por el equipo. Una foto de un edificio de la facultad no confirma por sí sola la puerta ni el piso de la decanatura. El visor indica la ubicación cartográfica por separado.
+Las fichas muestran fotografías de publicaciones, las diez referencias de facultades aportadas el 2 de diciembre y 22 nuevas fotografías de oficinas e infraestructura aportadas el 3 de diciembre de 2026. Una foto general de un edificio no confirma por sí sola la puerta ni el piso de una oficina. El visor indica la ubicación cartográfica por separado.
+
+Las nuevas galerías locales identifican Decanato y Vicedecanato de FICCT, Veterinaria, Salud Humana y Politécnica; el Vicedecanato de Farmacéuticas y Bioquímicas; el Decanato FCET; baños de FCET y Politécnica; accesos de FCET y Politécnica; y tres referencias del sistema contra incendios de Politécnica. La segunda imagen de Farmacéuticas y Bioquímicas se rotula como referencia institucional porque no muestra un letrero de Decanato. El Vicedecanato FCET conserva el piso reportado, pero no usa la foto del Decanato como si fuera su puerta.
 
 Fotografías comprobadas en el navegador: Humanidades (Unitel); Ciencias de la Salud Humana, Ciencias del Hábitat, Politécnica e Integral de Ichilo (UAGRM); Ciencias Jurídicas (ANF); Ciencias Económicas y Empresariales (Red Uno); Integral Chiquitana (El Deber). Las URL y las atribuciones están en `web/src/view3d.ts`.
 

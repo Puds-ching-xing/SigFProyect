@@ -237,20 +237,23 @@
         "facultad": "Facultad de Ciencias Exactas y Tecnología",
         "modulo_referencia": "244",
         "localidad": "Santa Cruz de la Sierra",
-        "estado": "pendiente_de_verificacion",
-        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "fecha_consulta": "2026-12-02",
-        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "estado": "reportado_por_equipo",
+        "fuente": "Registro_ubicaciones.docx",
+        "fecha_consulta": "2026-12-03",
+        "precision": "Coordenada y fotografía aportadas por el equipo; accesibilidad sujeta a comprobación en campo.",
         "codigo": "ACCESO-FAC-11",
-        "nombre": "Acceso de referencia · Facultad de Ciencias Exactas y Tecnología",
+        "nombre": "Entrada al bloque del Decanato FCET",
         "tipo": "acceso_facultad",
-        "observaciones": "La puerta exacta debe levantarse en campo."
+        "observaciones": "Acceso fotografiado en el registro de ubicaciones aportado.",
+        "foto_urls": [
+          "/location-photos/fcet-entrada.jpg"
+        ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19542123512494,
-          -17.775537147705165
+          -63.195661,
+          -17.775964
         ]
       }
     },
@@ -260,20 +263,23 @@
         "facultad": "Facultad Politécnica",
         "modulo_referencia": "212",
         "localidad": "Santa Cruz de la Sierra",
-        "estado": "pendiente_de_verificacion",
-        "fuente": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "fecha_consulta": "2026-12-02",
-        "precision": "Punto de referencia de la facultad o módulo; no representa una puerta ni una instalación interior verificada.",
+        "estado": "reportado_por_equipo",
+        "fuente": "Registro_ubicaciones.docx",
+        "fecha_consulta": "2026-12-03",
+        "precision": "Coordenada y fotografía aportadas por el equipo; accesibilidad sujeta a comprobación en campo.",
         "codigo": "ACCESO-FAC-12",
-        "nombre": "Acceso de referencia · Facultad Politécnica",
+        "nombre": "Entrada principal de la Facultad Politécnica",
         "tipo": "acceso_facultad",
-        "observaciones": "La puerta exacta debe levantarse en campo."
+        "observaciones": "Acceso fotografiado en el registro de ubicaciones aportado.",
+        "foto_urls": [
+          "/location-photos/politecnica-entrada.png"
+        ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19418281316758,
-          -17.775457061319557
+          -63.194003,
+          -17.775717
         ]
       }
     },

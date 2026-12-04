@@ -85,22 +85,26 @@
       "type": "Feature",
       "properties": {
         "codigo": "REPORTADO-BANO-FCET-P2",
-        "nombre": "Baños FCET · Piso 2",
+        "nombre": "🚻 Baños FCET · Piso 2",
         "tipo": "bano",
         "estado": "reportado_por_equipo",
-        "fuente": "https://maps.app.goo.gl/xbvJFBs5AjAVAfHVA",
-        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
-        "fecha_consulta": "2026-12-02",
-        "precision": "Coordenada puntual aportada por el equipo; distribución interior y condiciones sujetas a comprobación en campo.",
+        "fuente": "Registro_ubicaciones.docx",
+        "fuente_tipo": "documento_y_fotografias_aportados_por_equipo",
+        "fecha_consulta": "2026-12-03",
+        "precision": "Coordenada y fotografías aportadas por el equipo; condiciones sujetas a comprobación en campo.",
         "facultad": "Facultad de Ciencias Exactas y Tecnología",
         "piso": "Piso 2",
-        "icono": "🚻"
+        "icono": "🚻",
+        "foto_urls": [
+          "/location-photos/fcet-banos-1.jpg",
+          "/location-photos/fcet-banos-2.jpg"
+        ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.1948838,
-          -17.7756292
+          -63.195692,
+          -17.775506
         ]
       }
     },
@@ -132,22 +136,27 @@
       "type": "Feature",
       "properties": {
         "codigo": "REPORTADO-BANO-SALUD",
-        "nombre": "Baños Ciencias de la Salud Humana",
+        "nombre": "🚻 Baños compartidos · Salud Humana y Bioquímica",
         "tipo": "bano",
         "estado": "reportado_por_equipo",
-        "fuente": "https://maps.app.goo.gl/eW7SH4cwj6iSe5iw7",
+        "fuente": "https://maps.google.com?q=-17.7747883,-63.1976080",
         "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
-        "fecha_consulta": "2026-12-02",
-        "precision": "Coordenada puntual aportada por el equipo; distribución interior y condiciones sujetas a comprobación en campo.",
+        "fecha_consulta": "2026-12-03",
+        "precision": "Coordenada puntual aportada por el equipo; distribución y condiciones sujetas a comprobación en campo.",
         "facultad": "Facultad de Ciencias de la Salud Humana",
-        "piso": "Por confirmar",
-        "icono": "🚻"
+        "facultades": [
+          "Facultad de Ciencias de la Salud Humana",
+          "Facultad de Ciencias Farmacéuticas y Bioquímicas"
+        ],
+        "piso": "Todos los pisos",
+        "icono": "🚻",
+        "observaciones": "El equipo indica baños en todos los pisos de Salud Humana y uso compartido con Ciencias Farmacéuticas y Bioquímicas."
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.1976455,
-          -17.7749299
+          -63.197608,
+          -17.7747883
         ]
       }
     },
@@ -197,6 +206,55 @@
         "coordinates": [
           -63.195106,
           -17.776616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-BANO-VETERINARIA-PB",
+        "nombre": "🚻 Baños Veterinaria · Planta baja",
+        "tipo": "bano",
+        "estado": "reportado_por_equipo",
+        "fuente": "https://maps.app.goo.gl/fHajQwvUn4Wht1g77?g_st=ic",
+        "fuente_tipo": "enlace_google_maps_aportado_por_equipo",
+        "fecha_consulta": "2026-12-03",
+        "precision": "Coordenada puntual y planta aportadas por el equipo; condiciones sujetas a comprobación en campo.",
+        "facultad": "Facultad de Ciencias Veterinarias",
+        "piso": "Planta baja",
+        "icono": "🚻"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.195302,
+          -17.7768221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "codigo": "REPORTADO-BANO-POLITECNICA-PB",
+        "nombre": "🚻 Baños Facultad Politécnica · Planta baja",
+        "tipo": "bano",
+        "estado": "reportado_por_equipo",
+        "fuente": "Registro_ubicaciones.docx",
+        "fuente_tipo": "documento_y_fotografia_aportados_por_equipo",
+        "fecha_consulta": "2026-12-03",
+        "precision": "Coordenada y fotografía aportadas por el equipo; condiciones sujetas a comprobación en campo.",
+        "facultad": "Facultad Politécnica",
+        "piso": "Planta baja",
+        "icono": "🚻",
+        "foto_urls": [
+          "/location-photos/politecnica-banos.png"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.194363,
+          -17.775306
         ]
       }
     }
