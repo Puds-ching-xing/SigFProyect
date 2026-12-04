@@ -1,3 +1,5 @@
+CREATE SCHEMA IF NOT EXISTS extensions;
+SET search_path TO public, extensions;
 CREATE EXTENSION IF NOT EXISTS postgis;
 CREATE TABLE IF NOT EXISTS sig_oficina (
  codigo text PRIMARY KEY,

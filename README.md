@@ -42,6 +42,21 @@ El proyecto funciona sin crear archivos `.env`. En ese caso muestra mapas de cal
 - Si se cambia el puerto de la API, configurar `VITE_API_URL` en `web/.env.local`.
 - `backend/.env.example` documenta configuración avanzada de API y despliegue. No es necesaria para el desarrollo local.
 
+### Acceso de editores
+
+El atlas se puede consultar sin cuenta. Para habilitar el login y la edición, crear `backend/.env` (ignorado por Git) con una primera cuenta:
+
+```dotenv
+SIG_BOOTSTRAP_USER=editor1
+SIG_BOOTSTRAP_PASSWORD=una-contrasena-propia-de-12-o-mas-caracteres
+```
+
+Reiniciar `npm run dev` y pulsar **Ingresar**. La primera cuenta se crea solo si todavía no hay usuarios. Desde **Usuarios**, un editor puede crear o desactivar otros editores y cambiar sus contraseñas. No existe registro público; los visitantes solo consultan. Las contraseñas se derivan con `scrypt`, las sesiones caducan a las ocho horas y se pueden revocar con **Salir**. Las cuentas locales se guardan en `backend/storage/usuarios.json`, fuera de Git. Retirar `SIG_BOOTSTRAP_PASSWORD` de `.env` después de crear la cuenta inicial evita mantener esa contraseña en la configuración.
+
+Para desplegar con `DATABASE_URL`, ejecutar `npm run db:migrate -w backend` y `npm run db:seed -w backend` antes de iniciar la API. La migración crea las tablas PostGIS del atlas y las tablas `sig_usuario` y `sig_sesion`; la variable de bootstrap crea el primer editor en una base vacía. `CORS_ORIGINS` debe contener la URL pública exacta del frontend. Las variables `SIG_BOOTSTRAP_*` y `DATABASE_URL` pertenecen al backend y nunca a `VITE_*`. El frontend y el backend pueden publicarse en Vercel y Railway respectivamente; la base PostgreSQL/PostGIS puede estar en Railway o Supabase, usando **una sola** como origen de datos.
+
+Permisos: el visitante ve fichas, capas, rutas y exportaciones. El editor autenticado además corrige atributos y coordenadas de oficinas, y administra cuentas de editor. El código, tipo de oficina y número de grupo no se cambian desde el editor. [Plan y matriz de permisos](docs/plan-gestion-usuarios.md).
+
 **Nunca subir** `.env`, `.env.local`, tokens ni claves privadas. Las variables `VITE_*` se incorporan al navegador y no son secretas; restringir las claves en el proveedor.
 
 Si el equipo necesita crear o configurar estas dos claves, seguir [la guía de MapTiler y Google Maps Embed](docs/claves-mapas.md). Si ya tienen claves, pueden reutilizarlas sin crear proyectos nuevos.
