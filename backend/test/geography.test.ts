@@ -74,3 +74,30 @@ test('Infraestructura complementaria distingue cartografía pública, referencia
   assert.equal(veterinaryBathroom.properties.piso, 'Planta baja');
   assert.equal(fireConnection.properties.tipo, 'sistema_contra_incendios');
 });
+
+test('FCET tiene referencia aportada propia y conserva Económicas en su módulo',async()=>{
+ const data=JSON.parse(await readFile(new URL('../data/oficinas.geojson',import.meta.url),'utf8'));
+ const fcet=data.features.filter((f:any)=>f.properties.facultad==='Facultad de Ciencias Exactas y Tecnología');
+ const economics=data.features.find((f:any)=>f.properties.facultad==='Facultad de Ciencias Económicas y Empresariales'&&f.properties.tipo==='DECANATURA');
+ assert.equal(fcet.length,2);
+ for(const office of fcet){
+  assert.deepEqual(office.geometry.coordinates,[-63.195723,-17.775505]);
+  assert.equal(office.properties.nivel_geografico,'referencia_aportada');
+  assert.match(office.properties.piso,/^1 /);
+  assert.match(office.properties.precision,/no representa una puerta exacta/);
+  assert.notDeepEqual(office.geometry.coordinates,economics.geometry.coordinates);
+ }
+ assert.equal(economics.properties.nivel_geografico,'modulo_institucional');
+});
+
+test('Contables se reubica en el módulo 213 manteniendo el punto como referencia de edificio',async()=>{
+ const data=JSON.parse(await readFile(new URL('../data/oficinas.geojson',import.meta.url),'utf8'));
+ const offices=data.features.filter((f:any)=>f.properties.facultad==='Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas');
+ assert.equal(offices.length,2);
+ for(const office of offices){
+  assert.equal(office.properties.modulo_referencia,'213');
+  assert.deepEqual(office.geometry.coordinates,[-63.19408357143403,-17.776299772837916]);
+  assert.equal(office.properties.nivel_geografico,'referencia_aportada');
+  assert.match(office.properties.precision,/no puerta exacta/);assert.match(office.properties.piso,/^0 /);
+ }
+});

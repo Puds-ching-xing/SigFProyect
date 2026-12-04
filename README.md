@@ -4,6 +4,16 @@ Proyecto web para explorar facultades, decanaturas y vicedecanaturas en un mapa 
 
 La construcción de la maqueta interior de FICCT a partir de los croquis del equipo se explica en [Cómo se convierte un dibujo en la maqueta 3D](docs/maqueta-ficct-desde-dibujos.md).
 
+El recorrido interior de Politécnica, construido desde fotografías y el directorio de sus módulos, se describe en [Maqueta de Politécnica](docs/maqueta-politecnica.md).
+
+El punto de Tecnología y el recorrido hacia decanato en primer piso se describen en [Maqueta de FCET](docs/maqueta-fcet.md).
+
+Los recorridos de planta baja hacia decanato y vicedecanato de Ciencias Contables se explican en [Maqueta de Contables](docs/maqueta-contables.md).
+
+El recorrido de Humanidades, limitado a planta baja y con el curichi como referencia, se describe en [Maqueta de Humanidades](docs/maqueta-humanidades.md).
+
+La distribución en L y el pasillo de Ciencias Jurídicas se describen en [Maqueta de Jurídicas](docs/maqueta-juridicas.md).
+
 ## Ejecutar en local
 
 Requisitos: **Node.js 22 o superior**, npm y conexión a Internet para los mapas base. En Windows, abrir PowerShell en la carpeta clonada:
@@ -67,3 +77,5 @@ Abrir los archivos `.shp` de `gis/shapefiles/`; los `.shx`, `.dbf`, `.prj` y `.c
 ## Publicación posterior
 
 El repositorio puede alojarse en GitHub. El frontend está preparado para Vercel con raíz `web/` y el backend para Railway con raíz `backend/`. Una publicación funcional requiere configurar `VITE_API_URL` en Vercel, `CORS_ORIGINS` en Railway y almacenamiento persistente para ediciones. Ver `docs/uso-y-despliegue.md`. El arranque local no depende de esos servicios.
+
+El recorrido de planta baja de Hábitat, Diseño y Arte se describe en [Maqueta de Hábitat](docs/maqueta-habitat.md).
