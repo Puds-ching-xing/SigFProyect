@@ -2,15 +2,15 @@
 
 ## Ciencias Jurídicas
 
-La maqueta en L sigue las capturas anotadas del usuario: entrada superior al pasillo, decanatura, Dirección de Carrera de Derecho y vicedecanatura. Se representa un nivel de oficinas sin asignarle un número de piso no indicado. Fuentes y alcance en [maqueta-juridicas.md](maqueta-juridicas.md).
+Último croquis: bloque principal de cuatro niveles, PB + pisos 1, 2 y 3. Decanatura, Dirección de Carrera de Derecho y vicedecanatura en PB, con puertas de vidrio. Escaleras alrededor del pilar central y aulas arriba. Pasillo a un edificio vecino de dos niveles que permanece cerrado al abrir el principal. El control de corte comienza desmarcado. Acceso exterior interpretado desde el segundo anillo; las vías y la rotonda del visor interior son esquemáticas. Ver [Maqueta de Jurídicas](maqueta-juridicas.md). Medidas y acceso de referencia, pendientes de cotejo en sitio.
 
 ## Humanidades
 
-El modo interior representa solo planta baja, según el croquis aportado: acceso escalonado por la izquierda, decanato y vicedecanato en el bloque horizontal, bloque auxiliar y curichi de contexto. Las referencias y el alcance están en [maqueta-humanidades.md](maqueta-humanidades.md).
+Marcador reubicado al módulo 254 junto al curichi según la última captura del usuario, usando su centro institucional. PB más pisos 1 y 2: oficinas de vidrio en la fila posterior de PB, aulas arriba, pilares y escaleras con pilar central. Puente-pasillo amplio y diagonal exclusivamente en el último nivel (piso 2) hacia el bloque vertical, cuya envolvente permanece cerrada al cortar el principal. La llegada a las oficinas rodea el principal por fuera en PB y entra por las puertas posteriores. El control de corte comienza desmarcado. Medidas y distribución aproximadas. Ver [maqueta-humanidades.md](maqueta-humanidades.md).
 
 ## Ciencias Contables
 
-Se incorporó una maqueta de dos niveles siguiendo los croquis aportados y su anotación de puertas: vicedecanato en la puerta azul central de PB y decanato en la puerta azul derecha. Los originales y el alcance están en [maqueta-contables.md](maqueta-contables.md). La conexión vertical no se representa porque no está indicada en los dibujos.
+Se incorporó una maqueta de dos niveles siguiendo los croquis aportados y su anotación de puertas: vicedecanato en la puerta azul central de PB y decanato en la puerta azul derecha. Los originales y el alcance están en [maqueta-contables.md](maqueta-contables.md). La ampliación del croquis añade el bloque posterior de aulas, pasillo central, escalera en U a la derecha y conexiones por el último piso. Se asumen dos niveles para ese bloque a la altura del existente. Ambos edificios responden al corte interior; el acceso exterior incluye caminos y paso peatonal cubierto.
 
 ## Personaje CLAVE en FICCT
 
@@ -51,3 +51,17 @@ Por corrección visual del usuario, se retiraron las dos canchas OSM 1210825968 
 Al integrar el registro de campo de main se conservaron las fotografías y sus fuentes. Para FCET prevalece la última corrección gráfica del usuario: decanato y vicedecanato en primer piso. El registro previo indicaba segundo piso; esta discrepancia queda pendiente de cotejo en sitio y no se considera verificación de la puerta.
 
 Los exteriores del campus incorporan cubiertas con relieve según `roof:shape` de OpenStreetMap (a dos aguas, a cuatro aguas y curvas), juntas de material, remates y sombras ambientales esquemáticas. Los techos sin tipo publicado permanecen planos. Los colores no publicados, pendientes y alturas del relieve son ilustrativos. Se conservan los contornos y posibles patios abiertos. El edificio gris OSM 576077708 mantiene su acabado de cemento. Árboles de contexto sobre las áreas verdes registradas: no representan un inventario de árboles reales; se evitan edificios, canchas, agua y senderos cartografiados. No se cambia la imagen satelital ni se importa una captura de Google como cartografía. Implementación: `web/src/campus-exteriors.ts`.
+
+Hábitat, Diseño y Arte: la última captura amplía el modelo a PB + cuatro pisos de aulas, pasillos y escalera en U. Av. San Martín y Manuel Güemes son contexto según el dibujo. Llegada exterior hasta la puerta de cada oficina en PB, sin cruzar otros ambientes; el tramo final del mapa es una interpretación gráfica pendiente de verificación. Ver [maqueta-habitat.md](maqueta-habitat.md).
+
+Última corrección de Hábitat: ambas oficinas se sitúan en la fachada opuesta a Manuel Güemes; la ruta rodea el extremo desde Av. San Martín y avanza por ese lado exterior, hasta entrar directamente en la oficina elegida. Se mantienen los cinco niveles y escaleras.
+
+Salud Humana: nuevo conjunto interior de PB + tres pisos según el croquis aportado, con bloques de aulas, pasillos, escaleras, ascensor, oficinas y ala de esparcimiento con baños en el nivel superior. Avenida y paso cubierto esquemáticos. Se retira el pin independiente de Farmacéuticas y Bioquímicas en 2D y 3D, conservando los registros y fotografías del inventario. Ver [maqueta-salud.md](maqueta-salud.md).
+
+Veterinaria: maqueta rectangular de PB + dos pisos según el croquis aportado. Oficinas, salón de actos, biblioteca, pasillo longitudinal y escaleras; aulas arriba. Jardín lateral con sendas de cemento, bancos, árboles y flores ilustrativos, y vía vehicular sin nombre inventado. Coordenadas y fotografías de campo conservadas. Ver [maqueta-veterinaria.md](maqueta-veterinaria.md).
+
+Económicas: decanatura en primer piso del módulo 244, al lado opuesto de Tecnología según la captura. Vicedecanatura en PB de un bloque independiente interpretado como OSM-W250729594, con tres niveles ilustrativos; solo ese bloque se abre y los demás son contexto cerrado. Se añade su marcador independiente y se conserva la referencia del decanato. La nueva asignación de vice es aportada por el usuario, no una puerta medida. Ver [maqueta-economicas.md](maqueta-economicas.md).
+
+Corrección de Económicas: decanato reutiliza la maqueta FCET en el mismo primer piso, con destino en el frente opuesto. Vice pasa al bloque nuevo dibujado delante del anterior (interpretado como OSM-W1210825988); el anterior queda cerrado como contexto. Se añade paso peatonal cubierto y vía vehicular esquemática. La asociación del edificio nuevo sigue pendiente de verificación en sitio.
+
+Última corrección cartográfica de Económicas: el pin de vicedecanatura y su resaltado se trasladan al edificio de techo rojo OSM-W250729594 señalado en la captura; OSM-W1210825988 vuelve a quedar como contexto sin destino de esta oficina. La maqueta interior se mantiene.

@@ -10,7 +10,7 @@ El punto de Tecnología y el recorrido hacia decanato en primer piso se describe
 
 Los recorridos de planta baja hacia decanato y vicedecanato de Ciencias Contables se explican en [Maqueta de Contables](docs/maqueta-contables.md).
 
-El recorrido de Humanidades, limitado a planta baja y con el curichi como referencia, se describe en [Maqueta de Humanidades](docs/maqueta-humanidades.md).
+El recorrido de Humanidades, con tres niveles, puente entre bloques y curichi como referencia, se describe en [Maqueta de Humanidades](docs/maqueta-humanidades.md).
 
 La distribución en L y el pasillo de Ciencias Jurídicas se describen en [Maqueta de Jurídicas](docs/maqueta-juridicas.md).
 
@@ -79,3 +79,9 @@ Abrir los archivos `.shp` de `gis/shapefiles/`; los `.shx`, `.dbf`, `.prj` y `.c
 El repositorio puede alojarse en GitHub. El frontend está preparado para Vercel con raíz `web/` y el backend para Railway con raíz `backend/`. Una publicación funcional requiere configurar `VITE_API_URL` en Vercel, `CORS_ORIGINS` en Railway y almacenamiento persistente para ediciones. Ver `docs/uso-y-despliegue.md`. El arranque local no depende de esos servicios.
 
 El recorrido de planta baja de Hábitat, Diseño y Arte se describe en [Maqueta de Hábitat](docs/maqueta-habitat.md).
+
+El conjunto de Salud Humana, con aulas, oficinas, ascensor y paso cubierto, se describe en [Maqueta de Salud](docs/maqueta-salud.md).
+
+El edificio de tres niveles y jardín lateral de Veterinaria se describe en [Maqueta de Veterinaria](docs/maqueta-veterinaria.md).
+
+Los recorridos separados del decanato y vicedecanato de Económicas se describen en [Maqueta de Económicas](docs/maqueta-economicas.md).

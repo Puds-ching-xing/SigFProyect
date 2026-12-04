@@ -8,7 +8,7 @@ export const FCET_FLOOR_DESCRIPTIONS=[
 ];
 
 /** Fotos y croquis interpretativos del ZIP FCET; medidas y giros aproximados. */
-export function buildFcet(scene:THREE.Scene,vice:boolean){
+export function buildFcet(scene:THREE.Scene,vice:boolean,economics=false){
  const floors:THREE.Group[]=[],floorLabels:THREE.Sprite[]=[],stairGroups:THREE.Group[]=[],upperWalls:THREE.Object3D[]=[];
  const outside=new THREE.Group(),roof=new THREE.Group();scene.add(outside,roof);const h=FCET_FLOOR_HEIGHT;
  function box(parent:THREE.Object3D,w:number,height:number,d:number,x:number,y:number,z:number,color:number){
@@ -100,6 +100,13 @@ export function buildFcet(scene:THREE.Scene,vice:boolean){
    }
 
   }
+  if(f===1){
+   // Frente opuesto del mismo primer piso: decanato de Económicas.
+   glass(floor,7.5,-2.4,y,17);
+   for(const dx of [-.8,.8])box(floor,.06,2.5,.12,-2.4+dx,y+1.25,16.95,0x718b82);
+   box(floor,.05,.6,.08,-1.9,y+1.1,16.82,0xd2ddda);
+   label(floor,'DECANATO · ECONÓMICAS',-2.4,y+2.9,17,'#1b5947',10);
+  }
   floorLabels.push(label(floor,['PB · ACCESOS','PISO 1 · DECANATO / VICE','PISO 2 · GALERÍA'][f],-16,y+1,12,'#1b5947',6));
  }
  // Cubierta liviana parcial elevada sobre el patio, visible en las fotos.
@@ -116,9 +123,9 @@ export function buildFcet(scene:THREE.Scene,vice:boolean){
   points.push(new THREE.Vector3(x,.35+(step+1)*h/18,1.1),new THREE.Vector3(next,.35+(step+1)*h/18,1.1));
  }
  indices.push(points.length-1);
- points.push(new THREE.Vector3(9,h+.35,1.1),new THREE.Vector3(9,h+.35,-14.5));indices.push(points.length-1);
- const end=new THREE.Vector3(vice?3.4:-2.4,h+.35,-17.7);
- points.push(new THREE.Vector3(end.x,end.y,-14.5),new THREE.Vector3(end.x,end.y,-17),end);indices.push(points.length-1);
+ points.push(new THREE.Vector3(9,h+.35,1.1),new THREE.Vector3(9,h+.35,economics?14.5:-14.5));indices.push(points.length-1);
+ const end=new THREE.Vector3(economics?-2.4:vice?3.4:-2.4,h+.35,economics?17.7:-17.7);
+ points.push(new THREE.Vector3(end.x,end.y,economics?14.5:-14.5),new THREE.Vector3(end.x,end.y,economics?17:-17),end);indices.push(points.length-1);
  const destination=new THREE.Mesh(new THREE.SphereGeometry(.3,20,12),new THREE.MeshStandardMaterial({color:0xffc928,emissive:0xe4a600,emissiveIntensity:.4}));
  destination.position.copy(end);floors[1].add(destination);
  box(floors[1],1.8,.06,.9,end.x,h+.03,end.z,0xf1ce59);

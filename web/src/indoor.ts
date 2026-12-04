@@ -44,7 +44,7 @@ export function openIndoorTour(officeName:string,faculty:IndoorFaculty='FICCT'){
  const light=new THREE.DirectionalLight(0xfff4df,3);light.position.set(12,24,16);scene.add(light);
  const camera=new THREE.PerspectiveCamera(45,1,.1,180);camera.position.set(27,23,32);
  const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,4,0);controls.enableDamping=!reduced;controls.minDistance=12;controls.maxDistance=65;controls.maxPolarAngle=Math.PI*.49;
- const model:ReturnType<typeof definition.build>&{characterDialogue?:THREE.Sprite;updateCharacterDialogue?:(elapsedMs:number)=>string|null}=definition.build(scene,vice);
+ const model:ReturnType<typeof definition.build>&{contextLevels?:number[];characterDialogue?:THREE.Sprite;updateCharacterDialogue?:(elapsedMs:number)=>string|null}=definition.build(scene,vice);
  const characterDialogueStatus=document.createElement('p');
  if(model.characterDialogue){
   characterDialogueStatus.className='indoor-sr-only';characterDialogueStatus.setAttribute('role','status');
@@ -76,9 +76,9 @@ export function openIndoorTour(officeName:string,faculty:IndoorFaculty='FICCT'){
   const selected=floorSelect.value==='all'?null:Number(floorSelect.value);
   floors.forEach((floor,i)=>floor.visible=selected===null||selected===i);
   floors.forEach((floor,i)=>floor.traverse(object=>{if(object instanceof THREE.Sprite)object.visible=object.userData.keepVisible===true||object===floorLabels[i]||selected!==null||floors.length===1||i===destinationFloor}));
-  stairGroups.forEach((stairs,i)=>stairs.visible=selected===null||i===selected||i===selected-1);
+  stairGroups.forEach((stairs,i)=>{const lower=typeof stairs.userData.lowerFloor==='number'?stairs.userData.lowerFloor:i;stairs.visible=selected===null||lower===selected||lower===selected-1});
   upperWalls.forEach(wall=>wall.visible=!cut.checked);
-  roof.visible=!cut.checked&&selected===null;outside.visible=selected===null||selected===0;
+  roof.visible=!cut.checked&&selected===null;outside.visible=selected===null||(model.contextLevels||[0]).includes(selected);
   const showRoute=selected===null;
   route.visible=showRoute;visitor.visible=showRoute;
   // Un piso aislado muestra solo su tramo; evita líneas flotantes de otros niveles.

@@ -1,3 +1,4 @@
+import {showFacultyMarker} from './faculty-presentation';
 import {pathStyle} from './path-style';
 import {addExplorerControls} from './explorer-controls';
 import {navigationPanel} from './navigation';
@@ -97,7 +98,7 @@ function render(){const query=(document.querySelector<HTMLInputElement>('#search
    button.setAttribute('aria-pressed',String(button.dataset.id===selectedId));
    button.onclick=()=>select(office);group.append(button);
  }
- const groups=new Map<string,Office[]>();for(const o of filtered){if(o.geometry){const key=o.geometry.coordinates.join(',');groups.set(key,[...(groups.get(key)||[]),o])}}
+ const groups=new Map<string,Office[]>();for(const o of filtered){if(o.geometry&&showFacultyMarker(o.properties.facultad)){const key=o.geometry.coordinates.join(',');groups.set(key,[...(groups.get(key)||[]),o])}}
  for(const group of groups.values()){const [lng,lat]=group[0].geometry!.coordinates;const marker=L.marker([lat,lng],{title:`${group.length} oficinas: ${group.map(o=>o.properties.facultad).filter((v,i,a)=>a.indexOf(v)===i).join('; ')}`,icon:L.divIcon({className:'office-pin',html:`<span style="background:${colorFor(group[0])}">${group.length}</span>`,iconSize:[27,27],iconAnchor:[13,13]})}).addTo(markers);marker.bindTooltip(group.length>1?`${group.length} oficinas comparten esta coordenada; revisa su precisión`:String(group[0].properties.facultad));marker.on('click',()=>{const popup=document.createElement('div');const title=document.createElement('b');title.textContent=group.length>1?'Oficinas en esta referencia':'Oficina';popup.append(title);for(const office of group){const button=document.createElement('button');button.className='popup-office';button.textContent=`${office.properties.facultad} — ${office.properties.tipo==='DECANATURA'?'Decanatura':'Vicedecanatura'}`;button.onclick=()=>{select(office);map.closePopup()};popup.append(button)}marker.bindPopup(popup).openPopup()})}
  if(!filtered.length)list.textContent='No hay oficinas que coincidan. Cambia la búsqueda o activa una capa.';
 }

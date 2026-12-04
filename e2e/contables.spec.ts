@@ -34,11 +34,12 @@ test('Contables mantiene los destinos en sus ambientes de PB',async({page})=>{
   // @ts-expect-error Módulo TypeScript servido por Vite.
   const {indoorFacultyForName}=await import('/src/indoor-registry.ts');
   const parent={add:()=>{}};const dean=buildContables(parent,false),vice=buildContables(parent,true);
-  return {registry:indoorFacultyForName('Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas'),levels:dean.floors.length,stairs:dean.stairGroups.length,dean:dean.end.toArray(),vice:vice.end.toArray(),points:[...dean.points,...vice.points].map((p:{y:number})=>p.y),stops:dean.stops};
+  return {registry:indoorFacultyForName('Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas'),annexes:dean.floors.map((f:{children:{name:string}[]})=>f.children.some(o=>o.name.startsWith('contables-classroom-block-'))),bridge:dean.floors[1].children.some((o:{name:string})=>o.name==='contables-upper-bridges'),annexCut:dean.upperWalls.filter((w:{parent:{name:string}})=>w.parent?.name.startsWith('contables-classroom-block-')).length,levels:dean.floors.length,stairs:dean.stairGroups.length,dean:dean.end.toArray(),vice:vice.end.toArray(),route:dean.points.map((p:{x:number;y:number;z:number})=>[p.x,p.y,p.z]),points:[...dean.points,...vice.points].map((p:{y:number})=>p.y),stops:dean.stops};
  });
- expect(result.registry).toBe('CONTABLES');expect(result.levels).toBe(2);expect(result.stairs).toBe(0);
+ expect(result.annexes.every(Boolean)).toBe(true);expect(result.bridge).toBe(true);expect(result.annexCut).toBeGreaterThan(0);expect(result.registry).toBe('CONTABLES');expect(result.levels).toBe(2);expect(result.stairs).toBe(1);
  expect(result.dean[0]).toBeGreaterThan(6);expect(result.dean[0]).toBeLessThan(18);
  expect(result.vice[0]).toBeGreaterThan(-11);expect(result.vice[0]).toBeLessThan(6);
  expect(Math.max(...result.points)).toBeLessThan(.5);expect(result.dean[2]).toBeGreaterThan(-2);expect(result.vice[2]).toBeGreaterThan(-2);
+ expect(result.route[0]).toEqual([10,.2,-21]);expect(result.route[2]).toEqual([21.5,.2,-12]);expect(result.route[3]).toEqual([21.5,.2,12]);expect(result.route.slice(0,-2).every(([x,,z]:number[])=>Math.abs(x)>18||Math.abs(z)>10)).toBe(true);
  expect(result.stops).toHaveLength(3);expect(result.stops.at(-1)).toBe(1);
 });

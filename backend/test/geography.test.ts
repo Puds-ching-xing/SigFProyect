@@ -101,3 +101,24 @@ test('Contables se reubica en el módulo 213 manteniendo el punto como referenci
   assert.match(office.properties.precision,/no puerta exacta/);assert.match(office.properties.piso,/^0 /);
  }
 });
+
+
+test('Humanidades usa el módulo 254 junto al curichi y oficinas en PB',async()=>{
+ const data=JSON.parse(await readFile(new URL('../data/oficinas.geojson',import.meta.url),'utf8'));
+ const modules=JSON.parse(await readFile(new URL('../data/layers/modulos.geojson',import.meta.url),'utf8'));
+ const module=modules.features.find((m:any)=>m.properties.modulo==='254');const [lat,lng]=module.properties.centro_publicado;
+ const offices=data.features.filter((f:any)=>f.properties.facultad==='Facultad de Humanidades');assert.equal(offices.length,2);
+ for(const office of offices){assert.equal(office.properties.modulo_referencia,'254');assert.deepEqual(office.geometry.coordinates,[lng,lat]);assert.equal(office.properties.latitud,lat);assert.equal(office.properties.longitud,lng);assert.match(office.properties.piso,/^0 /);assert.match(office.properties.precision,/no puerta exacta/)}
+});
+
+
+test('Económicas conserva decanato en primer piso del 244 y mueve vice al edificio señalado',async()=>{
+ const data=JSON.parse(await readFile(new URL('../data/oficinas.geojson',import.meta.url),'utf8'));
+ const offices=data.features.filter((f:any)=>f.properties.facultad==='Facultad de Ciencias Económicas y Empresariales');assert.equal(offices.length,2);
+ const dean=offices.find((f:any)=>f.properties.tipo==='DECANATURA'),vice=offices.find((f:any)=>f.properties.tipo==='VICEDECANATURA');
+ assert.equal(dean.properties.modulo_referencia,'244');assert.match(dean.properties.piso,/^1 /);assert.equal(dean.properties.nivel_geografico,'modulo_institucional');
+ assert.equal(vice.properties.edificio_referencia,'OSM-W250729604');assert.equal(vice.properties.modulo_referencia,'257');assert.match(vice.properties.piso,/^0 /);assert.equal(vice.properties.nivel_geografico,'referencia_aportada');assert.match(vice.properties.precision,/no puerta exacta/);assert.notDeepEqual(vice.geometry.coordinates,dean.geometry.coordinates);
+ assert.equal(vice.geometry.coordinates[0],vice.properties.longitud);assert.equal(vice.geometry.coordinates[1],vice.properties.latitud);
+ const buildings=JSON.parse(await readFile(new URL('../data/layers/edificios.geojson',import.meta.url),'utf8'));const building=buildings.features.find((f:any)=>f.properties.codigo===vice.properties.edificio_referencia);assert.ok(building);
+ const ring=building.geometry.coordinates[0];const [x,y]=vice.geometry.coordinates;assert.ok(x>Math.min(...ring.map((p:number[])=>p[0]))&&x<Math.max(...ring.map((p:number[])=>p[0])));assert.ok(y>Math.min(...ring.map((p:number[])=>p[1]))&&y<Math.max(...ring.map((p:number[])=>p[1])));
+});

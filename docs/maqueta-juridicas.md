@@ -1,27 +1,11 @@
-# Ciencias Jurídicas: recorrido interior en L
+# Maqueta de Ciencias Jurídicas
 
-La opción **«Me encuentro en la facultad»** está disponible para la Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales. La maqueta sigue las [anotaciones de oficinas](juridicas-referencias/distribucion-oficinas.png) y la [entrada marcada](juridicas-referencias/entrada-pasillo.png) aportadas por el usuario.
+La última corrección representa cuatro niveles: planta baja y pisos 1, 2 y 3. El texto también menciona tres niveles, pero se sigue la enumeración explícita PB + 1 + 2 + 3. Decanatura y vicedecanatura están en PB, con Dirección de Carrera de Derecho entre ambas. Todas sus puertas son de vidrio. Los niveles superiores contienen aulas y pasillos ilustrativos.
 
-## Distribución
+El [croquis actualizado](juridicas-referencias/cuatro-niveles-escaleras.png) muestra pilares de pasillo y escaleras que rodean un pilar central, subiendo por la izquierda y regresando por la derecha. Las losas mantienen vacío en la caja de escaleras. Hay un bloque vecino de dos niveles con tres entradas vidriadas y pasillo de conexión. Este bloque permanece cerrado cuando se abre el principal. El control de corte comienza desmarcado.
 
-Se representa un solo **nivel de oficinas**, con dos alas formando una L y un pasillo en la parte derecha del ala vertical. El dibujo no especifica el número de piso; no se afirma que sea planta baja o primer piso.
+Segundo anillo, avenida Centenario, separador y una parte de la rotonda se incluyen como contexto esquemático. El [acceso exterior anotado](juridicas-referencias/acceso-segundo-anillo.png) se interpreta sobre las coordenadas del mapa: se solicita al proveedor llegar a la referencia de la vía y se agrega el tramo con giros al pasillo. Se aplica en 2D y 3D a ambas oficinas. El punto del inventario no se mueve. No son coordenadas de puerta verificadas ni un trazado topográfico.
 
-La entrada se ubica en el extremo superior del pasillo según la captura más reciente. Al avanzar se encuentran:
+Implementación en `web/src/juridicas-model.ts`, configuración en `indoor-buildings.ts` y ruta en `office-routing.ts`. El bloque 185 del campus se representa con altura ilustrativa de 13,2 m; el bloque vecino OSM 310183831 con 6,6 m. No se alteran los contornos cartográficos.
 
-1. Decanatura.
-2. Dirección de Carrera de Derecho.
-3. Vicedecanatura, cerca del giro de la L.
-
-Las tres puertas se representan de vidrio transparente, según la corrección posterior del usuario, conservando sus marcos y ubicaciones. Las escaleras en el extremo inferior son una referencia contextual: no se inventa un nivel de destino ni se usan como entrada principal del recorrido, porque el usuario señaló la entrada por el extremo superior.
-
-El modelo ofrece un recorrido distinto y punto amarillo para decanatura y vicedecanatura. Dirección de Carrera de Derecho está representada como oficina de referencia intermedia. La forma, medidas, terminaciones y distribución son aproximadas, no un levantamiento arquitectónico ni un plano de evacuación.
-
-## Integración
-
-- [juridicas-model.ts](../web/src/juridicas-model.ts): geometría, oficinas y puntos de ruta.
-- [indoor-registry.ts](../web/src/indoor-registry.ts): registro de la facultad.
-- [indoor-buildings.ts](../web/src/indoor-buildings.ts): textos, cámara y selección de nivel.
-- [indoor.ts](../web/src/indoor.ts): visor compartido, corte, vista superior y reproducción.
-- [juridicas.spec.ts](../e2e/juridicas.spec.ts): pruebas de destinos, orden de oficinas y uso móvil.
-
-Se mantienen el punto geográfico, el módulo y el piso sin especificar del inventario; las notas de las oficinas incorporan el croquis como referencia aportada.
+Medidas, materiales no indicados, accesos y distribución son aproximados. No es un plano de evacuación.

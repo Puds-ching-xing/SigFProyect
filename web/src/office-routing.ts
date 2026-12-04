@@ -15,10 +15,21 @@ const contablesAccess:LatLng[]=[
  [-17.77636,-63.19429],
  [-17.776414,-63.19415]
 ];
+// Acceso aproximado interpretado de la captura del segundo anillo; no es GPS de puerta.
+const juridicasAccess:LatLng[]=[
+ [-17.7785216,-63.1932072],[-17.77863,-63.19307],[-17.77881,-63.19311],
+ [-17.77886,-63.19291],[-17.77896,-63.19293],[-17.779015,-63.192945]
+];
+// Aproximación gráfica desde Av. San Martín por la fachada lateral de Hábitat.
+const habitatAccess:LatLng[]=[[-17.77026,-63.19208],[-17.77013,-63.19220],[-17.76988,-63.19196]];
+export function isHabitat(office:Office){return String(office.properties.facultad)==='Facultad de Ciencias del Hábitat, Diseño y Arte'}
+export function isJuridicas(office:Office){return String(office.properties.facultad)==='Facultad de Ciencias Jurídicas, Políticas, Sociales y Relaciones Internacionales'}
 export function isFicct(office:Office){return String(office.properties.facultad)==='Facultad de Ingeniería en Ciencias de la Computación y Telecomunicaciones'}
 export function isContables(office:Office){return String(office.properties.facultad)==='Facultad de Ciencias Contables, Auditoría, Sistemas de Control de Gestión y Finanzas'}
 export function officeRouteDestination(office:Office):LatLng|null{
  if(!office.geometry)return null;
+ if(isHabitat(office))return String(office.properties.tipo)==='VICEDECANATURA'?[-17.769930,-63.191898]:[-17.769900,-63.191859];
+ if(isJuridicas(office))return [...juridicasAccess.at(-1)!];
  if(isContables(office))return [...contablesAccess.at(-1)!];
  return isFicct(office)?[...ficctEntrance]:[office.geometry.coordinates[1],office.geometry.coordinates[0]];
 }
@@ -29,14 +40,15 @@ function distanceKm(a:LatLng,b:LatLng){
 export async function walkingRouteToOffice(origin:LatLng,office:Office):Promise<WalkingRoute>{
  const destination=officeRouteDestination(office);
  if(!destination)throw Error('La oficina no tiene ubicación registrada');
- if(isContables(office)){
-  const route=await walkingRoute(origin,contablesAccess[0]);
+ if(isContables(office)||isJuridicas(office)||isHabitat(office)){
+  const juridicas=isJuridicas(office),habitat=isHabitat(office),access=habitat?[...habitatAccess,destination]:juridicas?juridicasAccess:contablesAccess;
+  const route=await walkingRoute(origin,access[0]);
   let last=route.points.at(-1)!,extra=0;
-  if(distanceKm(last,contablesAccess[0])>.05)throw Error('La ruta no alcanzó la vía al norte de Ciencias Contables. Elegí otro inicio e intentá de nuevo.');
-  for(const point of contablesAccess){extra+=distanceKm(last,point);last=point}
-  return {...route,points:[...route.points,...contablesAccess.map(point=>[...point] as LatLng)],distanceKm:route.distanceKm+extra,
+  if(!last||distanceKm(last,access[0])>.05)throw Error(habitat?'La ruta no alcanzó el acceso de Hábitat desde Av. San Martín. Elegí otro inicio e intentá de nuevo.':juridicas?'La ruta no alcanzó el acceso de Jurídicas desde el segundo anillo. Elegí otro inicio e intentá de nuevo.':'La ruta no alcanzó la vía al norte de Ciencias Contables. Elegí otro inicio e intentá de nuevo.');
+  for(const point of access){extra+=distanceKm(last,point);last=point}
+  return {...route,points:[...route.points,...access.map(point=>[...point] as LatLng)],distanceKm:route.distanceKm+extra,
    durationMinutes:Math.max(1,Math.round(route.durationMinutes+extra/4.8*60)),
-   instructions:[...route.instructions,'Desde la vía al norte del módulo 213, seguí el acceso con giros señalado hacia Ciencias Contables. Tramo final aproximado según el dibujo del usuario.']};
+   instructions:[...route.instructions,habitat?'Desde Av. San Martín, rodeá el extremo del edificio y seguí por la fachada opuesta a Manuel Güemes hasta la puerta de la oficina en PB. Acceso aproximado según el croquis, pendiente de verificación.':juridicas?'Desde el segundo anillo, seguí el acceso con giros señalado al bloque de Jurídicas. Decanatura y vicedecanatura están en planta baja; tramo final aproximado según el croquis.':'Desde la vía al norte del módulo 213, seguí el acceso con giros señalado hacia Ciencias Contables. Tramo final aproximado según el dibujo del usuario.']};
  }
  if(!isFicct(office))return walkingRoute(origin,destination);
  const route=await walkingRoute(origin,ficctApproach);

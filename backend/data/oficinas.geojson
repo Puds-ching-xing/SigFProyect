@@ -261,7 +261,7 @@
         "fecha_consulta": "2026-12-02",
         "etiqueta_mapa": "6RH5+X58 UAGRM Facultad de Ciencias del Hábitat, Diseño y Arte, Santa Cruz de la Sierra",
         "nivel_geografico": "referencia_facultad",
-        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada. Según las capturas y confirmación del usuario del 4 de diciembre de 2026, ambas oficinas están en planta baja, con entrada lateral; posiciones relativas ilustrativas, sin coordenadas de puerta verificadas.",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada. Según las capturas y confirmación del usuario del 4 de diciembre de 2026, ambas oficinas están en planta baja, con entrada lateral; posiciones relativas ilustrativas, sin coordenadas de puerta verificadas. Última ampliación del usuario: planta baja más cuatro pisos de aulas, con pasillos y escaleras. Última corrección: oficinas en la fachada opuesta a Manuel Güemes; llegada desde Av. San Martín rodeando el extremo y avanzando por fuera hasta la puerta de cada oficina; coordenadas del tramo final interpretadas gráficamente, pendientes de verificación.",
         "fecha_georreferenciacion": "2026-12-02",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina"
@@ -299,7 +299,7 @@
         "fecha_consulta": "2026-12-02",
         "etiqueta_mapa": "6RH5+X58 UAGRM Facultad de Ciencias del Hábitat, Diseño y Arte, Santa Cruz de la Sierra",
         "nivel_geografico": "referencia_facultad",
-        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada. Según las capturas y confirmación del usuario del 4 de diciembre de 2026, ambas oficinas están en planta baja, con entrada lateral; posiciones relativas ilustrativas, sin coordenadas de puerta verificadas.",
+        "nota_ubicacion": "Marcador de la facultad publicado en su web institucional. La oficina concreta no está georreferenciada. Según las capturas y confirmación del usuario del 4 de diciembre de 2026, ambas oficinas están en planta baja, con entrada lateral; posiciones relativas ilustrativas, sin coordenadas de puerta verificadas. Última ampliación del usuario: planta baja más cuatro pisos de aulas, con pasillos y escaleras. Última corrección: oficinas en la fachada opuesta a Manuel Güemes; llegada desde Av. San Martín rodeando el extremo y avanzando por fuera hasta la puerta de cada oficina; coordenadas del tramo final interpretadas gráficamente, pendientes de verificación.",
         "fecha_georreferenciacion": "2026-12-02",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina"
@@ -310,8 +310,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.196821,
-          -17.774433
+          -63.196488864909,
+          -17.774763237197675
         ]
       },
       "properties": {
@@ -320,25 +320,25 @@
         "tipo": "DECANATURA",
         "responsable_publicado": "Mariela Castro Suárez",
         "direccion_referencia": "Av. Busch; Ciudad Universitaria",
-        "modulo_referencia": "262",
+        "modulo_referencia": "254",
         "piso": "0 (planta baja, según croquis aportado por el usuario)",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "",
         "correo_referencia": "f_humanidades@uagrm.edu.bo",
-        "latitud": -17.774433,
-        "longitud": -63.196821,
+        "latitud": -17.774763237197675,
+        "longitud": -63.196488864909,
         "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "precision": "Centro publicado del módulo 254; edificio asignado por la última captura del usuario, no puerta exacta de oficina.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fh",
         "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774433,-63.196821",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774763237197675,-63.196488864909",
         "localidad": "Santa Cruz de la Sierra",
         "nota_fuente": "El membrete del Decanato en un convenio de 2015 indica módulo 254, planta baja. El marcador corresponde a una referencia facultativa; falta confirmar la sede actual del Decanato.",
         "fecha_consulta": "2026-12-02",
-        "etiqueta_mapa": "Módulo 262 - Fac. Humanidades",
+        "etiqueta_mapa": "Módulo 254 - Fac. Humanidades",
         "nivel_geografico": "modulo_institucional",
-        "nota_ubicacion": "El membrete del Decanato en un convenio de 2015 indica módulo 254, planta baja. El marcador corresponde a una referencia facultativa; falta confirmar la sede actual del Decanato. Croquis de PB aportado por el usuario: acceso por escaleras a la izquierda, decanato a la izquierda y vicedecanato a la derecha del bloque horizontal, con el curichi como contexto. Distribución aproximada.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "nota_ubicacion": "Última captura del usuario: oficinas en planta baja del bloque horizontal del módulo 254 junto al curichi; sustituye la referencia anterior al módulo 262. Bloque principal de PB + pisos 1 y 2, escaleras alrededor de un pilar y puente-pasillo hacia el bloque vertical. Decanatura y vicedecanatura en la fila posterior con puertas de vidrio. Posiciones interiores aproximadas, pendientes de cotejo en sitio.",
+        "fecha_georreferenciacion": "2026-12-04",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina",
         "fuente_oficina": "https://files.uagrm.edu.bo/entidad/122/file/16_-BRASIL_26-10-15_BRASIL_Conv__M__Coop__Fort__A__Nac__Int__U_F_M_G_-_U_A_G_R_M_compressed_compressed_compressed.pdf#page=2"
@@ -349,8 +349,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.196821,
-          -17.774433
+          -63.196488864909,
+          -17.774763237197675
         ]
       },
       "properties": {
@@ -359,25 +359,25 @@
         "tipo": "VICEDECANATURA",
         "responsable_publicado": "Roger Quiróz Rojas",
         "direccion_referencia": "Av. Busch; Ciudad Universitaria",
-        "modulo_referencia": "262",
+        "modulo_referencia": "254",
         "piso": "0 (planta baja, según croquis aportado por el usuario)",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "",
         "correo_referencia": "f_humanidades@uagrm.edu.bo",
-        "latitud": -17.774433,
-        "longitud": -63.196821,
+        "latitud": -17.774763237197675,
+        "longitud": -63.196488864909,
         "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "precision": "Centro publicado del módulo 254; edificio asignado por la última captura del usuario, no puerta exacta de oficina.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fh",
         "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774433,-63.196821",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.774763237197675,-63.196488864909",
         "localidad": "Santa Cruz de la Sierra",
         "nota_fuente": "Bienestar Social menciona el Vicedecanato frente a su oficina del módulo 253, planta baja. Referencia indirecta pendiente de corroboración; el marcador corresponde a la facultad.",
         "fecha_consulta": "2026-12-02",
-        "etiqueta_mapa": "Módulo 262 - Fac. Humanidades",
+        "etiqueta_mapa": "Módulo 254 - Fac. Humanidades",
         "nivel_geografico": "modulo_institucional",
-        "nota_ubicacion": "Bienestar Social menciona el Vicedecanato frente a su oficina del módulo 253, planta baja. Referencia indirecta pendiente de corroboración; el marcador corresponde a la facultad. Croquis de PB aportado por el usuario: acceso por escaleras a la izquierda, decanato a la izquierda y vicedecanato a la derecha del bloque horizontal, con el curichi como contexto. Distribución aproximada.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "nota_ubicacion": "Última captura del usuario: oficinas en planta baja del bloque horizontal del módulo 254 junto al curichi; sustituye la referencia anterior al módulo 262. Bloque principal de PB + pisos 1 y 2, escaleras alrededor de un pilar y puente-pasillo hacia el bloque vertical. Decanatura y vicedecanatura en la fila posterior con puertas de vidrio. Posiciones interiores aproximadas, pendientes de cotejo en sitio.",
+        "fecha_georreferenciacion": "2026-12-04",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina",
         "fuente_oficina": "https://www.govserv.org/XX/Unknown/103324332215866/Bienestar-Social-Estudiantil-Humanidades-UAGRM"
@@ -489,7 +489,7 @@
         "responsable_publicado": "Juan Marcos Sánchez Kordes",
         "direccion_referencia": "Pendiente de confirmar",
         "modulo_referencia": "185",
-        "piso": "",
+        "piso": "0 (planta baja, según croquis del usuario; verificar en sitio)",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "",
         "correo_referencia": "",
@@ -505,7 +505,7 @@
         "fecha_consulta": "2026-12-02",
         "etiqueta_mapa": "6RC4+8R6 Facultad Ciencias Juridicas Carrera de Derecho Modulo, Campus Universitario UAGRM, Santa Cruz de la Sierra",
         "nivel_geografico": "referencia_facultad",
-        "nota_ubicacion": "Contacto oficial: módulo 185. Marcador coincide con ese sector; puerta de oficina pendiente. Croquis aportado: edificio en L, entrada en extremo superior del pasillo; decanatura, Dirección de Carrera de Derecho y vicedecanatura en ese orden. Número de piso no especificado.",
+        "nota_ubicacion": "Contacto oficial: módulo 185. Marcador coincide con ese sector; puerta de oficina pendiente. Croquis aportado: edificio en L, entrada en extremo superior del pasillo; decanatura, Dirección de Carrera de Derecho y vicedecanatura en ese orden. Número de piso no especificado. Último croquis: bloque principal de PB más pisos 1, 2 y 3; ambas oficinas en PB, puertas de vidrio. Entrada desde el segundo anillo interpretada gráficamente, sin coordenada de puerta medida.",
         "fecha_georreferenciacion": "2026-12-02",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina"
@@ -527,7 +527,7 @@
         "responsable_publicado": "Adolfo Guerrero Encina",
         "direccion_referencia": "Pendiente de confirmar",
         "modulo_referencia": "185",
-        "piso": "",
+        "piso": "0 (planta baja, según croquis del usuario; verificar en sitio)",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "",
         "correo_referencia": "",
@@ -543,7 +543,7 @@
         "fecha_consulta": "2026-12-02",
         "etiqueta_mapa": "6RC4+8R6 Facultad Ciencias Juridicas Carrera de Derecho Modulo, Campus Universitario UAGRM, Santa Cruz de la Sierra",
         "nivel_geografico": "referencia_facultad",
-        "nota_ubicacion": "Contacto oficial: módulo 185. Marcador coincide con ese sector; puerta de oficina pendiente. Croquis aportado: edificio en L, entrada en extremo superior del pasillo; decanatura, Dirección de Carrera de Derecho y vicedecanatura en ese orden. Número de piso no especificado.",
+        "nota_ubicacion": "Contacto oficial: módulo 185. Marcador coincide con ese sector; puerta de oficina pendiente. Croquis aportado: edificio en L, entrada en extremo superior del pasillo; decanatura, Dirección de Carrera de Derecho y vicedecanatura en ese orden. Número de piso no especificado. Último croquis: bloque principal de PB más pisos 1, 2 y 3; ambas oficinas en PB, puertas de vidrio. Entrada desde el segundo anillo interpretada gráficamente, sin coordenada de puerta medida.",
         "fecha_georreferenciacion": "2026-12-02",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina"
@@ -565,7 +565,7 @@
         "responsable_publicado": "Ricardo Terrazas Soto",
         "direccion_referencia": "Pendiente de confirmar",
         "modulo_referencia": "244",
-        "piso": "",
+        "piso": "1 (primer piso, según indicación del usuario; verificar en sitio)",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "",
         "correo_referencia": "",
@@ -581,7 +581,7 @@
         "fecha_consulta": "2026-12-02",
         "etiqueta_mapa": "Módulo 244 - Oficinas Tecnología-Económicas",
         "nivel_geografico": "modulo_institucional",
-        "nota_ubicacion": "U-Digital identifica oficinas Tecnología–Económicas en 244 y un convenio institucional de 2022 menciona decanato en 244. El marcador general Google apunta al 255. Confirmar oficina actual.",
+        "nota_ubicacion": "U-Digital identifica oficinas Tecnología–Económicas en 244 y un convenio institucional de 2022 menciona decanato en 244. El marcador general Google apunta al 255. Confirmar oficina actual. Última captura del usuario: decanatura de Económicas en el lado derecho/opuesto a Tecnología, en el mismo primer piso del módulo compartido.",
         "fecha_georreferenciacion": "2026-12-02",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina"
@@ -592,8 +592,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.19659799155795,
-          -17.776162037955586
+          -63.196333294210575,
+          -17.776792478205667
         ]
       },
       "properties": {
@@ -602,28 +602,29 @@
         "tipo": "VICEDECANATURA",
         "responsable_publicado": "Carlos Martínez Bonilla",
         "direccion_referencia": "Pendiente de confirmar",
-        "modulo_referencia": "255",
-        "piso": "",
+        "modulo_referencia": "257",
+        "piso": "0 (planta baja, según croquis del usuario; verificar en sitio)",
         "horario": "08:00–16:00 (horario de referencia; por confirmar)",
         "telefono_referencia": "",
         "correo_referencia": "",
-        "latitud": -17.776162037955586,
-        "longitud": -63.19659799155795,
+        "latitud": -17.776792478205667,
+        "longitud": -63.196333294210575,
         "estado_ubicacion": "estimado_edificio",
-        "precision": "Centro del módulo publicado por UAGRM; referencia del edificio, no puerta de oficina.",
+        "precision": "Centro del edificio señalado por el usuario en la captura; referencia de edificio, no puerta exacta.",
         "fuente": "https://www.uagrm.edu.bo/facultades/fcee",
-        "fuente_coordenada": "https://www.uagrm.edu.bo/udigital/localizacion",
-        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776162037955586,-63.19659799155795",
+        "fuente_coordenada": "https://www.openstreetmap.org/way/250729604",
+        "maps": "https://www.google.com/maps/search/?api=1&query=-17.776792478205667,-63.196333294210575",
         "localidad": "Santa Cruz de la Sierra",
         "nota_fuente": "El programa de la Semana Facultativa sitúa el Vicedecanato en el módulo 255. El punto representa el módulo; falta confirmar vigencia y puerta.",
         "fecha_consulta": "2026-12-02",
-        "etiqueta_mapa": "Módulo 255 - Fac. Cs. Económicas",
-        "nivel_geografico": "modulo_institucional",
-        "nota_ubicacion": "El programa de la Semana Facultativa sitúa el Vicedecanato en el módulo 255. El punto representa el módulo; falta confirmar vigencia y puerta.",
-        "fecha_georreferenciacion": "2026-12-02",
+        "etiqueta_mapa": "Vicedecanato de Económicas · edificio señalado por el usuario",
+        "nivel_geografico": "referencia_aportada",
+        "nota_ubicacion": "Ubicación indicada por el usuario en el edificio de techo rojo del módulo 257, junto al patio circular de Económicas. Centro del edificio como referencia, no puerta exacta. La maqueta interior se conserva.",
+        "fecha_georreferenciacion": "2026-12-04",
         "categoria_ambiente": "Administrativo",
         "tipo_ambiente": "Oficina",
-        "fuente_oficina": "https://es.scribd.com/document/581152916/PDF-Actividades-de-La-Semana-Facultativa"
+        "fuente_oficina": "https://es.scribd.com/document/581152916/PDF-Actividades-de-La-Semana-Facultativa",
+        "edificio_referencia": "OSM-W250729604"
       }
     },
     {

@@ -1,3 +1,4 @@
+import {showFacultyMarker} from './faculty-presentation';
 import {campusRoofsLayer,campusShadows,campusTreesLayer} from './campus-exteriors';
 import {courtMarkings} from './court-markings';
 import {indoorFacultyForName} from './indoor-registry';
@@ -7,7 +8,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import './view3d.css';
 import {loadLayers,loadOffices,type Office} from './api';
-import {walkingRouteToOffice,isFicct,isContables} from './office-routing';
+import {walkingRouteToOffice,isFicct,isContables,isJuridicas,isHabitat} from './office-routing';
 
 maplibregl.setWorkerUrl(workerUrl);
 const center:[number,number]=[-63.1958,-17.7757];
@@ -158,7 +159,7 @@ function officeButton(office:Office):HTMLButtonElement {
       map.flyTo({center:[lng,lat],zoom:18,pitch:60});
       const routeButton=document.createElement('button');routeButton.textContent='Ruta desde mi ubicación';
       const chooseButton=document.createElement('button');chooseButton.textContent='Elegir inicio en mapa';
-      const routeNote=isContables(office)?'Entrada de Ciencias Contables desde la vía al norte del módulo 213, con giros según el dibujo aportado. Tramo final aproximado.':isFicct(office)?'Llegada al frente de FICCT. El último tramo al acceso es una referencia indicada, pendiente de verificar en sitio.':'La ruta termina en la referencia de la facultad, no en la puerta exacta.';
+      const routeNote=isHabitat(office)?'Hábitat: llegada exterior desde Av. San Martín por la fachada opuesta a Manuel Güemes, hasta la oficina en PB. Acceso aproximado según el croquis.':isJuridicas(office)?'Acceso de Jurídicas desde el segundo anillo siguiendo el croquis. Oficinas en planta baja; tramo final aproximado.':isContables(office)?'Entrada de Ciencias Contables desde la vía al norte del módulo 213, con giros según el dibujo aportado. Tramo final aproximado.':isFicct(office)?'Llegada al frente de FICCT. El último tramo al acceso es una referencia indicada, pendiente de verificar en sitio.':'La ruta termina en la referencia de la facultad, no en la puerta exacta.';
       const routeStatus=text('p',routeNote);
       const steps=document.createElement('ol');steps.className='route-steps';
       info.append(routeButton,chooseButton,routeStatus,steps);
@@ -225,7 +226,7 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
   const officesByModule=new Map<string,Office[]>();
   for(const office of offices){
     const key=String(office.properties.modulo_referencia||'');
-    if(key)officesByModule.set(key,[...(officesByModule.get(key)||[]),office]);
+    if(key&&showFacultyMarker(office.properties.facultad))officesByModule.set(key,[...(officesByModule.get(key)||[]),office]);
   }
   const features=buildings.features.map(feature=>{
     const p=feature.properties||{};
@@ -233,7 +234,7 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     const measured=Number(p.height);
     const levels=Number(p['building:levels']);
     const contablesBuilding=String(p.modulo)==='213';
-    const height=contablesBuilding?6.6:Number.isFinite(measured)&&measured>0?measured:Number.isFinite(levels)&&levels>0?levels*3:9;
+    const height=String(p.osm_id)==='250729604'?10.8:String(p.modulo)==='228'?9.9:String(p.modulo)==='272'?13.2:String(p.osm_id)==='411738470'?16.5:String(p.modulo)==='254'||['250729557','250729563'].includes(String(p.osm_id))?9.9:String(p.modulo)==='185'?13.2:String(p.osm_id)==='310183831'?6.6:contablesBuilding?6.6:Number.isFinite(measured)&&measured>0?measured:Number.isFinite(levels)&&levels>0?levels*3:9;
     const roof=String(p['roof:colour']||p['roof:color']||'').trim();
     const id=String(p.osm_id||p.codigo||'0');
     const grayBuilding=id==='576077708';
@@ -346,21 +347,27 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
   map.addSource('sig-modules',{type:'geojson',data:{type:'FeatureCollection',features:highlighted}});
   map.addLayer({id:'sig-module-target',type:'fill',source:'sig-modules',paint:{'fill-color':'#3778c3','fill-opacity':0.22}});
   map.addLayer({id:'sig-module-outline',type:'line',source:'sig-modules',paint:{'line-color':'#78aef3','line-width':2.5}});
+  const officeBuildings=buildings.features.filter(feature=>offices.some(office=>String(office.properties.edificio_referencia||'')===String(feature.properties?.codigo)));
+  map.addSource('sig-office-buildings',{type:'geojson',data:{type:'FeatureCollection',features:officeBuildings}});
+  map.addLayer({id:'sig-office-building-target',type:'fill',source:'sig-office-buildings',paint:{'fill-color':'#3778c3','fill-opacity':.22}});
+  map.addLayer({id:'sig-office-building-outline',type:'line',source:'sig-office-buildings',paint:{'line-color':'#78aef3','line-width':2.5}});
   const facultyPoints=new Map<string,GeoJSON.Feature>();
   for(const office of offices){
     const faculty=String(office.properties.facultad||'');
-    if(!office.geometry||facultyPoints.has(faculty))continue;
+    const independentVice=faculty==='Facultad de Ciencias Económicas y Empresariales'&&String(office.properties.tipo)==='VICEDECANATURA';
+    const key=independentVice?faculty+':VICE':faculty;
+    if(!office.geometry||facultyPoints.has(key)||!showFacultyMarker(faculty))continue;
     const short=faculty.replace(/^Facultad (de |Integral )?/i,'').replace(/^Ciencias /i,'Cs. ');
-    facultyPoints.set(faculty,{type:'Feature',geometry:office.geometry,properties:{nombre:short,facultad:faculty}});
+    facultyPoints.set(key,{type:'Feature',geometry:office.geometry,properties:{nombre:independentVice?'Vicedecanato · '+short:short,facultad:faculty,codigo_oficina:independentVice?String(office.properties.codigo_provisional):''}});
   }
   let pinIndex=0;
-  for(const [faculty,feature] of facultyPoints){const icon=`sig-pin-${pinIndex++}`;map.addImage(icon,await pinImage(faculty),{pixelRatio:2});feature.properties!.pin_icon=icon}
+  for(const feature of facultyPoints.values()){const icon=`sig-pin-${pinIndex++}`;map.addImage(icon,await pinImage(String(feature.properties!.facultad)),{pixelRatio:2});feature.properties!.pin_icon=icon}
   map.addSource('sig-faculties',{type:'geojson',data:{type:'FeatureCollection',features:[...facultyPoints.values()]}});
   map.addLayer({id:'sig-faculty-points',type:'circle',source:'sig-faculties',minzoom:14,paint:{'circle-radius':5,'circle-color':'#1f559c','circle-stroke-color':'#ffffff','circle-stroke-width':2}});
   map.addLayer({id:'sig-faculty-pins',type:'symbol',source:'sig-faculties',minzoom:14,layout:{'icon-image':['get','pin_icon'],'icon-anchor':'bottom','icon-offset':[0,0],'icon-allow-overlap':true,'icon-ignore-placement':true}});
   map.addLayer({id:'sig-faculty-labels',type:'symbol',source:'sig-faculties',minzoom:14,layout:{'text-field':['get','nombre'],'text-size':13,'text-font':['Open Sans Bold'],'text-max-width':12,'text-anchor':'bottom','text-offset':[0,-3.6],'text-allow-overlap':false},paint:{'text-color':'#ffffff','text-halo-color':'#143353','text-halo-width':2.3}});
   layerControl('Edificios 3D',features.length,'#c3aa91',['sig-buildings-3d','sig-building-roofs','sig-roof-details','sig-building-shadows',...(module244.length?['sig-institutional-building-3d','sig-institutional-roof']:[])]);
-  layerControl('Facultades y oficinas',facultyPoints.size,'#3778c3',['sig-module-target','sig-module-outline','sig-faculty-points','sig-faculty-pins','sig-faculty-labels']);
+  layerControl('Facultades y oficinas',facultyPoints.size,'#3778c3',['sig-module-target','sig-module-outline','sig-office-building-target','sig-office-building-outline','sig-faculty-points','sig-faculty-pins','sig-faculty-labels']);
   const fireIcon=new Image(32,32);fireIcon.src='/extintor.svg';await fireIcon.decode();
   map.addImage('extintor',fireIcon);
   const firePoints=await fetch('/extintores.geojson').then(response=>response.json());
@@ -390,7 +397,7 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     if(matching[0])info.append(buildingPreview(matching[0]));
     for(const office of matching)info.append(officeButton(office));
   }
-  map.on('click','sig-faculty-pins',event=>{const faculty=String(event.features?.[0]?.properties?.facultad||'');if(faculty)showFaculty(faculty,offices.filter(office=>String(office.properties.facultad)===faculty))});
+  map.on('click','sig-faculty-pins',event=>{const p=event.features?.[0]?.properties;const faculty=String(p?.facultad||''),code=String(p?.codigo_oficina||'');if(faculty)showFaculty(faculty,offices.filter(office=>String(office.properties.facultad)===faculty&&(!code||String(office.properties.codigo_provisional)===code)))});
   map.on('mouseenter','sig-faculty-pins',()=>map.getCanvas().style.cursor='pointer');
   map.on('mouseleave','sig-faculty-pins',()=>map.getCanvas().style.cursor='');
   map.on('click','sig-module-target',event=>{
@@ -398,6 +405,9 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     const matching=officesByModule.get(module)||[];
     if(matching.length)showFaculty(String(matching[0].properties.facultad),matching,module);
   });
+  map.on('click','sig-office-building-target',event=>{const code=String(event.features?.[0]?.properties?.codigo||'');const matching=offices.filter(o=>String(o.properties.edificio_referencia||'')===code);if(matching.length)showFaculty(String(matching[0].properties.facultad),matching)});
+  map.on('mouseenter','sig-office-building-target',()=>map.getCanvas().style.cursor='pointer');
+  map.on('mouseleave','sig-office-building-target',()=>map.getCanvas().style.cursor='');
   map.on('mouseenter','sig-module-target',()=>map.getCanvas().style.cursor='pointer');
   map.on('mouseleave','sig-module-target',()=>map.getCanvas().style.cursor='');
   layerList.parentElement?.classList.add('layers-ready');
