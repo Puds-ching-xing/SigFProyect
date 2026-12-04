@@ -1,3 +1,5 @@
+import {campusRoofsLayer,campusShadows,campusTreesLayer} from './campus-exteriors';
+import {courtMarkings} from './court-markings';
 import {indoorFacultyForName} from './indoor-registry';
 import {pathStyle} from './path-style';
 import * as maplibregl from 'maplibre-gl';
@@ -140,30 +142,6 @@ function addFacadePatterns(){
     map.addImage('facade-'+index,context.getImageData(0,0,64,64));
   });
 }
-function courtMarkings(spaces:GeoJSON.FeatureCollection):GeoJSON.Feature[]{
-  const lines:GeoJSON.Feature[]=[];
-  for(const feature of spaces.features){
-    if(feature.properties?.tipo!=='cancha'||feature.geometry?.type!=='Polygon')continue;
-    const ring=feature.geometry.coordinates[0];
-    if(ring.length!==5)continue;
-    const [a,b,c,d]=ring;
-    const midpoint=(p:number[],q:number[])=>[(p[0]+q[0])/2,(p[1]+q[1])/2];
-    const length=(p:number[],q:number[])=>Math.hypot((q[0]-p[0])*106000,(q[1]-p[1])*111000);
-    const first=length(a,b)>=length(b,c);
-    const start=first?midpoint(a,b):midpoint(b,c);
-    const end=first?midpoint(c,d):midpoint(d,a);
-    lines.push({type:'Feature',properties:{},geometry:{type:'LineString',coordinates:[start,end]}});
-    const center=midpoint(start,end);
-    const axis1=[(b[0]-a[0])*0.08,(b[1]-a[1])*0.08];
-    const axis2=[(d[0]-a[0])*0.08,(d[1]-a[1])*0.08];
-    const circle=Array.from({length:25},(_,i)=>{
-      const angle=2*Math.PI*i/24;
-      return [center[0]+axis1[0]*Math.cos(angle)+axis2[0]*Math.sin(angle),center[1]+axis1[1]*Math.cos(angle)+axis2[1]*Math.sin(angle)];
-    });
-    lines.push({type:'Feature',properties:{},geometry:{type:'LineString',coordinates:circle}});
-  }
-  return lines;
-}
 function officeButton(office:Office):HTMLButtonElement {
   const button=document.createElement('button');
   button.textContent=office.properties.tipo==='DECANATURA'?'Decanatura':'Vicedecanatura';
@@ -261,9 +239,12 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     const grayBuilding=id==='576077708';
     const photoInspired=buildingName.includes('computación y telecomunicaciones')?5:buildingName.includes('veterinaria')?5:buildingName.includes('ciencias exactas')?6:buildingName.includes('humanidades')?7:buildingName.includes('contaduría')?7:buildingName.includes('salud humana')?5:buildingName.includes('jurídicas')?5:-1;
     const index=contablesBuilding?7:photoInspired>=0?photoInspired:[...id].reduce((sum,char)=>sum+char.charCodeAt(0),0)%facadeColors.length;
-    const color=grayBuilding?'#a0a6aa':/^#[0-9a-f]{6}$/i.test(roof)?roof:buildingName.includes('computación y telecomunicaciones')?'#bd8580':buildingName.includes('ciencias exactas')?'#bd8267':facadeColors[index];
+    const roofShape=String(p['roof:shape']||'flat');
+    const color=grayBuilding?'#a0a6aa':/^#[0-9a-f]{6}$/i.test(roof)?roof:String(p.modulo)==='236'||buildingName.includes('computación y telecomunicaciones')?'#bd7761':roofShape==='gabled'||roofShape.includes('hipped')?['#b8755c','#bc8069','#b5b8b2'][index%3]:roofShape==='curved'?'#bdc4c5':'#c8c6b9';
     return {...feature,properties:{...p,altura_visual_m:height,color_visual:color,patron_visual:grayBuilding?'building-gray':'facade-'+index}};
   });
+  map.addSource('sig-building-shadows',{type:'geojson',data:campusShadows(features)});
+  map.addLayer({id:'sig-building-shadows',type:'fill',source:'sig-building-shadows',paint:{'fill-color':'#233a31','fill-opacity':.19,'fill-antialias':true}});
   map.addSource('sig-buildings',{type:'geojson',data:{type:'FeatureCollection',features}});
   map.addLayer({id:'sig-buildings-3d',type:'fill-extrusion',source:'sig-buildings',paint:{
     'fill-extrusion-pattern':['get','patron_visual'],
@@ -293,6 +274,8 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
       'fill-extrusion-opacity':0.98
     }});
   }
+  const exteriorFeatures=[...features,...module244.map(feature=>({...feature,properties:{...feature.properties,altura_visual_m:9,color_visual:'#b9bdb6'}}))];
+  map.addLayer(campusRoofsLayer(exteriorFeatures));
   if(paths){
     map.addSource('sig-paths',{type:'geojson',data:{type:'FeatureCollection',features:paths.features}});
     for (const group of [
@@ -309,9 +292,9 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     }
   }
   map.addSource('sig-spaces',{type:'geojson',data:spaces});
-  map.addLayer({id:'sig-sports',type:'fill',source:'sig-spaces',filter:['==',['get','tipo'],'cancha'],paint:{'fill-color':'#37a963','fill-opacity':0.9,'fill-outline-color':'#e4f7d7'}});
+  map.addLayer({id:'sig-sports',type:'fill',source:'sig-spaces',filter:['==',['get','tipo'],'cancha'],paint:{'fill-color':['case',['==',['get','superficie'],'cemento'],'#969fa3','#37a963'],'fill-opacity':1,'fill-outline-color':'#e4ece5'}});
   map.addSource('sig-court-lines',{type:'geojson',data:{type:'FeatureCollection',features:courtMarkings(spaces)}});
-  map.addLayer({id:'sig-court-lines',type:'line',source:'sig-court-lines',paint:{'line-color':'#f8fff1','line-width':2,'line-opacity':1}});
+  map.addLayer({id:'sig-court-lines',type:'line',source:'sig-court-lines',paint:{'line-color':'#f8fff1','line-width':['interpolate',['linear'],['zoom'],15,0.6,18,1.5,21,2.5],'line-opacity':1}});
   map.addLayer({id:'sig-water',type:'fill',source:'sig-spaces',filter:['==',['get','tipo'],'agua'],paint:{'fill-color':'#46bdd6','fill-opacity':0.95,'fill-outline-color':'#d1f6f9'}});
   const crocodile=await new Promise<HTMLImageElement>((resolve,reject)=>{
     const image=new Image();image.onload=()=>resolve(image);image.onerror=()=>reject(Error('No se pudo cargar el detalle del lago'));image.src='/easter-eggs/cocodrilo.webp';
@@ -326,7 +309,8 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     map.addLayer({id:'sig-gardens-fill',type:'fill',source:'sig-gardens',paint:{'fill-color':'#6cae55','fill-opacity':0.62,'fill-outline-color':'#d9f1c8'}});
     map.addLayer({id:'sig-gardens-outline',type:'line',source:'sig-gardens',paint:{'line-color':'#326b34','line-width':1.2}});
     map.addLayer({id:'sig-garden-points',type:'circle',source:'sig-gardens',filter:['==',['geometry-type'],'Point'],paint:{'circle-radius':7,'circle-color':'#e6f5d9','circle-stroke-color':'#39723a','circle-stroke-width':2.5}});
-    layerControl('Jardines y jardineras',gardens.features.length,'#6cae55',['sig-gardens-fill','sig-gardens-outline','sig-garden-points']);
+    map.addLayer(campusTreesLayer(gardens.features,exteriorFeatures,spaces.features,paths?.features||[]));
+    layerControl('Jardines y jardineras',gardens.features.length,'#6cae55',['sig-gardens-fill','sig-gardens-outline','sig-garden-points','sig-campus-trees']);
     for(const id of ['sig-gardens-fill','sig-garden-points'])map.on('click',id,event=>{const feature=event.features?.[0];if(feature)new maplibregl.Popup().setLngLat(event.lngLat).setHTML(`<b>${String(feature.properties?.nombre||'Área verde')}</b><p>${String(feature.properties?.alcance||feature.properties?.precision||'Uso y límites sujetos a verificación de campo.')}</p>`).addTo(map)});
   }
   if(sites){
@@ -375,7 +359,7 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
   map.addLayer({id:'sig-faculty-points',type:'circle',source:'sig-faculties',minzoom:14,paint:{'circle-radius':5,'circle-color':'#1f559c','circle-stroke-color':'#ffffff','circle-stroke-width':2}});
   map.addLayer({id:'sig-faculty-pins',type:'symbol',source:'sig-faculties',minzoom:14,layout:{'icon-image':['get','pin_icon'],'icon-anchor':'bottom','icon-offset':[0,0],'icon-allow-overlap':true,'icon-ignore-placement':true}});
   map.addLayer({id:'sig-faculty-labels',type:'symbol',source:'sig-faculties',minzoom:14,layout:{'text-field':['get','nombre'],'text-size':13,'text-font':['Open Sans Bold'],'text-max-width':12,'text-anchor':'bottom','text-offset':[0,-3.6],'text-allow-overlap':false},paint:{'text-color':'#ffffff','text-halo-color':'#143353','text-halo-width':2.3}});
-  layerControl('Edificios 3D',features.length,'#c3aa91',['sig-buildings-3d','sig-building-roofs',...(module244.length?['sig-institutional-building-3d','sig-institutional-roof']:[])]);
+  layerControl('Edificios 3D',features.length,'#c3aa91',['sig-buildings-3d','sig-building-roofs','sig-roof-details','sig-building-shadows',...(module244.length?['sig-institutional-building-3d','sig-institutional-roof']:[])]);
   layerControl('Facultades y oficinas',facultyPoints.size,'#3778c3',['sig-module-target','sig-module-outline','sig-faculty-points','sig-faculty-pins','sig-faculty-labels']);
   const fireIcon=new Image(32,32);fireIcon.src='/extintor.svg';await fireIcon.decode();
   map.addImage('extintor',fireIcon);
