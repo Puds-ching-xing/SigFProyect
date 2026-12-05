@@ -3,6 +3,7 @@ import {pathStyle} from './path-style';
 import {addExplorerControls} from './explorer-controls';
 import {navigationPanel} from './navigation';
 import {openEditor} from './editor';
+import {setupMapPrint} from './print-map';
 import {initAuth,isEditor} from './auth';
 import {addFavoriteAction,filteringFavorites,initFavorites,isFavorite,syncFavorites} from './favorites';
 import {filterOffices} from './filters';import {downloadOffices} from './export';import {renderTable} from './table';
@@ -128,7 +129,7 @@ function infrastructureStyle(name:string){
  if(name==='sedes')return {color:'#3c895d',weight:2,fillOpacity:0,dashArray:'5,5'};
  return {color:'#6b8595',weight:1.5,fillOpacity:.13};
 }
-document.querySelector('#print')!.addEventListener('click',()=>window.print());
+setupMapPrint(map,()=>({offices:visible,layers:Array.from(document.querySelectorAll<HTMLInputElement>('#infrastructure label input:checked')).map(input=>input.parentElement?.textContent?.trim()||'').filter(Boolean)}));
 document.querySelector('#extent')!.addEventListener('click',()=>{const coords=visible.filter(o=>o.geometry).map(o=>{const [lng,lat]=o.geometry!.coordinates;return L.latLng(lat,lng)});if(coords.length)map.fitBounds(L.latLngBounds(coords),{padding:[30,30],maxZoom:16});else showNotice('Los registros filtrados todavía no tienen coordenadas.')});
 Promise.all([loadOffices(),loadConfig()]).then(([data,settings])=>{offices=data;config=settings;populateLocalities();render()}).catch(()=>{document.querySelector('#status')!.textContent='No se pudo conectar con la API. Comprueba que el backend esté iniciado y vuelve a cargar.'});
 initFavorites(render);

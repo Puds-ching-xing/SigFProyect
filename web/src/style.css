@@ -246,6 +246,25 @@ dialog.street-view-panel{padding:0;width:min(1040px,96vw);max-width:96vw;max-hei
 @keyframes auth-enter{from{opacity:.5;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media (max-width:640px){.auth-login-layout{grid-template-columns:1fr}.auth-login-visual{min-height:145px;padding:20px;background-position:center 38%}.auth-login-visual-copy strong{font-size:20px}.auth-dialog--login .auth-login-form{padding:25px;gap:12px}}
 @media (prefers-reduced-motion:reduce){.auth-dialog--login[open],.auth-dialog--login[open]::backdrop,.auth-dialog--login.auth-closing,.auth-dialog--login.auth-closing::backdrop,.auth-dialog--login[open] .auth-login-form{animation:none}.auth-login-actions .auth-login-submit{transition:none}}
+.print-map-title,.print-map-summary,.print-map-footer{display:none}
+.map-print-dialog{width:min(92vw,480px);border:0;border-radius:14px;padding:26px;background:#fff;color:#17365d;box-shadow:0 20px 55px #071a3659}
+.map-print-dialog::backdrop{background:#071a3699;backdrop-filter:blur(3px)}
+.map-print-dialog h2{margin:0 0 10px;font-size:23px}.map-print-dialog p{margin:0 0 14px;line-height:1.5}
+.map-print-dialog__details{padding:13px 15px;margin:18px 0;border:1px solid #d6e4f0;border-radius:9px;background:#f5f9fd;font-size:13px}.map-print-dialog__details strong{display:block;margin-bottom:6px}.map-print-dialog__details p{margin:0;color:#536b81}
+.map-print-dialog__hint{color:#596d81;font-size:13px}.map-print-dialog__actions{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap}.map-print-dialog__actions button{min-height:40px;padding:0 14px;border:1px solid #afc4d8;border-radius:8px;background:#fff;color:#163e73;font-weight:650;cursor:pointer}.map-print-dialog__actions .map-print-dialog__primary{border-color:#163e73;background:#163e73;color:#fff}
+@page{size:A4 landscape;margin:10mm}
+@media print{
+ body.printing-map{background:#fff;color:#17365d;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body.printing-map #app>header,body.printing-map #notice,body.printing-map main>aside,body.printing-map #detail,body.printing-map #inventory,body.printing-map .atlas-layers,body.printing-map .atlas-tools,body.printing-map .leaflet-control-container,body.printing-map dialog{display:none!important}
+ body.printing-map #app{height:auto!important;min-height:0!important;overflow:visible!important}
+ body.printing-map main{display:block!important;height:auto!important;margin:0!important;padding:0!important}
+ body.printing-map .map-area{display:block!important;position:static!important;width:100%!important;height:auto!important;min-height:0!important;overflow:visible!important}
+ body.printing-map .print-map-title{display:block;font-size:18pt;font-weight:750;line-height:1.2;margin:0 0 4mm}
+ body.printing-map #map{display:block!important;width:100%!important;height:150mm!important;border:1px solid #b7c9d9;overflow:hidden!important}
+ body.printing-map .print-map-summary{display:block;margin-top:4mm;font-size:9pt;line-height:1.4}
+ body.printing-map .print-map-footer{display:block;margin-top:3mm;padding-top:2mm;border-top:1px solid #b7c9d9;font-size:8pt;color:#425b72}
+ body.printing-map .leaflet-popup,body.printing-map .leaflet-tooltip:not(.module-label){display:none!important}
+}
 .favorites-filter{display:block;width:100%;margin:10px 0 6px;padding:10px 13px;border:1px solid #cbd9e8;border-radius:9px;background:#f5f8fc;color:#173d70;text-align:left;font:700 13px/1.25 'Segoe UI',Arial,sans-serif;cursor:pointer;transition:background .18s ease,border-color .18s ease}
 .favorites-filter:hover,.favorites-filter[aria-pressed="true"]{background:#e8f1ff;border-color:#6e9aca}
 .favorites-filter[hidden]{display:none}
