@@ -24,7 +24,23 @@ const map=new maplibregl.Map({
   canvasContextAttributes:{antialias:true}
 });
 map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'bottom-right');
-const info=document.querySelector<HTMLElement>('#info3d')!;
+const infoPanel=document.querySelector<HTMLElement>('#info3d')!;
+const info=document.querySelector<HTMLElement>('#info3d-body')!;
+const backInfo=document.querySelector<HTMLButtonElement>('#back-info3d')!;
+const toggleInfo=document.querySelector<HTMLButtonElement>('#toggle-info3d')!;
+const facultySearch=document.querySelector<HTMLInputElement>('#faculty-search3d')!;
+const facultyResults=document.querySelector<HTMLElement>('#faculty-results3d')!;
+function revealInfo(){
+  infoPanel.classList.remove('is-collapsed');
+  toggleInfo.setAttribute('aria-expanded','true');toggleInfo.setAttribute('aria-label','Plegar ficha');
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    info.getAnimations().forEach(animation=>animation.cancel());
+    info.animate([{opacity:.35,transform:'translateY(9px)'},{opacity:1,transform:'translateY(0)'}],{duration:230,easing:'cubic-bezier(.16,1,.3,1)'});
+  }
+}
+function showIntro(){clearRoute();backInfo.hidden=true;infoPanel.classList.remove('is-selected');info.replaceChildren(text('h1','Encontrá una oficina'),text('p','Seleccioná un módulo azul para ver la decanatura y vicedecanatura de su facultad.'));revealInfo()}
+backInfo.onclick=showIntro;
+toggleInfo.onclick=()=>{const collapsed=infoPanel.classList.toggle('is-collapsed');toggleInfo.setAttribute('aria-expanded',String(!collapsed));toggleInfo.setAttribute('aria-label',collapsed?'Ampliar ficha':'Plegar ficha');if(!collapsed)revealInfo()};
 const status=document.querySelector<HTMLElement>('#status3d')!;
 const layerList=document.querySelector<HTMLElement>('#layer-list3d')!;
 const basemapInputs=Array.from(document.querySelectorAll<HTMLInputElement>('input[name="basemap3d"]'));
@@ -160,6 +176,7 @@ function officeButton(office:Office):HTMLButtonElement {
   button.onclick=()=>{
     clearRoute();
     info.replaceChildren(buildingPreview(office),text('h1',String(office.properties.facultad)),text('h2',button.textContent!));
+    backInfo.hidden=false;infoPanel.classList.add('is-selected');revealInfo();
     const p=office.properties;
     for(const [label,key] of [['Módulo','modulo_referencia'],['Piso','piso'],['Horario','horario'],['Responsable','responsable_publicado'],['Precisión','precision']]){
       const row=text('p',label+': '+String(p[key]||'Pendiente de confirmar'));
@@ -308,12 +325,14 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
   map.addSource('sig-court-lines',{type:'geojson',data:{type:'FeatureCollection',features:courtMarkings(spaces)}});
   map.addLayer({id:'sig-court-lines',type:'line',source:'sig-court-lines',paint:{'line-color':'#f8fff1','line-width':['interpolate',['linear'],['zoom'],15,0.6,18,1.5,21,2.5],'line-opacity':1}});
   map.addLayer({id:'sig-water',type:'fill',source:'sig-spaces',filter:['==',['get','tipo'],'agua'],paint:{'fill-color':'#46bdd6','fill-opacity':0.95,'fill-outline-color':'#d1f6f9'}});
-  const crocodile=await new Promise<HTMLImageElement>((resolve,reject)=>{
-    const image=new Image();image.onload=()=>resolve(image);image.onerror=()=>reject(Error('No se pudo cargar el detalle del lago'));image.src='/easter-eggs/cocodrilo.webp';
-  });
-  map.addImage('sig-crocodile',crocodile);
-  map.addSource('sig-lake-surprise',{type:'geojson',data:{type:'Feature',properties:{},geometry:{type:'Point',coordinates:[-63.1963313,-17.77520325]}}});
-  map.addLayer({id:'sig-lake-surprise',type:'symbol',source:'sig-lake-surprise',minzoom:17.3,layout:{'icon-image':'sig-crocodile','icon-size':['interpolate',['linear'],['zoom'],17.3,0.14,19,0.24,21,0.36],'icon-allow-overlap':true,'icon-ignore-placement':true}});
+  void (async()=>{
+    try{
+      const crocodile=await new Promise<HTMLImageElement>((resolve,reject)=>{const image=new Image();image.onload=()=>resolve(image);image.onerror=()=>reject(Error('No se pudo cargar el detalle del lago'));image.src='/easter-eggs/cocodrilo.webp'});
+      map.addImage('sig-crocodile',crocodile);
+      map.addSource('sig-lake-surprise',{type:'geojson',data:{type:'Feature',properties:{},geometry:{type:'Point',coordinates:[-63.1963313,-17.77520325]}}});
+      map.addLayer({id:'sig-lake-surprise',type:'symbol',source:'sig-lake-surprise',minzoom:17.3,layout:{'icon-image':'sig-crocodile','icon-size':['interpolate',['linear'],['zoom'],17.3,0.14,19,0.24,21,0.36],'icon-allow-overlap':true,'icon-ignore-placement':true}});
+    }catch{/* El detalle ilustrativo no impide usar el mapa. */}
+  })();
   layerControl('Canchas',spaces.features.filter((f:GeoJSON.Feature)=>f.properties?.tipo==='cancha').length,'#37a963',['sig-sports','sig-court-lines']);
   layerControl('Agua',spaces.features.filter((f:GeoJSON.Feature)=>f.properties?.tipo==='agua').length,'#46bdd6',['sig-water','sig-lake-surprise']);
   if(gardens){
@@ -371,8 +390,9 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     const short=faculty.replace(/^Facultad (de |Integral )?/i,'').replace(/^Ciencias /i,'Cs. ');
     facultyPoints.set(key,{type:'Feature',geometry:office.geometry,properties:{nombre:independentVice?'Vicedecanato · '+short:short,facultad:faculty,codigo_oficina:independentVice?String(office.properties.codigo_provisional):''}});
   }
-  let pinIndex=0;
-  for(const feature of facultyPoints.values()){const icon=`sig-pin-${pinIndex++}`;map.addImage(icon,await pinImage(String(feature.properties!.facultad)),{pixelRatio:2});feature.properties!.pin_icon=icon}
+  const pins=Array.from(facultyPoints.values());
+  const pinImages=await Promise.all(pins.map(feature=>pinImage(String(feature.properties!.facultad))));
+  pins.forEach((feature,index)=>{const icon=`sig-pin-${index}`;map.addImage(icon,pinImages[index],{pixelRatio:2});feature.properties!.pin_icon=icon});
   map.addSource('sig-faculties',{type:'geojson',data:{type:'FeatureCollection',features:[...facultyPoints.values()]}});
   map.addLayer({id:'sig-faculty-points',type:'circle',source:'sig-faculties',minzoom:14,paint:{'circle-radius':5,'circle-color':'#1f559c','circle-stroke-color':'#ffffff','circle-stroke-width':2}});
   map.addLayer({id:'sig-faculty-pins',type:'symbol',source:'sig-faculties',minzoom:14,layout:{'icon-image':['get','pin_icon'],'icon-anchor':'bottom','icon-offset':[0,0],'icon-allow-overlap':true,'icon-ignore-placement':true}});
@@ -392,6 +412,7 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
     if(f)new maplibregl.Popup().setLngLat(event.lngLat).setText(String(f.properties.nombre||f.properties.edificio)+(f.properties.piso?` · ${String(f.properties.piso)}`:'')+' · '+String(f.properties.observaciones||'Presencia, cantidad, piso y posición exacta pendientes de verificación.')).addTo(map);
   });
   function showFaculty(faculty:string,matching:Office[],module?:string){
+    backInfo.hidden=false;infoPanel.classList.add('is-selected');
     const faculties=[...new Set(matching.map(office=>String(office.properties.facultad)))];
     if(faculties.length>1){
       info.replaceChildren(text('h1',`Módulo ${module||''} · facultades`));
@@ -401,13 +422,34 @@ Promise.all([new Promise<void>(resolve=>map.once('load',()=>resolve())),loadLaye
         info.append(text('h2',name),buildingPreview(group[0]));
         for(const office of group)info.append(officeButton(office));
       }
-      return;
+      revealInfo();return;
     }
     info.replaceChildren(text('h1',faculty));
     if(module)info.append(text('p',`Módulo ${module} · ubicación de referencia`));
     if(matching[0])info.append(buildingPreview(matching[0]));
     for(const office of matching)info.append(officeButton(office));
+    revealInfo();
   }
+  const searchable=[...new Set(offices.map(office=>String(office.properties.facultad)))].sort((a,b)=>a.localeCompare(b,'es'));
+  const normalize=(value:string)=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const chooseFaculty=(faculty:string)=>{
+    const matching=offices.filter(office=>String(office.properties.facultad)===faculty);
+    showFaculty(faculty,matching);
+    const location=matching.find(office=>office.geometry)?.geometry;
+    if(location)map.flyTo({center:location.coordinates,zoom:18,pitch:55,duration:850});
+    facultySearch.value='';facultyResults.hidden=true;facultyResults.replaceChildren();facultySearch.blur();
+  };
+  const updateFacultyResults=()=>{
+    const query=normalize(facultySearch.value.trim());facultyResults.replaceChildren();
+    if(!query){facultyResults.hidden=true;return}
+    const results=searchable.filter(name=>normalize(name).includes(query)).slice(0,8);
+    for(const name of results){const item=document.createElement('button');item.type='button';item.textContent=name;item.onclick=()=>chooseFaculty(name);facultyResults.append(item)}
+    if(!results.length)facultyResults.append(text('p','No encontramos esa facultad.'));
+    facultyResults.hidden=false;
+  };
+  facultySearch.addEventListener('input',updateFacultyResults);
+  if(facultySearch.value.trim())updateFacultyResults();
+  facultySearch.addEventListener('keydown',event=>{if(event.key==='Escape'){facultySearch.value='';facultyResults.hidden=true}if(event.key==='Enter'){event.preventDefault();const first=facultyResults.querySelector<HTMLButtonElement>('button');first?.click()}});
   map.on('click','sig-faculty-pins',event=>{const p=event.features?.[0]?.properties;const faculty=String(p?.facultad||''),code=String(p?.codigo_oficina||'');if(faculty)showFaculty(faculty,offices.filter(office=>String(office.properties.facultad)===faculty&&(!code||String(office.properties.codigo_provisional)===code)))});
   map.on('mouseenter','sig-faculty-pins',()=>map.getCanvas().style.cursor='pointer');
   map.on('mouseleave','sig-faculty-pins',()=>map.getCanvas().style.cursor='');
