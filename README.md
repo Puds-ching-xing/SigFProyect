@@ -55,7 +55,7 @@ Reiniciar `npm run dev` y pulsar **Ingresar**. La primera cuenta se crea como ad
 
 Para desplegar con `DATABASE_URL`, ejecutar `npm run db:migrate -w backend` y `npm run db:seed -w backend` antes de iniciar la API. La migración crea las tablas PostGIS del atlas y las tablas `sig_usuario` y `sig_sesion`; la variable de bootstrap crea el primer editor en una base vacía. `CORS_ORIGINS` debe contener la URL pública exacta del frontend. Las variables `SIG_BOOTSTRAP_*` y `DATABASE_URL` pertenecen al backend y nunca a `VITE_*`. El frontend y el backend pueden publicarse en Vercel y Railway respectivamente; la base PostgreSQL/PostGIS puede estar en Railway o Supabase, usando **una sola** como origen de datos.
 
-Permisos: el visitante ve fichas, capas, rutas y exportaciones. El editor autenticado corrige atributos, URL de fotos y coordenadas de oficinas. El administrador también gestiona cuentas de editor. El código, tipo de oficina y número de grupo no se cambian desde el formulario. [Plan y matriz de permisos](docs/superpowers/plans/2026-12-04-roles-edicion-cartografia.md).
+Permisos: el visitante ve fichas, capas, rutas y exportaciones. El editor autenticado corrige atributos, URL de fotos y coordenadas de oficinas. El administrador también gestiona cuentas de editor. El código, tipo de oficina y número de grupo no se cambian desde el formulario. [Plan y matriz de permisos](docs/roles-edicion-cartografia.md).
 
 **Nunca subir** `.env`, `.env.local`, tokens ni claves privadas. Las variables `VITE_*` se incorporan al navegador y no son secretas; restringir las claves en el proveedor.
 
@@ -102,3 +102,4 @@ El conjunto de Salud Humana, con aulas, oficinas, ascensor y paso cubierto, se d
 El edificio de tres niveles y jardín lateral de Veterinaria se describe en [Maqueta de Veterinaria](docs/maqueta-veterinaria.md).
 
 Los recorridos separados del decanato y vicedecanato de Económicas se describen en [Maqueta de Económicas](docs/maqueta-economicas.md).
+
