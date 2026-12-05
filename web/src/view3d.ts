@@ -12,11 +12,10 @@ import {walkingRouteToOffice,isFicct,isContables,isJuridicas,isHabitat} from './
 
 maplibregl.setWorkerUrl(workerUrl);
 const center:[number,number]=[-63.1958,-17.7757];
+const maptilerKey=import.meta.env.VITE_MAPTILER_KEY?.trim();
 const map=new maplibregl.Map({
   container:'map3d',
-  style:import.meta.env.VITE_MAPTILER_KEY
-    ?`https://api.maptiler.com/maps/satellite/style.json?key=${encodeURIComponent(import.meta.env.VITE_MAPTILER_KEY)}`
-    :'https://tiles.openfreemap.org/styles/bright',
+  style:'https://tiles.openfreemap.org/styles/bright',
   center,
   zoom:16.5,
   pitch:55,
@@ -28,6 +27,18 @@ map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'bottom-r
 const info=document.querySelector<HTMLElement>('#info3d')!;
 const status=document.querySelector<HTMLElement>('#status3d')!;
 const layerList=document.querySelector<HTMLElement>('#layer-list3d')!;
+const basemapInputs=Array.from(document.querySelectorAll<HTMLInputElement>('input[name="basemap3d"]'));
+const satelliteInput=basemapInputs.find(input=>input.value==='satellite')!;
+satelliteInput.disabled=!maptilerKey;
+(basemapInputs.find(input=>input.value===(maptilerKey?'satellite':'streets'))!).checked=true;
+map.on('load',()=>{
+  if(!maptilerKey)return;
+  map.addSource('sig-satellite-basemap',{type:'raster',tiles:[`https://api.maptiler.com/maps/satellite/{z}/{x}/{y}.jpg?key=${encodeURIComponent(maptilerKey)}`],tileSize:256,maxzoom:20,attribution:'© MapTiler · © OpenStreetMap contributors'});
+  map.addLayer({id:'sig-satellite-basemap',type:'raster',source:'sig-satellite-basemap',layout:{visibility:'visible'}});
+});
+basemapInputs.forEach(input=>input.addEventListener('change',()=>{
+  if(input.checked&&map.getLayer('sig-satellite-basemap'))map.setLayoutProperty('sig-satellite-basemap','visibility',input.value==='satellite'?'visible':'none');
+}));
 if(window.matchMedia('(max-width:700px)').matches)document.querySelector<HTMLDetailsElement>('#layers3d')!.open=false;
 document.querySelector<HTMLButtonElement>('#reset3d')!.onclick=()=>map.easeTo({center,zoom:16.5,pitch:55,bearing:-20});
 let routeRequest=0;
