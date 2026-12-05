@@ -91,7 +91,7 @@ Abrir los archivos `.shp` de `gis/shapefiles/`; los `.shx`, `.dbf`, `.prj` y `.c
 
 ## Publicación posterior
 
-El repositorio puede alojarse en GitHub. El frontend está preparado para Vercel con raíz `web/` y el backend para Railway con raíz `backend/`. Una publicación funcional requiere configurar `VITE_API_URL` en Vercel, `CORS_ORIGINS` en Railway y almacenamiento persistente para ediciones. Ver `docs/uso-y-despliegue.md`. El arranque local no depende de esos servicios.
+El código está en GitHub. El frontend y el backend se construyen desde la raíz del monorepo con `vercel.json` y `railway.json`; Railway usa el `Dockerfile` raíz. Una publicación funcional requiere `VITE_API_URL` en Vercel, `CORS_ORIGINS` en Railway y `DATABASE_URL` hacia PostgreSQL/PostGIS. Ver `docs/uso-y-despliegue.md`. El arranque local no depende de esos servicios.
 
 El recorrido de planta baja de Hábitat, Diseño y Arte se describe en [Maqueta de Hábitat](docs/maqueta-habitat.md).
 

@@ -16,6 +16,8 @@ Alternativa temporal sin PostgreSQL: no definir `DATABASE_URL`, crear un volumen
 ## Vercel
 Usar **el mismo repositorio** con Root Directory `/` (raíz). El `vercel.json` de la raíz instala con `npm ci`, compila solo `web/` y publica `web/dist`. Configurar `VITE_API_URL=https://DOMINIO-RAILWAY` y, si se usan, las claves públicas de mapas según `docs/claves-mapas.md`. Reconstruir el frontend después de cambiar una variable `VITE_*`. Nunca poner `DATABASE_URL` ni `SIG_BOOTSTRAP_PASSWORD` en `VITE_*`. Cada dominio preview desde el que se quiera editar debe agregarse a `CORS_ORIGINS` en Railway.
 
+El despliegue de exposición está en `https://sig-atlas-web.vercel.app/` y la API en `https://sig-uagrm-api-production.up.railway.app/`. El proyecto Vercel pertenece al equipo `braniac1` y la API al proyecto Railway `nutrisalud`. La web se publicó con Vercel CLI porque la integración de GitHub de ese equipo aún no tiene acceso al repositorio `puchisin7-collab/SigFrangollohijoePerra`; por ahora los cambios en GitHub no actualizan Vercel automáticamente. Un administrador del repositorio debe otorgar acceso a la integración de GitHub de Vercel para habilitar despliegues por push. `.vercelignore` evita enviar el material local que el frontend no necesita.
+
 ## Verificación
 npm run check; npm test; npm run build; npm run test:e2e. E2E usa Chrome instalado, API en 3101 y web en 5180; datos aislados en tmp/e2e-storage. No modifica inventario original ni las ediciones locales.
 

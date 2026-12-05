@@ -24,3 +24,5 @@ docs/plano-decanaturas.pdf
 docs/superpowers/
 
 *.qgz~
+
+.vercel/
