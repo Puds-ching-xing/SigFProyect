@@ -63,6 +63,8 @@ Si el equipo necesita crear o configurar estas dos claves, seguir [la guía de M
 
 ## Dónde está cada cosa
 
+La organización por aplicaciones y las capas internas de la API están resumidas en [Arquitectura del atlas](docs/arquitectura.md).
+
 | Ruta | Uso |
 | --- | --- |
 | `web/` | Vite + TypeScript; Leaflet 2D y MapLibre 3D. |
