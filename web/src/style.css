@@ -181,11 +181,16 @@ dialog.street-view-panel{padding:0;width:min(1040px,96vw);max-width:96vw;max-hei
 .auth-dialog::backdrop{background:#071a3680}
 .auth-dialog form{display:grid;gap:12px}
 .auth-dialog label{display:grid;gap:5px;font-size:13px;font-weight:650}
+.auth-dialog label[hidden]{display:none}
 .auth-dialog input{min-height:40px;padding:8px;border:1px solid #b9cce0;border-radius:7px}
 .auth-dialog button{min-height:36px;margin:4px 5px 4px 0}
 .auth-user{display:flex;flex-wrap:wrap;align-items:center;gap:5px;border-bottom:1px solid #dce5ef;padding:9px 0}
 .auth-user span{flex:1 0 100%;font-size:13px}
 .auth-dialog--login{width:min(94vw,760px);padding:0;overflow:hidden;border:0;border-radius:16px;background:#fff;color:#142f55;box-shadow:0 28px 90px #071a3670}
+.auth-dialog--login.auth-registering{max-height:92vh;overflow:auto}
+.auth-dialog--login.auth-registering .auth-login-form{gap:9px;padding:22px 36px}
+.auth-dialog--login.auth-registering .auth-login-description{margin-bottom:0}
+.auth-dialog--login.auth-registering .auth-login-visual{align-items:center}
 .auth-dialog--login::backdrop{background:#071a36ba;backdrop-filter:blur(4px)}
 .auth-login-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:420px}
 .auth-login-visual{position:relative;display:flex;align-items:flex-end;padding:30px;background:linear-gradient(180deg,#0b2a4c24 20%,#081f3de0 100%),url('/faculty-photos/ficct.webp') center/cover no-repeat;color:#fff}
@@ -205,6 +210,14 @@ dialog.street-view-panel{padding:0;width:min(1040px,96vw);max-width:96vw;max-hei
 .auth-login-actions .auth-login-submit:disabled{opacity:.65;cursor:wait;transform:none}
 .auth-login-actions .auth-login-cancel{min-height:44px;margin:0;padding:0 8px;border:0;background:transparent;color:#235386;font:650 13px/1 'Segoe UI',Arial,sans-serif;cursor:pointer}
 .auth-dialog--login[open] .auth-login-form{animation:auth-enter .38s cubic-bezier(.22,1,.36,1) both}
+.auth-dialog--login[open]{animation:auth-modal-in .28s cubic-bezier(.22,1,.36,1) both}
+.auth-dialog--login[open]::backdrop{animation:auth-backdrop-in .28s ease-out both}
+.auth-dialog--login.auth-closing{animation:auth-modal-out .2s ease-in both}
+.auth-dialog--login.auth-closing::backdrop{animation:auth-backdrop-out .2s ease-in both}
+@keyframes auth-modal-in{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes auth-modal-out{to{opacity:0;transform:translateY(7px) scale(.99)}}
+@keyframes auth-backdrop-in{from{background:#071a3600}to{background:#071a36ba}}
+@keyframes auth-backdrop-out{to{background:#071a3600}}
 @keyframes auth-enter{from{opacity:.5;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @media (max-width:640px){.auth-login-layout{grid-template-columns:1fr}.auth-login-visual{min-height:145px;padding:20px;background-position:center 38%}.auth-login-visual-copy strong{font-size:20px}.auth-dialog--login .auth-login-form{padding:25px;gap:12px}}
-@media (prefers-reduced-motion:reduce){.auth-dialog--login[open] .auth-login-form{animation:none}.auth-login-actions .auth-login-submit{transition:none}}
+@media (prefers-reduced-motion:reduce){.auth-dialog--login[open],.auth-dialog--login[open]::backdrop,.auth-dialog--login.auth-closing,.auth-dialog--login.auth-closing::backdrop,.auth-dialog--login[open] .auth-login-form{animation:none}.auth-login-actions .auth-login-submit{transition:none}}

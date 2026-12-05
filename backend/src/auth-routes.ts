@@ -11,7 +11,7 @@ export function createAuthContext(users: UserStore | undefined, origins: string[
     const session = await users.getSession(tokenHash(token));
     if (!session) return undefined;
     const user = await users.findById(session.userId);
-    return user?.active ? user : undefined;
+    return user?.active && user.role !== 'visitor' ? user : undefined;
   };
   return {bearer, allowedOrigin, editor};
 }
@@ -27,8 +27,25 @@ const credentials = (value: unknown) => {
 
 export function registerAuthRoutes(app: express.Express, users: UserStore | undefined, auth: AuthContext) {
   const {bearer, allowedOrigin, editor} = auth;
-  const admin = async (req: express.Request) => { const user = await editor(req); return !!user && user.role !== 'editor'; };
+  const admin = async (req: express.Request) => !!(await editor(req));
   const loginFailures = new Map<string, {count: number; until: number}>();
+  const registrations = new Map<string, {count: number; until: number}>();
+
+  app.post('/api/v1/auth/register', async (req, res, next) => {
+    try {
+      if (!users) { res.status(503).json({error: 'Registro no disponible'}); return; }
+      if (!allowedOrigin(req)) { res.status(403).json({error: 'Origen no autorizado'}); return; }
+      const ip=req.ip||req.socket.remoteAddress||'unknown';
+      const recent=registrations.get(ip);
+      if(recent && recent.until>Date.now() && recent.count>=3){res.status(429).json({error:'Esperá 15 minutos antes de crear otra cuenta'});return}
+      const {username,password,valid}=credentials(req.body);
+      if (!valid) { res.status(400).json({error: 'Usuario de 3 a 40 caracteres y contraseña de al menos 12'}); return; }
+      if (await users.find(username)) { res.status(409).json({error: 'Nombre de usuario ocupado'}); return; }
+      const user=await users.create(username,await hashPassword(password),'visitor');
+      registrations.set(ip,{count:(recent?.until && recent.until>Date.now()?recent.count:0)+1,until:Date.now()+15*60*1000});
+      res.status(201).json({user:publicUser(user)});
+    } catch (error) { next(error); }
+  });
 
   app.post('/api/v1/auth/login', async (req, res, next) => {
     try {
@@ -54,8 +71,10 @@ export function registerAuthRoutes(app: express.Express, users: UserStore | unde
 
   app.get('/api/v1/auth/me', async (req, res, next) => {
     try {
-      const user = await editor(req);
-      if (!user) { res.status(401).json({error: 'Sesión no válida'}); return; }
+      const token = bearer(req);
+      const session = users && token ? await users.getSession(tokenHash(token)) : undefined;
+      const user = session ? await users?.findById(session.userId) : undefined;
+      if (!user?.active) { res.status(401).json({error: 'Sesión no válida'}); return; }
       res.json({user: publicUser(user)});
     } catch (error) { next(error); }
   });
