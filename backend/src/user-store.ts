@@ -19,6 +19,8 @@ export interface UserStore {
  saveSession(session:Session):Promise<void>;
  getSession(hash:string):Promise<Session|undefined>;
  deleteSession(hash:string):Promise<void>;
+ listFavorites(userId:string):Promise<string[]>;
+ setFavorite(userId:string,code:string,saved:boolean):Promise<void>;
 }
 export const publicUser=(user:User):PublicUser=>({id:user.id,username:user.username,role:user.role==='visitor'?'visitor':'editor',active:user.active,createdAt:user.createdAt});
 export const tokenHash=(value:string)=>createHash('sha256').update(value).digest('hex');
@@ -26,7 +28,7 @@ export const newToken=()=>randomBytes(32).toString('base64url');
 export async function hashPassword(password:string){const salt=randomBytes(16).toString('hex');const key=await scrypt(password,salt,64) as Buffer;return `scrypt:${salt}:${key.toString('hex')}`}
 export async function verifyPassword(password:string,stored:string){const parts=stored.split(':');if(parts.length!==3||parts[0]!=='scrypt')return false;const expected=Buffer.from(parts[2],'hex');if(expected.length!==64)return false;const actual=await scrypt(password,parts[1],64) as Buffer;return timingSafeEqual(actual,expected)}
 
-interface State {users:User[];sessions:Session[]}
+interface State {users:User[];sessions:Session[];favorites?:Record<string,string[]>}
 export class FileUserStore implements UserStore {
  private queue:Promise<unknown>=Promise.resolve();
  constructor(private readonly path=resolve(process.env.DATA_DIR||fileURLToPath(new URL('../storage',import.meta.url)),'usuarios.json')){}
@@ -41,6 +43,8 @@ export class FileUserStore implements UserStore {
  async saveSession(session:Session){await this.change(state=>{state.sessions=state.sessions.filter(s=>Date.parse(s.expiresAt)>Date.now());state.sessions.push(session)})}
  async getSession(hash:string){return (await this.read()).sessions.find(s=>s.hash===hash&&Date.parse(s.expiresAt)>Date.now())}
  async deleteSession(hash:string){await this.change(state=>{state.sessions=state.sessions.filter(s=>s.hash!==hash)})}
+ async listFavorites(userId:string){return (await this.read()).favorites?.[userId]||[]}
+ async setFavorite(userId:string,code:string,saved:boolean){await this.change(state=>{state.favorites??={};const items=new Set(state.favorites[userId]||[]);if(saved)items.add(code);else items.delete(code);state.favorites[userId]=[...items]})}
 }
 
 const fromRow=(r:Record<string,unknown>):User=>({id:String(r.id),username:String(r.username),passwordHash:String(r.password_hash),role:r.role==='visitor'?'visitor':'editor',active:Boolean(r.active),createdAt:new Date(String(r.created_at)).toISOString()});
@@ -55,4 +59,6 @@ export class PostgresUserStore implements UserStore {
  async saveSession(session:Session){await this.pool.query('INSERT INTO sig_sesion(token_hash,usuario_id,expires_at) VALUES($1,$2,$3)',[session.hash,session.userId,session.expiresAt])}
  async getSession(hash:string){const r=await this.pool.query('SELECT token_hash,usuario_id,expires_at FROM sig_sesion WHERE token_hash=$1 AND expires_at>now()',[hash]);return r.rows[0]?{hash:String(r.rows[0].token_hash),userId:String(r.rows[0].usuario_id),expiresAt:new Date(r.rows[0].expires_at).toISOString()}:undefined}
  async deleteSession(hash:string){await this.pool.query('DELETE FROM sig_sesion WHERE token_hash=$1',[hash])}
+ async listFavorites(userId:string){const r=await this.pool.query('SELECT codigo FROM sig_favorito WHERE usuario_id=$1 ORDER BY creado_en DESC',[userId]);return r.rows.map(row=>String(row.codigo))}
+ async setFavorite(userId:string,code:string,saved:boolean){if(saved)await this.pool.query('INSERT INTO sig_favorito(usuario_id,codigo) VALUES($1,$2) ON CONFLICT DO NOTHING',[userId,code]);else await this.pool.query('DELETE FROM sig_favorito WHERE usuario_id=$1 AND codigo=$2',[userId,code])}
 }

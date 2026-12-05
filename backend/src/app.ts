@@ -10,7 +10,7 @@ export function createApp(repository:OfficeRepository,origins:string[],options:O
  const auth=createAuthContext(options.users,origins);const {bearer,editor}=auth;
  app.get('/health',async(_req,res)=>{try{await repository.list();res.json({status:'ok'})}catch{res.status(503).json({error:'Datos no disponibles'})}});
  app.get('/api/v1/config',(_req,res)=>res.json({editing:!!repository.update&&(!!options.users||!!options.adminToken||!!options.accounts?.some(a=>a.rol==='editor')||!!options.localEditing),localEditing:!!options.localEditing&&!options.users}));
- registerAuthRoutes(app,options.users,auth);
+ registerAuthRoutes(app,options.users,auth,repository);
  app.get('/api/v1/layers',async(_req,res,next)=>{try{const layers=repository.layers?await repository.layers():await Promise.all(['modulos','sedes','edificios','entradas','senderos','jardines','servicios','accesos_facultades'].map(async name=>({name,...JSON.parse(await readFile(new URL(`../data/layers/${name}.geojson`,import.meta.url),'utf8'))})));res.json({layers})}catch(e){next(e)}});
  app.get('/api/v1/offices',async(req,res,next)=>{try{const data=await repository.list();const q=typeof req.query.q==='string'?normalize(req.query.q):'';const type=typeof req.query.type==='string'?req.query.type:'';res.set('Cache-Control','no-store').json({...data,features:data.features.filter(f=>(!q||normalize(String(f.properties.facultad)).includes(q))&&(!type||f.properties.tipo===type))})}catch(e){next(e)}});
  app.put('/api/v1/offices/:id',async(req,res,next)=>{try{

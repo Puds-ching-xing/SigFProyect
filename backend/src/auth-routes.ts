@@ -1,19 +1,21 @@
 import type express from 'express';
 import {hashPassword, newToken, publicUser, tokenHash, verifyPassword, type UserStore} from './user-store.js';
+import type {OfficeRepository} from './repositories/offices.js';
 
 export function createAuthContext(users: UserStore | undefined, origins: string[]) {
   const bearer = (req: express.Request) => req.get('authorization')?.replace(/^Bearer /, '') || '';
   const allowedOrigin = (req: express.Request) => !req.get('origin') || origins.includes(req.get('origin')!);
-  const editor = async (req: express.Request) => {
+  const user = async (req: express.Request) => {
     if (!users) return undefined;
     const token = bearer(req);
     if (!token) return undefined;
     const session = await users.getSession(tokenHash(token));
     if (!session) return undefined;
     const user = await users.findById(session.userId);
-    return user?.active && user.role !== 'visitor' ? user : undefined;
+    return user?.active ? user : undefined;
   };
-  return {bearer, allowedOrigin, editor};
+  const editor = async (req:express.Request) => {const account=await user(req);return account?.role==='editor'?account:undefined};
+  return {bearer, allowedOrigin, editor, user};
 }
 
 type AuthContext = ReturnType<typeof createAuthContext>;
@@ -25,8 +27,8 @@ const credentials = (value: unknown) => {
   return {username, password, valid};
 };
 
-export function registerAuthRoutes(app: express.Express, users: UserStore | undefined, auth: AuthContext) {
-  const {bearer, allowedOrigin, editor} = auth;
+export function registerAuthRoutes(app: express.Express, users: UserStore | undefined, auth: AuthContext, repository:OfficeRepository) {
+  const {bearer, allowedOrigin, editor, user} = auth;
   const admin = async (req: express.Request) => !!(await editor(req));
   const loginFailures = new Map<string, {count: number; until: number}>();
   const registrations = new Map<string, {count: number; until: number}>();
@@ -87,6 +89,15 @@ export function registerAuthRoutes(app: express.Express, users: UserStore | unde
       res.status(204).end();
     } catch (error) { next(error); }
   });
+
+  app.get('/api/v1/favorites',async(req,res,next)=>{try{const account=await user(req);if(!account||!users){res.status(401).json({error:'Ingresá para ver tus favoritos'});return}res.json({codes:await users.listFavorites(account.id)})}catch(error){next(error)}});
+  app.put('/api/v1/favorites/:code',async(req,res,next)=>{try{
+    if(!allowedOrigin(req)){res.status(403).json({error:'Origen no autorizado'});return}
+    const account=await user(req);if(!account||!users){res.status(401).json({error:'Ingresá para guardar favoritos'});return}
+    const code=String(req.params.code);if(code.length>100||!(await repository.list()).features.some(f=>f.properties.codigo_provisional===code)){res.status(404).json({error:'Oficina no encontrada'});return}
+    await users.setFavorite(account.id,code,true);res.status(204).end();
+  }catch(error){next(error)}});
+  app.delete('/api/v1/favorites/:code',async(req,res,next)=>{try{if(!allowedOrigin(req)){res.status(403).json({error:'Origen no autorizado'});return}const account=await user(req);if(!account||!users){res.status(401).json({error:'Ingresá para cambiar favoritos'});return}await users.setFavorite(account.id,String(req.params.code),false);res.status(204).end()}catch(error){next(error)}});
 
   app.get('/api/v1/users', async (req, res, next) => {
     try {

@@ -18,3 +18,9 @@ CREATE TABLE IF NOT EXISTS sig_sesion (
  expires_at timestamptz NOT NULL
 );
 CREATE INDEX IF NOT EXISTS sig_sesion_expires_idx ON sig_sesion(expires_at);
+CREATE TABLE IF NOT EXISTS sig_favorito (
+ usuario_id uuid NOT NULL REFERENCES sig_usuario(id) ON DELETE CASCADE,
+ codigo text NOT NULL REFERENCES sig_oficina(codigo) ON DELETE CASCADE,
+ creado_en timestamptz NOT NULL DEFAULT now(),
+ PRIMARY KEY (usuario_id,codigo)
+);
