@@ -28,4 +28,4 @@ Vercel construye `web/`; Railway construye `backend/` con el `Dockerfile` de la 
 
 ## Roles y límites
 
-El visitante consulta el atlas sin autenticarse. El editor inicia sesión para corregir atributos de oficinas y administrar cuentas de editores. La API valida cada escritura; ocultar controles en la web no concede permisos. El inventario inicial y los códigos compartidos no se editan desde la interfaz. Las rutas interiores y datos por confirmar se muestran como referencias del proyecto.
+El visitante consulta el atlas sin autenticarse y puede registrarse para guardar favoritos. El editor inicia sesión para corregir atributos de oficinas. El administrador único también puede editar y es el único que administra cuentas desde el panel superior derecho. La API valida cada escritura; ocultar controles en la web no concede permisos. Las contraseñas nunca se muestran: solo se restablecen. El inventario inicial y los códigos compartidos no se editan desde la interfaz. Las rutas interiores y datos por confirmar se muestran como referencias del proyecto.

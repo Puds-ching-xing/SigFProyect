@@ -1,5 +1,5 @@
 import type express from 'express';
-import {hashPassword, newToken, publicUser, tokenHash, verifyPassword, type UserStore} from './user-store.js';
+import {hashPassword, newToken, publicUser, tokenHash, verifyPassword, type User, type UserStore} from './user-store.js';
 import type {OfficeRepository} from './repositories/offices.js';
 
 export function createAuthContext(users: UserStore | undefined, origins: string[]) {
@@ -14,8 +14,9 @@ export function createAuthContext(users: UserStore | undefined, origins: string[
     const user = await users.findById(session.userId);
     return user?.active ? user : undefined;
   };
-  const editor = async (req:express.Request) => {const account=await user(req);return account?.role==='editor'?account:undefined};
-  return {bearer, allowedOrigin, editor, user};
+  const editor = async (req:express.Request) => {const account=await user(req);return account?.role==='editor'||account?.role==='admin'?account:undefined};
+  const admin = async (req:express.Request) => {const account=await user(req);return account?.role==='admin'?account:undefined};
+  return {bearer, allowedOrigin, editor, admin, user};
 }
 
 type AuthContext = ReturnType<typeof createAuthContext>;
@@ -28,8 +29,7 @@ const credentials = (value: unknown) => {
 };
 
 export function registerAuthRoutes(app: express.Express, users: UserStore | undefined, auth: AuthContext, repository:OfficeRepository) {
-  const {bearer, allowedOrigin, editor, user} = auth;
-  const admin = async (req: express.Request) => !!(await editor(req));
+  const {bearer, allowedOrigin, admin, user} = auth;
   const loginFailures = new Map<string, {count: number; until: number}>();
   const registrations = new Map<string, {count: number; until: number}>();
 
@@ -113,7 +113,9 @@ export function registerAuthRoutes(app: express.Express, users: UserStore | unde
       const {username, password, valid} = credentials(req.body);
       if (!valid) { res.status(400).json({error: 'Usuario inválido o contraseña menor a 12 caracteres'}); return; }
       if (await users.find(username)) { res.status(409).json({error: 'Usuario duplicado'}); return; }
-      res.status(201).json({user: publicUser(await users.create(username, await hashPassword(password), 'editor'))});
+      const role=req.body?.role;
+      if(role!=='visitor'&&role!=='editor'){res.status(400).json({error:'Elegí visitante o editor'});return}
+      res.status(201).json({user: publicUser(await users.create(username, await hashPassword(password), role))});
     } catch (error) { next(error); }
   });
 
@@ -121,17 +123,33 @@ export function registerAuthRoutes(app: express.Express, users: UserStore | unde
     try {
       if (!allowedOrigin(req)) { res.status(403).json({error: 'Origen no autorizado'}); return; }
       if (!users || !await admin(req)) { res.status(403).json({error: 'Se requiere administrador'}); return; }
-      const {active, password} = req.body || {};
-      if (typeof active !== 'boolean' && typeof password !== 'string') { res.status(400).json({error: 'Cambio inválido'}); return; }
+      const {active, password, role, username} = req.body || {};
+      if (typeof active !== 'boolean' && typeof password !== 'string' && role===undefined && username===undefined) { res.status(400).json({error: 'Cambio inválido'}); return; }
+      if(role!==undefined&&role!=='visitor'&&role!=='editor'){res.status(400).json({error:'Rol inválido'});return}
+      if(username!==undefined&&(typeof username!=='string'||!/^[a-zA-Z0-9._-]{3,40}$/.test(username))){res.status(400).json({error:'Nombre de usuario inválido'});return}
       if (typeof password === 'string' && (password.length < 12 || password.length > 128)) { res.status(400).json({error: 'Contraseña inválida'}); return; }
-      let user;
+      const target=await users.findById(String(req.params.id));
+      if(!target){res.status(404).json({error:'Usuario no encontrado'});return}
+      if(target.role==='admin'){res.status(409).json({error:'La cuenta del administrador único está protegida'});return}
+      if(username!==undefined){const duplicate=await users.find(username);if(duplicate&&duplicate.id!==target.id){res.status(409).json({error:'Nombre de usuario ocupado'});return}}
+      let user:User|undefined=target;
+      if(username!==undefined)user=await users.setUsername(target.id,username);
+      if(role!==undefined)user=(await users.setRole(target.id,role))!;
       if (typeof active === 'boolean') user = await users.setActive(String(req.params.id), active);
       if (typeof password === 'string') user = await users.setPassword(String(req.params.id), await hashPassword(password));
-      if (!user) { res.status(404).json({error: 'Usuario no encontrado'}); return; }
+      if(!user){res.status(404).json({error:'Usuario no encontrado'});return}
       res.json({user: publicUser(user)});
     } catch (error) {
-      if ((error as Error).message.includes('último editor')||(error as Error).message.includes('último administrador')) res.status(409).json({error: (error as Error).message});
+      if ((error as Error).message.includes('ocupado')||(error as Error).message.includes('administrador único')) res.status(409).json({error: (error as Error).message});
       else next(error);
     }
   });
+  app.delete('/api/v1/users/:id',async(req,res,next)=>{try{
+    if(!allowedOrigin(req)){res.status(403).json({error:'Origen no autorizado'});return}
+    if(!users||!await admin(req)){res.status(403).json({error:'Se requiere administrador'});return}
+    const target=await users.findById(String(req.params.id));
+    if(!target){res.status(404).json({error:'Usuario no encontrado'});return}
+    if(target.role==='admin'){res.status(409).json({error:'El administrador único no puede eliminarse'});return}
+    await users.delete(target.id);res.status(204).end();
+  }catch(error){next(error)}});
 }

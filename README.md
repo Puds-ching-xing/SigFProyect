@@ -42,20 +42,20 @@ El proyecto funciona sin crear archivos `.env`. En ese caso muestra mapas de cal
 - Si se cambia el puerto de la API, configurar `VITE_API_URL` en `web/.env.local`.
 - `backend/.env.example` documenta configuración avanzada de API y despliegue. No es necesaria para el desarrollo local.
 
-### Acceso de editores
+### Cuentas y permisos
 
-El atlas se puede consultar sin cuenta. Para habilitar el login y la edición, crear `backend/.env` (ignorado por Git) con una primera cuenta:
+El atlas se puede consultar sin cuenta. Para crear el administrador único, crear `backend/.env` (ignorado por Git) con sus credenciales:
 
 ```dotenv
-SIG_BOOTSTRAP_USER=editor1
+SIG_BOOTSTRAP_USER=administrador
 SIG_BOOTSTRAP_PASSWORD=una-contrasena-propia-de-12-o-mas-caracteres
 ```
 
-Reiniciar `npm run dev` y pulsar **Ingresar**. La primera cuenta se crea como editor solo si todavía no hay usuarios. Los visitantes pueden crear una cuenta desde ese mismo cuadro; el registro siempre asigna el rol visitante. Una cuenta iniciada puede guardar oficinas con **Guardar en favoritos** y filtrarlas con **Mis favoritos**; cada cuenta conserva su propia lista. Desde **Usuarios**, un editor puede crear o desactivar otros editores y cambiar sus contraseñas. Las contraseñas se derivan con `scrypt`, las sesiones caducan a las ocho horas y se pueden revocar con **Salir**. Las cuentas locales y favoritos se guardan en `backend/storage/usuarios.json`, fuera de Git. Retirar `SIG_BOOTSTRAP_PASSWORD` de `.env` después de crear la cuenta inicial evita mantener esa contraseña en la configuración.
+Reiniciar `npm run dev` y pulsar **Ingresar**. Si no existe un administrador, estas credenciales crean uno; si el usuario ya existe con esa misma contraseña, se promueve a administrador. Solo puede existir uno. Los visitantes pueden crear su propia cuenta desde el cuadro de acceso y guardar oficinas favoritas. El editor corrige fichas, pero no gestiona usuarios. Tras iniciar sesión, el administrador ve **Administrar usuarios** en la esquina superior derecha: puede listar y buscar cuentas, crear visitantes o editores, cambiar sus roles, restablecer contraseñas, activar, desactivar y eliminar cuentas. Su propia cuenta está protegida. Las contraseñas se derivan con `scrypt` y no se pueden consultar; un restablecimiento revoca las sesiones de esa cuenta. Las cuentas locales y favoritos se guardan en `backend/storage/usuarios.json`, fuera de Git. Retirar `SIG_BOOTSTRAP_PASSWORD` de `.env` después de crear la cuenta inicial evita mantener esa contraseña en la configuración.
 
-Para desplegar con `DATABASE_URL`, ejecutar `npm run db:migrate -w backend` y `npm run db:seed -w backend` antes de iniciar la API. La migración crea las tablas PostGIS del atlas, `sig_usuario`, `sig_sesion` y `sig_favorito`; la variable de bootstrap crea el primer editor en una base vacía. `CORS_ORIGINS` debe contener la URL pública exacta del frontend. Las variables `SIG_BOOTSTRAP_*` y `DATABASE_URL` pertenecen al backend y nunca a `VITE_*`. En Vercel, configurar `VITE_MAPTILER_KEY` y `VITE_GOOGLE_MAPS_EMBED_KEY` para Production y crear un nuevo despliegue: Vite incorpora esos valores durante la compilación. El frontend y el backend pueden publicarse en Vercel y Railway respectivamente; la base PostgreSQL/PostGIS puede estar en Railway o Supabase, usando **una sola** como origen de datos.
+Para desplegar con `DATABASE_URL`, ejecutar `npm run db:migrate -w backend` y `npm run db:seed -w backend` antes de iniciar la API. La migración crea las tablas PostGIS del atlas, `sig_usuario`, `sig_sesion` y `sig_favorito`, y limita el rol administrador a una cuenta. Configurar `SIG_BOOTSTRAP_USER` y `SIG_BOOTSTRAP_PASSWORD` en el backend para crearla o promover una cuenta existente cuya contraseña coincida. `CORS_ORIGINS` debe contener la URL pública exacta del frontend. Las variables `SIG_BOOTSTRAP_*` y `DATABASE_URL` pertenecen al backend y nunca a `VITE_*`. En Vercel, configurar `VITE_MAPTILER_KEY` y `VITE_GOOGLE_MAPS_EMBED_KEY` para Production y crear un nuevo despliegue: Vite incorpora esos valores durante la compilación. El frontend y el backend pueden publicarse en Vercel y Railway respectivamente; la base PostgreSQL/PostGIS puede estar en Railway o Supabase, usando **una sola** como origen de datos.
 
-Permisos: el visitante ve fichas, capas, rutas y exportaciones, con o sin cuenta. El editor autenticado corrige atributos, URL de fotos y coordenadas de oficinas y gestiona cuentas editoras. El código, tipo de oficina y número de grupo no se cambian desde el formulario. [Plan y matriz de permisos](docs/roles-edicion-cartografia.md).
+Permisos: el visitante ve fichas, capas, rutas y exportaciones, con o sin cuenta. El editor autenticado corrige atributos, URL de fotos y coordenadas de oficinas. El administrador también puede editar fichas y es el único que gestiona cuentas. El código, tipo de oficina y número de grupo no se cambian desde el formulario. [Plan y matriz de permisos](docs/roles-edicion-cartografia.md).
 
 **Nunca subir** `.env`, `.env.local`, tokens ni claves privadas. Las variables `VITE_*` se incorporan al navegador y no son secretas; restringir las claves en el proveedor.
 
