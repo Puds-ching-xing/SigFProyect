@@ -188,9 +188,11 @@ dialog.street-view-panel{padding:0;width:min(1040px,96vw);max-width:96vw;max-hei
 .auth-user span{flex:1 0 100%;font-size:13px}
 .auth-dialog--login{width:min(94vw,760px);padding:0;overflow:hidden;border:0;border-radius:16px;background:#fff;color:#142f55;box-shadow:0 28px 90px #071a3670}
 .auth-dialog--login.auth-registering{max-height:92vh;overflow:auto}
-.auth-dialog--login.auth-registering .auth-login-form{gap:9px;padding:22px 36px}
+.auth-dialog--login.auth-registering .auth-login-form{gap:6px;padding:14px 32px}
 .auth-dialog--login.auth-registering .auth-login-description{margin-bottom:0}
 .auth-dialog--login.auth-registering .auth-login-visual{align-items:center}
+.auth-dialog--login.auth-registering .auth-login-form input{min-height:40px}
+.auth-login-form > .auth-login-cancel{align-self:flex-start;min-height:28px;margin:0;padding:0;border:0;background:transparent;color:#235386;font:650 13px/1 'Segoe UI',Arial,sans-serif;cursor:pointer}
 .auth-dialog--login::backdrop{background:#071a36ba;backdrop-filter:blur(4px)}
 .auth-login-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:420px}
 .auth-login-visual{position:relative;display:flex;align-items:flex-end;padding:30px;background:linear-gradient(180deg,#0b2a4c24 20%,#081f3de0 100%),url('/faculty-photos/ficct.webp') center/cover no-repeat;color:#fff}
