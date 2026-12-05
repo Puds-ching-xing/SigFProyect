@@ -27,6 +27,7 @@ const credentials = (value: unknown) => {
 
 export function registerAuthRoutes(app: express.Express, users: UserStore | undefined, auth: AuthContext) {
   const {bearer, allowedOrigin, editor} = auth;
+  const admin = async (req: express.Request) => { const user = await editor(req); return !!user && user.role !== 'editor'; };
   const loginFailures = new Map<string, {count: number; until: number}>();
 
   app.post('/api/v1/auth/login', async (req, res, next) => {
@@ -70,7 +71,7 @@ export function registerAuthRoutes(app: express.Express, users: UserStore | unde
 
   app.get('/api/v1/users', async (req, res, next) => {
     try {
-      if (!users || !await editor(req)) { res.status(401).json({error: 'Se requiere sesión de editor'}); return; }
+      if (!users || !await admin(req)) { res.status(403).json({error: 'Se requiere administrador'}); return; }
       res.json({users: (await users.list()).map(publicUser)});
     } catch (error) { next(error); }
   });
@@ -78,18 +79,18 @@ export function registerAuthRoutes(app: express.Express, users: UserStore | unde
   app.post('/api/v1/users', async (req, res, next) => {
     try {
       if (!allowedOrigin(req)) { res.status(403).json({error: 'Origen no autorizado'}); return; }
-      if (!users || !await editor(req)) { res.status(401).json({error: 'Se requiere sesión de editor'}); return; }
+      if (!users || !await admin(req)) { res.status(403).json({error: 'Se requiere administrador'}); return; }
       const {username, password, valid} = credentials(req.body);
       if (!valid) { res.status(400).json({error: 'Usuario inválido o contraseña menor a 12 caracteres'}); return; }
       if (await users.find(username)) { res.status(409).json({error: 'Usuario duplicado'}); return; }
-      res.status(201).json({user: publicUser(await users.create(username, await hashPassword(password)))});
+      res.status(201).json({user: publicUser(await users.create(username, await hashPassword(password), 'editor'))});
     } catch (error) { next(error); }
   });
 
   app.patch('/api/v1/users/:id', async (req, res, next) => {
     try {
       if (!allowedOrigin(req)) { res.status(403).json({error: 'Origen no autorizado'}); return; }
-      if (!users || !await editor(req)) { res.status(401).json({error: 'Se requiere sesión de editor'}); return; }
+      if (!users || !await admin(req)) { res.status(403).json({error: 'Se requiere administrador'}); return; }
       const {active, password} = req.body || {};
       if (typeof active !== 'boolean' && typeof password !== 'string') { res.status(400).json({error: 'Cambio inválido'}); return; }
       if (typeof password === 'string' && (password.length < 12 || password.length > 128)) { res.status(400).json({error: 'Contraseña inválida'}); return; }
@@ -99,7 +100,7 @@ export function registerAuthRoutes(app: express.Express, users: UserStore | unde
       if (!user) { res.status(404).json({error: 'Usuario no encontrado'}); return; }
       res.json({user: publicUser(user)});
     } catch (error) {
-      if ((error as Error).message.includes('último editor')) res.status(409).json({error: (error as Error).message});
+      if ((error as Error).message.includes('último editor')||(error as Error).message.includes('último administrador')) res.status(409).json({error: (error as Error).message});
       else next(error);
     }
   });

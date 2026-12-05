@@ -19,6 +19,11 @@ test('login, permisos, gestión y revocación de editores',async()=>{
   assert.equal((await put({...office,properties:{...office.properties,tipo:'VICEDECANATURA'}},token)).status,400);
   assert.equal((await put({...office,properties:{...office.properties,piso:'2'}},token)).status,200);
   const created=await post('/api/v1/users',{username:'felipe',password:'otra-clave-segura-123'},token);assert.equal(created.status,201);const {user}=await created.json();
+  assert.equal(user.role,'editor');
+  const editorLogin=await post('/api/v1/auth/login',{username:'felipe',password:'otra-clave-segura-123'});assert.equal(editorLogin.status,200);const {token:editorToken}=await editorLogin.json();
+  assert.equal((await put({...office,properties:{...office.properties,piso:'3'}},editorToken)).status,200);
+  assert.equal((await post('/api/v1/users',{username:'otro',password:'otra-clave-segura-123'},editorToken)).status,403);
+  assert.equal((await fetch(base+'/api/v1/users',{headers:{Authorization:`Bearer ${editorToken}`}})).status,403);
   const deactivate=await fetch(base+`/api/v1/users/${user.id}`,{method:'PATCH',headers:{'Content-Type':'application/json',Authorization:`Bearer ${token}`,Origin:'http://localhost:5173'},body:JSON.stringify({active:false})});assert.equal(deactivate.status,200);
   const self=(await users.find('dylan'))!;assert.equal((await fetch(base+`/api/v1/users/${self.id}`,{method:'PATCH',headers:{'Content-Type':'application/json',Authorization:`Bearer ${token}`,Origin:'http://localhost:5173'},body:JSON.stringify({active:false})})).status,409);
   assert.equal((await post('/api/v1/auth/logout',{},token)).status,204);assert.equal((await put(office,token)).status,401);
